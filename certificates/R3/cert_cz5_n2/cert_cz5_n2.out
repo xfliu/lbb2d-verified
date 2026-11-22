@@ -1,0 +1,25 @@
+=== lbb_polygon_certify: data = cz5.npz (sha256 c1716dad193dbe7eeabd1777aa38a9c26cd75417e7abe34f4d3499e5482d1de1)
+python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 8
+[A] boundary: 1 simple closed polygon(s) (1 outer, 0 hole(s)), 4 sides, verified simple and disjoint; mesh: 197 vertices, 348 triangles tile the closure of Omega exactly (area*2^(2K+1) = 2251799813685248)
+[A] multiplier: w_T = 0 exactly on 84 triangles; lossy passive: 24; active: 240 (split into 792 cells, max refinement level 3)
+[A] max |w_T| over lossy passive triangles <= 0.735641155958 ;  max |w_T| over active <= 2.786399
+[A] Taylor centres: 194 (each disk D(a,R_a) verified inside the polygon), degree p = 12, functionals N = 2522, theta_max = 0.589854
+[B] corrector space: continuous P2 on 5568 fine triangles (nref = 2), 11313 nodes (10961 interior); grid 2^-27
+[B] representer integrals: 24158 (triangle,disk) pairs inside (exact integers), 30769 rim candidates (ball arithmetic)  [6 s]
+[D1] moment tables: 2054 overlapping centre pairs, 6906 (lossy triangle, pair) pieces  [7 s]
+[E0] cell forms S, G for 792 cells  [6 s]
+--- kappa0 = 37/50 = 0.7400000000
+[A] c_min = kappa0 - max|w_T|(lossy) = 4.358844e-03
+[D1] representer-representer blocks  [3 s]
+[C] oracle (floating point, NOT on the proof path): P2 correctors computed; float prediction lambda(eta) + eps(eta): 2^-4: 0.84920, 2^-6: 0.89433, 2^-8: 1.23796, 2^-10: 2.65325, 2^-12: 8.32459, 2^-14: 31.01249, 2^-16: 121.76472, 2^-18: 484.77382, 2^-20: 1936.81022  [89 s]
+[C] eta = 2^-4 ;  eps (exact rational) <= 3.138812e-02 ;  float prediction of lambda_1: 0.817807959  -> predicted total 0.849196076
+[C] correctors chi_alpha = sum_j (Xr+i Xi)[j,alpha] 2^-sx[alpha] phi_j (P2 nodal basis): integer arrays (11313, 2522), sha256 = 503bd899678691ec712228f9c50738ad79b8893bad5868e1561d5927ebbdc049
+[D2] corrector-corrector Gram (exact integer arithmetic, weights rounded UP)  [265 s]
+[D3] representer-corrector cross terms; tiling identities (zeroth and first moments) verified for all 194 disks and degrees  [105 s]
+[D5] R_up assembled: N = 2522, diag in [5.000e-01, 2.000e+00], max entry radius 8.37e-84, hermitian defect of midpoints 4.82e-107  [62 s]
+[E2] q = ||S||+||H|| <= 4.3128e-01 ; R_up <= F F^* + delta I, delta <= 6.2698e-13 ; ||F||_F <= 5.1988e+01 ; eig(R_mid) in [7.074e-05, 3.098e+01]  [170 s]
+[E3] lambda_1 >= lambda_max(M) certified by Gershgorin after congruence:  lambda_1 = 0.817807959   (float eig: 0.817807959)  [4214 s]
+[F] sup Q <= Lambda_up = max(lambda_1, delta q) + sqrt(delta) q ||F|| <= 0.817825713 ;  eps <= 3.139e-02 ;  Lambda_up + eps <= 0.849213830
+RESULT: CERTIFIED   kappa <= kappa0 = 37/50 = 0.740000 ;   beta^2 >= (1-kappa0)/2 = 13/100 = 0.130000 ;   beta >= 0.360555 (rounded down)
+    wall time for this kappa0: 4910 s
+total wall time 4971 s ;  peak memory 28.6 GB (parent + worker processes, sum of proportional set sizes, sampled every 3 s)

@@ -1,0 +1,2 @@
+cert_rect_r1_4_n64_nref2	~/App/lbbrect/env/bin/python lbb_polygon_certify.py --weight matrix --data p1/rect_r1_4_n64.npz --kappa0 1131/1250,181/200 --nref 2 --procs 6 --log c1/cert_rect_r1_4_n64_nref2.log
+cert_rect_r3_8_n64_nref2	~/App/lbbrect/env/bin/python lbb_polygon_certify.py --weight matrix --data p1/rect_r3_8_n64.npz --kappa0 8051/10000,8053/10000 --nref 2 --procs 6 --log c1/cert_rect_r3_8_n64_nref2.log

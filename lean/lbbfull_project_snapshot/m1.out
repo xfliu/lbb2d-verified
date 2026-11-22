@@ -1,0 +1,19 @@
+info: Lbbcheck/CertSqf64Eval.lean:24:0: 'sqf64Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf64Ok_true._native.native_decide.ax_1_1]
+✖ [8967/8967] Building LbbFull.Sqf64Mesh (6.6s)
+error: LbbFull/Sqf64Mesh.lean:19:45: Invalid field `foldl`: The environment does not contain `Std.Iter.foldl`, so it is not possible to project the field `foldl` from an expression
+  s.split fun c => c == ' ' || c == '\n'
+of type `Std.Iter String.Slice`
+error: LbbFull/Sqf64Mesh.lean:129:57: Tactic `native_decide` failed: Could not evaluate decidable instance. Error: cannot evaluate code because 'LbbFull.Sqf64M.parseInts._redArg' uses 'sorry' and/or contains errors
+error: LbbFull/Sqf64Mesh.lean:130:48: Tactic `native_decide` failed: Could not evaluate decidable instance. Error: cannot evaluate code because 'LbbFull.Sqf64M.parseInts._redArg' uses 'sorry' and/or contains errors
+error: LbbFull/Sqf64Mesh.lean:131:51: Tactic `native_decide` failed: Could not evaluate decidable instance. Error: cannot evaluate code because 'LbbFull.Sqf64M.parseInts._redArg' uses 'sorry' and/or contains errors
+error: LbbFull/Sqf64Mesh.lean:132:54: Tactic `native_decide` failed: Could not evaluate decidable instance. Error: cannot evaluate code because 'LbbFull.Sqf64M.parseInts._redArg' uses 'sorry' and/or contains errors
+error: LbbFull/Sqf64Mesh.lean:133:51: Tactic `native_decide` failed: Could not evaluate decidable instance. Error: cannot evaluate code because 'LbbFull.Sqf64M.parseInts._redArg' uses 'sorry' and/or contains errors
+error: LbbFull/Sqf64Mesh.lean:134:51: Tactic `native_decide` failed: Could not evaluate decidable instance. Error: cannot evaluate code because 'LbbFull.Sqf64M.parseInts._redArg' uses 'sorry' and/or contains errors
+error: LbbFull/Sqf64Mesh.lean:135:45: Tactic `native_decide` failed: Could not evaluate decidable instance. Error: cannot evaluate code because 'LbbFull.Sqf64M.parseInts._redArg' uses 'sorry' and/or contains errors
+error: LbbFull/Sqf64Mesh.lean:136:48: Tactic `native_decide` failed: Could not evaluate decidable instance. Error: cannot evaluate code because 'LbbFull.Sqf64M.parseInts._redArg' uses 'sorry' and/or contains errors
+Some required targets logged failures:
+- LbbFull.Sqf64Mesh
+error: build failed
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.88
+	Maximum resident set size (kbytes): 6639328
+__DONE__

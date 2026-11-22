@@ -1,0 +1,56 @@
+✔ [8961/8966] Built Poly3Exec (1.1s)
+✔ [8963/8966] Built Poly3Exec:c.o (528ms)
+✔ [8964/8966] Built Poly3Exec:shared (94ms)
+⚠ [8965/8966] Built Lbbcheck.Poly3 (7.5s)
+warning: Lbbcheck/Poly3.lean:58:55: This simp argument is unused:
+  smul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mono, dT, Derivation.leibniz, pderiv_C, add_zero, smul_eq_mul, pderiv_X_pow_self,
+    pderiv_X_pow_ne (by decide : (0 : Fin 3) ≠ 1), pderiv_X_pow_ne (by decide : (0 : Fin 3) ≠ 2),
+    pderiv_X_pow_ne (by decide : (1 : Fin 3) ≠ 0), pderiv_X_pow_ne (by decide : (1 : Fin 3) ≠ 2),
+    pderiv_X_pow_ne (by decide : (2 : Fin 3) ≠ 0), pderiv_X_pow_ne (by decide : (2 : Fin 3) ≠ 1), map_mul, map_natCast,
+    Fin.reduceFinMk, Fin.isValue]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lbbcheck/Poly3.lean:58:66: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mono, dT, Derivation.leibniz, pderiv_C, smul_zero, smul_eq_mul, pderiv_X_pow_self,
+    pderiv_X_pow_ne (by decide : (0 : Fin 3) ≠ 1), pderiv_X_pow_ne (by decide : (0 : Fin 3) ≠ 2),
+    pderiv_X_pow_ne (by decide : (1 : Fin 3) ≠ 0), pderiv_X_pow_ne (by decide : (1 : Fin 3) ≠ 2),
+    pderiv_X_pow_ne (by decide : (2 : Fin 3) ≠ 0), pderiv_X_pow_ne (by decide : (2 : Fin 3) ≠ 1), map_mul, map_natCast,
+    Fin.reduceFinMk, Fin.isValue]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8966/8966] Built Lbbcheck.TrialCubeD48 (364s)
+warning: Lbbcheck/TrialCubeD48.lean:80:36: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Lbbcheck/TrialCubeD48.lean:107:0: 'TrialCubeD48.admissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD48.r1._native.native_decide.ax_1_1,
+ TrialCubeD48.r2._native.native_decide.ax_1_1,
+ TrialCubeD48.r3._native.native_decide.ax_1_1,
+ TrialCubeD48.r4._native.native_decide.ax_1_1]
+info: Lbbcheck/TrialCubeD48.lean:108:0: 'TrialCubeD48.quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD48.mean0._native.native_decide.ax_1_1,
+ TrialCubeD48.qboundC._native.native_decide.ax_1_1]
+info: Lbbcheck/TrialCubeD48.lean:109:0: 'TrialCubeD48.qboundC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD48.qboundC._native.native_decide.ax_1_1]
+info: Lbbcheck/TrialCubeD48.lean:110:0: 'TrialCubeD48.mean0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD48.mean0._native.native_decide.ax_1_1]
+Build completed successfully (8966 jobs).
+WALL 380.54 s  MAXRSS 6716800 KB
+EXIT 0

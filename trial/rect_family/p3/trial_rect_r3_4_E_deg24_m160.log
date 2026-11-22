@@ -1,0 +1,1 @@
+TRIAL rect_r3_4: deg 24, Laurent terms 0, corner exponents -1 + n/160, n in [1, 2, 3, 4, 6, 8, 12, 16, 24, 32, 48, 64, 96, 128, 144]; dimension 84 (numerical rank 84); kappa (float, orthonormal basis) 0.6365922850; from the stored raw coefficients 0.6365922850; max |coefficient| 1.550e+02

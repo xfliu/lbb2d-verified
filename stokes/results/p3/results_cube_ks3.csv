@@ -1,0 +1,2 @@
+domain,s,h,nt,nfree_u,np,nflux,alpha,etaD,sigG,fdiv,CF,etaR,Eu_cert,Ep_cert,Eu_cmp,Ep_cmp,Eu_betaup,Ep_betaup,true_eu,true_ep,guaranteed,t_th,t_flux,t_verify,bdry_only_cells
+cube,8,0.125,24576,29791,4913,352947,4,5.752070e-02,1.069835e-01,9.519781e-03,3.675526e-01,1.104825e-01,2.018147e-01,8.202588e-01,NaN,NaN,2.015728e-01,8.180070e-01,1.063043e-01,1.526470e-02,true,20.65,59.63,66.15,0

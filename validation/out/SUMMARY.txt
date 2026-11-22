@@ -1,0 +1,67 @@
+== 1-2. integrity and manifest
+OK   sha256_check.txt                                           sha256sum -c exit 0
+OK   check_manifest.txt                                         summary: 272 rows, 251 OK, 0 FAIL, 21 without automatic rule
+OK   check_rounding.txt                                         61 checks, 0 failures
+== 3. verifier reruns (rerun log vs original log, same kappa0)
+OK   rerun_sqf64_n1.log  corrector sha256                       3fd6e8c8c8b2141dd312c9514f921c60cdc8cb6d == original
+OK   rerun_sqf64_n1.log  Lambda_up+eps                          0.957095592 == original
+OK   rerun_sqf64_n1.log  RESULT line                            RESULT: CERTIFIED   kappa <= kappa0 = 15 == original
+OK   rerun_sqf64_n1.log  data sha256                            d1e966e4192193e3
+     wall 324 s, peak 3.1 GB
+OK   rerun_sq3_n1.log  corrector sha256                         13f5415536fde7ac2a9d8a95fdc6461b758fa37a == original
+OK   rerun_sq3_n1.log  Lambda_up+eps                            0.981015646 == original
+OK   rerun_sq3_n1.log  RESULT line                              RESULT: CERTIFIED   kappa <= kappa0 = 31 == original
+OK   rerun_sq3_n1.log  data sha256                              11b87a82cd0092d5
+     wall 239 s, peak 5.0 GB
+== 4. trial bounds (rerun certify vs stored certificate)
+OK   cert_rect_r1_2_A_deg32_m20.json                            kappa_low 70005615629/100000000000 (stored 70005615629/100000000000), 2.6 s
+OK   cert_rect_r1_4_C_deg40_m40.json                            kappa_low 452282193611/500000000000 (stored 452282193611/500000000000), 4.1 s
+OK   cert_rect_r3_8_A_deg32_m20.json                            kappa_low 804867674457/1000000000000 (stored 804867674457/1000000000000), 2.7 s
+OK   cert_rect_r9_16_C_deg40_m40.json                           kappa_low 164471865401/250000000000 (stored 164471865401/250000000000), 4.2 s
+OK   cert_rect_r1_1_H_deg24_m640.json                           kappa_low 636618609939/1000000000000 (stored 636618609939/1000000000000), 4.9 s
+OK   cert_rect_r3_4_H_deg24_m640.json                           kappa_low 5092948859/8000000000 (stored 5092948859/8000000000), 4.8 s
+OK   cert_rect_r5_8_G_deg32_m80.json                            kappa_low 636712977439/1000000000000 (stored 636712977439/1000000000000), 4.8 s
+OK   cert_rect_r7_8_H_deg24_m640.json                           kappa_low 318309304853/500000000000 (stored 318309304853/500000000000), 4.9 s
+OK   cert_lshape_m20_deg32.json                                 kappa_low 203768586049/250000000000 (stored 203768586049/250000000000), 5.9 s
+OK   cert_rect2x1_m20_deg32.json                                kappa_low 70005615629/100000000000 (stored 70005615629/100000000000), 2.6 s
+OK   cert_triangle_m80_deg16.json                               kappa_low 206743611371/250000000000 (stored 206743611371/250000000000), 2.3 s
+OK   cert_squarehole_d32_L32_m40_n14.json                       kappa_low 59505390267/62500000000 (stored 59505390267/62500000000), 26.0 s
+OK   cert_squarehole_d6_L6_m20_n3.json                          kappa_low 951895821127/1000000000000 (stored 951895821127/1000000000000), 6.9 s
+== 5. data files rebuilt with the packaged builder(s)
+     rebuild lsh_r002.npz with final builder differs (85c424fcce593b86); see rebuild_orig line
+OK   rebuild_orig lsh_r002.npz (lbb_polygon_build_data_round2.py) bit-identical
+     rebuild rect_r002.npz with final builder differs (015f8d6f90de6e67); see rebuild_orig line
+OK   rebuild_orig rect_r002.npz (lbb_polygon_build_data_round2.py) bit-identical
+OK   rebuild rect_r1_2_t16.npz (lbb_polygon_build_data.py)      bit-identical
+OK   rebuild rect_r1_4_n64.npz (lbb_polygon_build_data.py)      bit-identical
+OK   rebuild rect_r1_4_t16.npz (lbb_polygon_build_data.py)      bit-identical
+OK   rebuild rect_r3_4_n256.npz (lbb_polygon_build_data.py)     bit-identical
+OK   rebuild rect_r3_4_n512.npz (lbb_polygon_build_data.py)     bit-identical
+OK   rebuild rect_r3_8_n64.npz (lbb_polygon_build_data.py)      bit-identical
+OK   rebuild rect_r3_8_t16.npz (lbb_polygon_build_data.py)      bit-identical
+OK   rebuild rect_r5_8_t64.npz (lbb_polygon_build_data.py)      bit-identical
+OK   rebuild rect_r7_8_n256.npz (lbb_polygon_build_data.py)     bit-identical
+OK   rebuild rect_r7_8_n512.npz (lbb_polygon_build_data.py)     bit-identical
+OK   rebuild rect_r9_16_t16.npz (lbb_polygon_build_data.py)     bit-identical
+OK   rebuild rectc_r1_2_t16.npz (lbb_polygon_build_data.py)     bit-identical
+OK   rebuild rectc_r9_16_t16.npz (lbb_polygon_build_data.py)    bit-identical
+OK   rebuild sq3_r02.npz (lbb_polygon_build_data.py)            bit-identical
+OK   rebuild_orig sq3_r02.npz (lbb_polygon_build_data_round4.py) bit-identical
+     rebuild sq_r08_p16.npz with final builder differs (9a731e61ef2f884e); see rebuild_orig line
+OK   rebuild_orig sq_r08_p16.npz (lbb_polygon_build_data_round2.py) bit-identical
+OK   rebuild sqf_n128.npz (lbb_polygon_build_data.py)           bit-identical
+OK   rebuild_orig sqf_n128.npz (lbb_polygon_build_data_round4.py) bit-identical
+OK   rebuild sqf_n256.npz (lbb_polygon_build_data.py)           bit-identical
+OK   rebuild_orig sqf_n256.npz (lbb_polygon_build_data_round4.py) bit-identical
+OK   rebuild sqf_n512.npz (lbb_polygon_build_data.py)           bit-identical
+OK   rebuild sqf_n64.npz (lbb_polygon_build_data.py)            bit-identical
+OK   rebuild_orig sqf_n64.npz (lbb_polygon_build_data_round4.py) bit-identical
+OK   rebuild sqh3_r08.npz (lbb_polygon_build_data.py)           bit-identical
+OK   rebuild_orig sqh3_r08.npz (lbb_polygon_build_data_round4.py) bit-identical
+== 6. Stokes (small meshes)
+OK   Stokes square s=4 alpha=4                                  max rel. deviation of etaR, etaD, Eu, Ep: 0.0e+00
+OK   Stokes square s=8 alpha=4                                  max rel. deviation of etaR, etaD, Eu, Ep: 0.0e+00
+OK   Stokes square s=16 alpha=4                                 max rel. deviation of etaR, etaD, Eu, Ep: 0.0e+00
+OK   lambda1 lshape h=1/8                                       9.3620071023 vs stored 9.3620071023
+
+summary: 55 OK, 0 FAIL, 3 not run / informational

@@ -1,0 +1,102 @@
+⚠ [8974/8993] Replayed LbbReliab.Bergman.Disk
+
+
+
+⚠ [8978/8993] Replayed LbbReliab.Bergman.IBPGeneral
+
+
+
+
+⚠ [8979/8993] Replayed LbbReliab.Bergman.Assemble
+warning: LbbReliab/Bergman/Assemble.lean:58:2: Try this: 
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+warning: LbbReliab/Bergman/Assemble.lean:175:2: Try this: 
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+warning: LbbReliab/Bergman/Assemble.lean:190:2: Try this: 
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+warning: LbbReliab/Bergman/Assemble.lean:223:2: Try this: 
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+warning: LbbReliab/Bergman/Assemble.lean:263:2: Try this: 
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+⚠ [8983/8993] Replayed Lbbcheck.Checker
+warning: Lbbcheck/Checker.lean:294:30: This simp argument is unused:
+  hlamdef
+
+  [apply] simp only [hδdef, rDelta, htdef, hqQdef, hqEdef, hf2def, rEps]
+
+warning: Lbbcheck/Checker.lean:294:62: This simp argument is unused:
+  hf2def
+
+  [apply] simp only [hδdef, rDelta, hlamdef, htdef, hqQdef, hqEdef, rEps]
+
+ℹ [8984/8993] Replayed Lbbcheck.CertSqf64Eval
+info: Lbbcheck/CertSqf64Eval.lean:24:0: 'sqf64Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf64Ok_true._native.native_decide.ax_1_1]
+ℹ [8985/8993] Replayed Lbbcheck.CertSqf256Eval
+info: Lbbcheck/CertSqf256Eval.lean:24:0: 'sqf256Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256Ok_true._native.native_decide.ax_1_1]
+ℹ [8987/8993] Replayed Lbbcheck.CertSqf64
+info: Lbbcheck/CertSqf64.lean:31:0: 'Lbb.final_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/CertSqf64.lean:32:0: 'LbbCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/CertSqf64.lean:33:0: 'sqf64Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf64Ok_true._native.native_decide.ax_1_1]
+info: Lbbcheck/CertSqf64.lean:34:0: 'sqf64_final' depends on axioms: [propext, Classical.choice, Quot.sound, sqf64Ok_true._native.native_decide.ax_1_1]
+ℹ [8988/8993] Replayed Lbbcheck.CertSqf256
+info: Lbbcheck/CertSqf256.lean:31:0: 'Lbb.final_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/CertSqf256.lean:32:0: 'LbbCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/CertSqf256.lean:33:0: 'sqf256Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256Ok_true._native.native_decide.ax_1_1]
+info: Lbbcheck/CertSqf256.lean:34:0: 'sqf256_final' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256Ok_true._native.native_decide.ax_1_1]
+⚠ [8991/8993] Replayed LbbFull.Sqf64Inst
+warning: LbbFull/Sqf64Inst.lean:36:37: Variable name `hs` is not explicitly referenced.
+
+  [apply] _hs
+
+
+
+
+
+
+
+
+
+
+
+
+⚠ [8992/8993] Replayed LbbFull.MeshGeneral
+
+
+
+
+warning: LbbFull/MeshGeneral.lean:287:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+warning: LbbFull/MeshGeneral.lean:293:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+
+⚠ [8993/8993] Built LbbFull.Sqf64Cover (24s)
+
+warning: LbbFull/Sqf64Cover.lean:207:62: Variable name `x` is not explicitly referenced.
+
+  [apply] _x
+
+
+Build completed successfully (8993 jobs).
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:32.84
+	Maximum resident set size (kbytes): 6712884
+__DONE__

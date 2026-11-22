@@ -1,0 +1,100 @@
+{
+ "run_id": "R5.cert_rect_r3_4_n256_nref2",
+ "host": "server-B",
+ "verifier": "verifier/lbb_polygon_certify.py",
+ "verifier_sha256": "f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b",
+ "data_file": "data/rect_r3_4_n256.npz",
+ "data_sha256": "70ff91c9b622999a441bd8561be34530479d6cf79f7ce60328c78e5006b4c6a2",
+ "software_line_from_log": "python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 5",
+ "original_command": [
+  "cert_rect_r3_4_n256_nref2\t~/App/lbbrect/env/bin/python lbb_polygon_certify.py --weight matrix --data p2/rect_r3_4_n256.npz --kappa0 12733/20000 --nref 2 --procs 5 --log c5/cert_rect_r3_4_n256_nref2.log"
+ ],
+ "original_command_files": [
+  "jobs.txt"
+ ],
+ "rerun_command_from_supplement_root": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python verifier/lbb_polygon_certify.py --weight matrix --data data/rect_r3_4_n256.npz --kappa0 12733/20000 --nref 2 --procs 5 --log rerun_cert_rect_r3_4_n256_nref2.log",
+ "per_kappa0_from_log": [
+  {
+   "kappa0": "12733/20000",
+   "corrector_sha256": "0a0e4e4b420438d633337fe44f863a2cc5e7254558fba1296aed6fd052370fe3",
+   "Lambda_up_plus_eps": "0.956921696",
+   "result": "RESULT: CERTIFIED   kappa <= kappa0 = 12733/20000 = 0.636650 ;   beta^2 >= (1-kappa0)/2 = 7267/40000 = 0.181675 ;   beta >= 0.426233 (rounded down)   [matrix weight]"
+  }
+ ],
+ "total_wall_s": "3196",
+ "peak_memory_GB": "21.0",
+ "certified_entries": [
+  {
+   "round": 5,
+   "weight": "matrix",
+   "domain": "rectangle R_r, r = 3/4: (0,2) x (0,3/2)",
+   "r": "3/4",
+   "boundary_polygons": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      "3/2"
+     ],
+     [
+      0,
+      "3/2"
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "fine-fan (three free rings, four passive rings)",
+   "design": "corner fans with 256 sectors per right angle, rmin 0.2, nfree 3, npass 4, hc_rel 0.3 (builder version 2); theta_max 0.4",
+   "kappa0": "12733/20000",
+   "kappa0_float": 0.63665,
+   "corrector_space": "continuous P2, nref = 2, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 6189,
+    "mesh_triangles": 12324,
+    "triangles_w_zero": 5092,
+    "lossy_passive_triangles": 7120,
+    "active_triangles": 112,
+    "cells": 112,
+    "taylor_centres": 24,
+    "p": 12,
+    "N": 312,
+    "theta_max": 0.392702,
+    "fine_triangles": 197184,
+    "nref": 2,
+    "corrector_interior_nodes": 394161,
+    "passive_constant_max_w_lossy": 0.636623833113,
+    "real_functionals_2N": 624,
+    "eta": "2^-7",
+    "c_min": 2.616689e-05
+   },
+   "lambda_1": 0.949095388,
+   "eps": 0.007817968,
+   "Lambda_up_plus_eps": 0.956921696,
+   "log": "cert_rect_r3_4_n256_nref2.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix), unchanged (sha256 f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b)",
+   "data_file": "rect_r3_4_n256.npz",
+   "data_sha256": "70ff91c9b622999a441bd8561be34530479d6cf79f7ce60328c78e5006b4c6a2",
+   "data_builder_options": "--domain rect_r3_4 --nsec 256 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12",
+   "data_builder_sha256": "4bb25b86ee3af465054b9b46e43d8aca44056d6618f2e31370e7df1de6bf0684",
+   "compute_target": "ssh:server-B",
+   "processes": 5,
+   "beta_sq_lower": "7267/40000",
+   "beta_lower_rounded_down": 0.426233,
+   "margin": 0.043078304,
+   "wall_time_s": 3196,
+   "wall_time_note": "whole run",
+   "peak_memory_GB": 21.0,
+   "id": "R5:rect_r3_4_n256:nref2:12733/20000:matrix",
+   "data_path_on_host": "~/App/lbbrect/work/p2/rect_r3_4_n256.npz",
+   "data_sha256_matches_file": true,
+   "max_rss_single_process_GB_time_v": 21.0
+  }
+ ]
+}

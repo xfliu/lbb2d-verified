@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "lbb2d-verified: certificates for verified two-sided bounds of the inf-sup constant on planar polygons"
+authors:
+  - family-names: Liu
+    given-names: Xuefeng
+    affiliation: "Tokyo Woman's Christian University"
+repository-code: "https://github.com/xfliu/lbb2d-verified"
+license: MIT

@@ -1,0 +1,58 @@
+{
+ "domain": "square_hole",
+ "description": "square (-1,1)^2 minus the closed square [-1/2,1/2]^2",
+ "deg": 6,
+ "L": 6,
+ "M": 20,
+ "n_list": [
+  2,
+  6,
+  12
+ ],
+ "ncoef": 36,
+ "prec_bits": 256,
+ "tol_bits": 90,
+ "kappa_low": 0.951895821127,
+ "kappa_low_exact": "951895821127/1000000000000",
+ "beta2_up": 0.0240520894365,
+ "beta_up": 0.155087360661,
+ "beta_up_exact": "155087360661/1000000000000",
+ "quotient_mid": 0.9518958211306524,
+ "quotient_rad": 2.6935731020965833e-27,
+ "kappa_float_trial": 0.9518958211306524,
+ "I1": [
+  -2.3368555665853855e-15,
+  -7.215464803136917e-15
+ ],
+ "I2": [
+  0.9518958211306521,
+  -2.381925342400924e-16
+ ],
+ "N": 0.9999999999999997,
+ "rad_I1": 4.966070554436414e-28,
+ "rad_I2": 2.5036361486163675e-27,
+ "rad_N": 1.3715314677249656e-27,
+ "n_eval": 30032,
+ "runtime_s": 6.8724188804626465,
+ "log": [
+  "CERTIFY square_hole (square (-1,1)^2 minus the closed square [-1/2,1/2]^2); precision 256 bits; polynomial degree 6; Laurent terms 6; corner exponents -1 + n/20, n in [2, 6, 12]; 36 coefficients",
+  "  geometry: outer loop convex and counter-clockwise, hole convex, clockwise and strictly inside (certified)",
+  "  branch cuts: certified outside the closed domain (except for the corner itself) for all corners; centre of the Laurent terms certified strictly inside the hole",
+  "  corner 0: two half edges integrated, 4058 integrand evaluations, 0.9 s; radii 4.79e-28",
+  "  corner 1: two half edges integrated, 4058 integrand evaluations, 0.9 s; radii 4.79e-28",
+  "  corner 2: two half edges integrated, 4058 integrand evaluations, 0.9 s; radii 4.79e-28",
+  "  corner 3: two half edges integrated, 4058 integrand evaluations, 0.9 s; radii 4.79e-28",
+  "  corner 4: two half edges integrated, 3450 integrand evaluations, 0.9 s; radii 2.30e-28",
+  "  corner 5: two half edges integrated, 3450 integrand evaluations, 0.9 s; radii 2.30e-28",
+  "  corner 6: two half edges integrated, 3450 integrand evaluations, 0.9 s; radii 2.31e-28",
+  "  corner 7: two half edges integrated, 3450 integrand evaluations, 0.9 s; radii 2.30e-28",
+  "  area                  3.000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "  I1 = int g dA         [-2.336855566585e-15 +/- 7.37e-28] + [-7.215464803137e-15 +/- 4.34e-28]j   (integrated; no closed form with holes)",
+  "  I2 = int g^2 dA       [0.95189582113065206199240981 +/- 5.93e-27] + [-2.3819253424e-16 +/- 1.87e-27]j",
+  "  N  = int |g|^2 dA     [0.99999999999999968792197901 +/- 5.78e-27]   (imaginary part encloses 0, radius 9.7e-28)",
+  "  floating-point values of the same integrals (quadrature, not part of the proof): I1 [-2.3348696125125284e-15, -7.209022875181992e-15], I2 [0.9518958211306521, -2.4086737107891637e-16], N 0.9999999999999997",
+  "  quotient enclosure    [0.95189582113065235905817386 +/- 5.15e-27]",
+  "  CERTIFIED  kappa >= 0.951895821127   (exact rational 951895821127/1000000000000);   beta^2 <= 0.024052089437;   beta <= 0.155087360661",
+  "  total time 6.9 s, 30032 integrand evaluations"
+ ]
+}

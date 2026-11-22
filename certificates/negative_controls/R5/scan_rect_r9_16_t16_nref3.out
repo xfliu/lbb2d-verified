@@ -1,0 +1,9 @@
+=== lbb_polygon_certify: data = p6/rect_r9_16_t16.npz (sha256 0a8fcc4d97a4cb4dfa1d8e82483a71b2c87a5d19142dbfe4aaa31ed868cfcc03)
+python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 5
+SCAN MODE: floating-point predictions only -- nothing below is certified
+weight: MATRIX  C = kappa0 I - W_w on passive triangles (revision 4)
+[A] boundary: 1 simple closed polygon(s) (1 outer, 0 hole(s)), 4 sides, verified simple and disjoint; mesh: 1391 vertices, 2612 triangles tile the closure of Omega exactly (area*2^(2K+1) = 1266637395197952)
+[A] multiplier: w_T = 0 exactly on 1984 triangles; lossy passive: 288; active: 340 (split into 340 cells, max refinement level 0)
+[A] max |w_T| over lossy passive triangles <= 0.637643642795 ;  max |w_T| over active <= 9.412695
+[A] Taylor centres: 79 (each disk D(a,R_a) verified inside the polygon), degree p = 12, functionals N = 1027, theta_max = 0.368972
+RESULT: NOT CERTIFIED -- verification aborted: CheckFailed: coordinate range (int64 safety)

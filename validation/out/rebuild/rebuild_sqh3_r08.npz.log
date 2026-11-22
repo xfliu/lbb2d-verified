@@ -1,0 +1,3 @@
+  multiplier: 2988 triangles, 292 free nodes, kb=0.640729, per-corner [0.640729 0.640729 0.640729 0.640729 0.316517 0.316517 0.316517 0.316517], active 448, max|w| active 18.963, PZ(w!=0) area 1.666e-02
+written ../validation/out/rebuild/rebuild_sqh3_r08.npz {'domain': 'sqhole', 'n_tri': 2988, 'n_active': 448, 'n_cells': 448, 'n_centres': 100, 'N': 1300, 'theta_max': 0.3988283011521671, 'kb_float': 0.6407289144321108, 'nsplit': 0, 'max_w_active': 18.96268279125911}
+exit 0

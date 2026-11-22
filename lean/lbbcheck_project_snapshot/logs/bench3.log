@@ -1,0 +1,9 @@
+read 25 ms, parse 2038 ms, n = 572
+check = true  (17154 ms, cp=0, T=8)
+WALL 19.23 s MAXRSS 214616 KB
+read 24 ms, parse 1899 ms, n = 572
+check = true  (16119 ms, cp=1, T=8)
+WALL 18.06 s MAXRSS 663120 KB
+read 25 ms, parse 1806 ms, n = 572
+check = true  (148386 ms, cp=0, T=1)
+WALL 150.25 s MAXRSS 211264 KB

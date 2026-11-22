@@ -1,0 +1,23 @@
+	Command being timed: "bash -c ~/App/lbbrect/env/bin/python lbb_polygon_certify.py --weight matrix --data p1/rect_r3_8_n64.npz --kappa0 8051/10000,8053/10000 --nref 2 --procs 6 --log c1/cert_rect_r3_8_n64_nref2.log"
+	User time (seconds): 24153.80
+	System time (seconds): 1782.58
+	Percent of CPU this job got: 522%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:22:42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 8882744
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 116903513
+	Voluntary context switches: 157889
+	Involuntary context switches: 15743
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 208
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

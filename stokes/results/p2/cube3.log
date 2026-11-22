@@ -1,0 +1,34 @@
+domain=cube d=3 ks=3 kf=7 CF<=0.36755259694786147 (exact 3pi^2/4) beta_lo=0.340587 beta_cmp=NaN [none computed] threads=8
+  s=1 alpha=1 etaD=2.060920e+00 sigG=3.837024e+00 fdiv=3.964067e+00 etaR=5.294027e+00 Eu=8.040045e+00 Ep=3.331046e+01 guar=true
+  s=1 alpha=4 etaD=2.060920e+00 sigG=3.891017e+00 fdiv=3.931379e+00 etaR=5.336006e+00 Eu=8.067748e+00 Ep=3.343371e+01 guar=true
+DONE s=1 nt=48 best alpha=1 Eu=8.040045e+00 Ep=3.331046e+01 true=(4.1045e+00,2.7540e-01) wall=30.8s (TH 4.3, flux 2.6, verify 3.1) bdry-only cells=0
+  s=2 alpha=1 etaD=5.346288e-01 sigG=1.433692e+00 fdiv=5.978791e-01 etaR=1.653444e+00 Eu=2.279895e+00 Ep=9.463579e+00 guar=true
+  s=2 alpha=4 etaD=5.346288e-01 sigG=1.438325e+00 fdiv=5.909075e-01 etaR=1.655515e+00 Eu=2.281397e+00 Ep=9.469658e+00 guar=true
+DONE s=2 nt=384 best alpha=1 Eu=2.279895e+00 Ep=9.463579e+00 true=(1.4230e+00,3.6397e-01) wall=20.3s (TH 0.1, flux 0.9, verify 2.3) bdry-only cells=0
+  s=4 alpha=1 etaD=2.165232e-01 sigG=4.115867e-01 fdiv=7.747755e-02 etaR=4.400638e-01 Eu=7.731853e-01 Ep=3.158662e+00 guar=true
+  s=4 alpha=4 etaD=2.165232e-01 sigG=4.119087e-01 fdiv=7.640186e-02 etaR=4.399904e-01 Eu=7.731436e-01 Ep=3.158446e+00 guar=true
+DONE s=4 nt=3072 best alpha=4 Eu=7.731436e-01 Ep=3.158446e+00 true=(4.1029e-01,5.9147e-02) wall=39.3s (TH 0.7, flux 7.0, verify 13.7) bdry-only cells=0
+ALL_DONE
+	Command being timed: "julia --project=$HOME/Workspace/Julia_LIB/Lib/VFEM.jl -t 8 ../run_case.jl cube 1,2,4 3 1,4"
+	User time (seconds): 254.46
+	System time (seconds): 19.36
+	Percent of CPU this job got: 244%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:51.96
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3814716
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 8728232
+	Voluntary context switches: 16968
+	Involuntary context switches: 731
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 72
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

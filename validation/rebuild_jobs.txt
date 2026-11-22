@@ -1,0 +1,30 @@
+rebuild lsh_r002.npz verifier/lbb_polygon_build_data.py --domain lshape --K 24 --Km 44 --rmin 0.002 --nfree 2 --npass 3 --theta_max 0.4 --p 12 --nref 1
+rebuild_orig lsh_r002.npz verifier/builder_versions/lbb_polygon_build_data_round2.py --domain lshape --K 24 --Km 44 --rmin 0.002 --nfree 2 --npass 3 --theta_max 0.4 --p 12 --nref 1
+rebuild rect_r002.npz verifier/lbb_polygon_build_data.py --domain rect2x1 --K 24 --Km 44 --rmin 0.002 --nfree 2 --npass 3 --theta_max 0.4 --p 12 --nref 1
+rebuild_orig rect_r002.npz verifier/builder_versions/lbb_polygon_build_data_round2.py --domain rect2x1 --K 24 --Km 44 --rmin 0.002 --nfree 2 --npass 3 --theta_max 0.4 --p 12 --nref 1
+rebuild rect_r1_2_t16.npz verifier/lbb_polygon_build_data.py --domain rect_r1_2 --nsec 16 --rmin 0.002 --nfree 2 --npass 3 --theta_max 0.4 --p 12
+rebuild rect_r1_4_n64.npz verifier/lbb_polygon_build_data.py --domain rect_r1_4 --nsec 64 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12
+rebuild rect_r1_4_t16.npz verifier/lbb_polygon_build_data.py --domain rect_r1_4 --nsec 16 --rmin 0.002 --nfree 2 --npass 3 --theta_max 0.4 --p 12
+rebuild rect_r3_4_n256.npz verifier/lbb_polygon_build_data.py --domain rect_r3_4 --nsec 256 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12
+rebuild rect_r3_4_n512.npz verifier/lbb_polygon_build_data.py --domain rect_r3_4 --nsec 512 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12
+rebuild rect_r3_8_n64.npz verifier/lbb_polygon_build_data.py --domain rect_r3_8 --nsec 64 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12
+rebuild rect_r3_8_t16.npz verifier/lbb_polygon_build_data.py --domain rect_r3_8 --nsec 16 --rmin 0.002 --nfree 2 --npass 3 --theta_max 0.4 --p 12
+rebuild rect_r5_8_t64.npz verifier/lbb_polygon_build_data.py --domain rect_r5_8 --nsec 64 --rmin 0.002 --nfree 2 --npass 3 --theta_max 0.4 --p 12
+rebuild rect_r7_8_n256.npz verifier/lbb_polygon_build_data.py --domain rect_r7_8 --nsec 256 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12
+rebuild rect_r7_8_n512.npz verifier/lbb_polygon_build_data.py --domain rect_r7_8 --nsec 512 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12
+rebuild rect_r9_16_t16.npz verifier/lbb_polygon_build_data.py --domain rect_r9_16 --nsec 16 --rmin 0.002 --nfree 2 --npass 3 --theta_max 0.4 --p 12
+rebuild rectc_r1_2_t16.npz verifier/lbb_polygon_build_data.py --domain rectc_r1_2 --nsec 16 --rmin 0.002 --nfree 2 --npass 3 --theta_max 0.4 --p 12
+rebuild rectc_r9_16_t16.npz verifier/lbb_polygon_build_data.py --domain rectc_r9_16 --nsec 16 --rmin 0.002 --nfree 2 --npass 3 --theta_max 0.4 --p 12
+rebuild sq3_r02.npz verifier/lbb_polygon_build_data.py --domain square --K 24 --Km 44 --rmin 0.02 --nfree 2 --npass 3 --theta_max 0.4 --p 12
+rebuild_orig sq3_r02.npz verifier/builder_versions/lbb_polygon_build_data_round4.py --domain square --K 24 --Km 44 --rmin 0.02 --nfree 2 --npass 3 --theta_max 0.4 --p 12
+rebuild sq_r08_p16.npz verifier/lbb_polygon_build_data.py --domain square --K 20 --Km 40 --rmin 0.08 --nfree 2 --npass 2 --theta_max 0.5 --p 16 --nref 1
+rebuild_orig sq_r08_p16.npz verifier/builder_versions/lbb_polygon_build_data_round2.py --domain square --K 20 --Km 40 --rmin 0.08 --nfree 2 --npass 2 --theta_max 0.5 --p 16 --nref 1
+rebuild sqf_n128.npz verifier/lbb_polygon_build_data.py --domain square --nsec 128 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12
+rebuild_orig sqf_n128.npz verifier/builder_versions/lbb_polygon_build_data_round4.py --domain square --nsec 128 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12
+rebuild sqf_n256.npz verifier/lbb_polygon_build_data.py --domain square --nsec 256 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12
+rebuild_orig sqf_n256.npz verifier/builder_versions/lbb_polygon_build_data_round4.py --domain square --nsec 256 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12
+rebuild sqf_n512.npz verifier/lbb_polygon_build_data.py --domain square --nsec 512 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12
+rebuild sqf_n64.npz verifier/lbb_polygon_build_data.py --domain square --nsec 64 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12
+rebuild_orig sqf_n64.npz verifier/builder_versions/lbb_polygon_build_data_round4.py --domain square --nsec 64 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12
+rebuild sqh3_r08.npz verifier/lbb_polygon_build_data.py --domain sqhole --nsec 8 --rmin 0.08 --nfree 2 --npass 3 --theta_max 0.4 --p 12
+rebuild_orig sqh3_r08.npz verifier/builder_versions/lbb_polygon_build_data_round4.py --domain sqhole --nsec 8 --rmin 0.08 --nfree 2 --npass 3 --theta_max 0.4 --p 12

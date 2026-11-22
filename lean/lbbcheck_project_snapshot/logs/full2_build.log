@@ -1,0 +1,180 @@
+ℹ [8965/8974] Replayed Lbbcheck.LevelA
+info: Lbbcheck/LevelA.lean:337:0: 'LbbLevelA.lower_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:338:0: 'LbbLevelA.upper_of_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:339:0: 'LbbLevelA.cert2d_01' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:340:0: 'LbbLevelA.cert2d_02' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:341:0: 'LbbLevelA.cert2d_03' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:342:0: 'LbbLevelA.cert2d_04' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:343:0: 'LbbLevelA.cert2d_05' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:344:0: 'LbbLevelA.cert2d_06' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:345:0: 'LbbLevelA.cert2d_07' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:346:0: 'LbbLevelA.cert2d_08' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:347:0: 'LbbLevelA.cert2d_09' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:348:0: 'LbbLevelA.cert2d_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:349:0: 'LbbLevelA.cert2d_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:350:0: 'LbbLevelA.cert2d_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:351:0: 'LbbLevelA.cert2d_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:352:0: 'LbbLevelA.cert2d_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:353:0: 'LbbLevelA.cert2d_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:354:0: 'LbbLevelA.cert2d_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:355:0: 'LbbLevelA.cert2d_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:356:0: 'LbbLevelA.cert2d_18' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:357:0: 'LbbLevelA.cert2d_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:358:0: 'LbbLevelA.cert2d_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:359:0: 'LbbLevelA.cert2d_21' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:360:0: 'LbbLevelA.cert2d_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:361:0: 'LbbLevelA.cert2d_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:362:0: 'LbbLevelA.cert2d_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:363:0: 'LbbLevelA.cert2d_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:364:0: 'LbbLevelA.cert2d_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:365:0: 'LbbLevelA.cert2d_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:366:0: 'LbbLevelA.cert2d_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:367:0: 'LbbLevelA.cert2d_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:368:0: 'LbbLevelA.cert2d_30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:369:0: 'LbbLevelA.cert2d_31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:370:0: 'LbbLevelA.cert2d_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:371:0: 'LbbLevelA.cert2d_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:372:0: 'LbbLevelA.cert2d_34' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:373:0: 'LbbLevelA.cert2d_35' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:374:0: 'LbbLevelA.cert2d_36' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:375:0: 'LbbLevelA.cert2d_37' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:376:0: 'LbbLevelA.trial3d_box211_d04' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:377:0: 'LbbLevelA.trial3d_box211_d08' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:378:0: 'LbbLevelA.trial3d_box211_d12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:379:0: 'LbbLevelA.trial3d_box211_d16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:380:0: 'LbbLevelA.trial3d_box211_d20' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:381:0: 'LbbLevelA.trial3d_box211_d24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:382:0: 'LbbLevelA.trial3d_box211_d28' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:383:0: 'LbbLevelA.trial3d_box211_d30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:384:0: 'LbbLevelA.trial3d_box211_d32' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:385:0: 'LbbLevelA.trial3d_box211_d34' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:386:0: 'LbbLevelA.trial3d_box211_d36' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:387:0: 'LbbLevelA.trial3d_cube_d04' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:388:0: 'LbbLevelA.trial3d_cube_d08' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:389:0: 'LbbLevelA.trial3d_cube_d12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:390:0: 'LbbLevelA.trial3d_cube_d16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:391:0: 'LbbLevelA.trial3d_cube_d20' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:392:0: 'LbbLevelA.trial3d_cube_d24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:393:0: 'LbbLevelA.trial3d_cube_d28' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:394:0: 'LbbLevelA.trial3d_cube_d30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:395:0: 'LbbLevelA.trial3d_cube_d32' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:396:0: 'LbbLevelA.trial3d_cube_d34' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:397:0: 'LbbLevelA.trial3d_cube_d36' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:398:0: 'LbbLevelA.trial3d_fichera_d04' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:399:0: 'LbbLevelA.trial3d_fichera_d08' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:400:0: 'LbbLevelA.trial3d_fichera_d12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:401:0: 'LbbLevelA.trial3d_fichera_d16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:402:0: 'LbbLevelA.trial3d_fichera_d18' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:403:0: 'LbbLevelA.trial3d_fichera_d20' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:404:0: 'LbbLevelA.trial3d_lprism_d04' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:405:0: 'LbbLevelA.trial3d_lprism_d08' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:406:0: 'LbbLevelA.trial3d_lprism_d12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:407:0: 'LbbLevelA.trial3d_lprism_d16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:408:0: 'LbbLevelA.trial3d_lprism_d20' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:409:0: 'LbbLevelA.trial3d_lprism_d22' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:410:0: 'LbbLevelA.trial3d_lprism_d24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:411:0: 'LbbLevelA.trial3d_cube_d38' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:412:0: 'LbbLevelA.trial3d_cube_d40' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:413:0: 'LbbLevelA.trial3d_box211_d38' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:414:0: 'LbbLevelA.trial3d_box211_d40' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:415:0: 'LbbLevelA.trial3d_cube_d44' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:416:0: 'LbbLevelA.trial3d_cube_d48' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8968/8974] Replayed Lbbcheck.Checker
+warning: Lbbcheck/Checker.lean:98:36: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Lbbcheck/Checker.lean:329:30: This simp argument is unused:
+  hlamdef
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hδdef, rDelta, htdef, hqQdef, hqEdef, hf2def, rEps]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lbbcheck/Checker.lean:329:62: This simp argument is unused:
+  hf2def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hδdef, rDelta, hlamdef, htdef, hqQdef, hqEdef, rEps]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8969/8974] Replayed Lbbcheck.Poly3
+warning: Lbbcheck/Poly3.lean:58:55: This simp argument is unused:
+  smul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mono, dT, Derivation.leibniz, pderiv_C, add_zero, smul_eq_mul, pderiv_X_pow_self,
+    pderiv_X_pow_ne (by decide : (0 : Fin 3) ≠ 1), pderiv_X_pow_ne (by decide : (0 : Fin 3) ≠ 2),
+    pderiv_X_pow_ne (by decide : (1 : Fin 3) ≠ 0), pderiv_X_pow_ne (by decide : (1 : Fin 3) ≠ 2),
+    pderiv_X_pow_ne (by decide : (2 : Fin 3) ≠ 0), pderiv_X_pow_ne (by decide : (2 : Fin 3) ≠ 1), map_mul, map_natCast,
+    Fin.reduceFinMk, Fin.isValue]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lbbcheck/Poly3.lean:58:66: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mono, dT, Derivation.leibniz, pderiv_C, smul_zero, smul_eq_mul, pderiv_X_pow_self,
+    pderiv_X_pow_ne (by decide : (0 : Fin 3) ≠ 1), pderiv_X_pow_ne (by decide : (0 : Fin 3) ≠ 2),
+    pderiv_X_pow_ne (by decide : (1 : Fin 3) ≠ 0), pderiv_X_pow_ne (by decide : (1 : Fin 3) ≠ 2),
+    pderiv_X_pow_ne (by decide : (2 : Fin 3) ≠ 0), pderiv_X_pow_ne (by decide : (2 : Fin 3) ≠ 1), map_mul, map_natCast,
+    Fin.reduceFinMk, Fin.isValue]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8970/8974] Built Lbbcheck.TrialCubeD08 (15s)
+warning: Lbbcheck/TrialCubeD08.lean:150:36: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Lbbcheck/TrialCubeD08.lean:177:0: 'TrialCubeD08.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/TrialCubeD08.lean:178:0: 'TrialCubeD08.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/TrialCubeD08.lean:179:0: 'TrialCubeD08.qboundC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/TrialCubeD08.lean:180:0: 'TrialCubeD08.mean0' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8971/8974] Built Lbbcheck.TrialCubeD16 (26s)
+warning: Lbbcheck/TrialCubeD16.lean:524:36: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Lbbcheck/TrialCubeD16.lean:551:0: 'TrialCubeD16.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/TrialCubeD16.lean:552:0: 'TrialCubeD16.quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD16.mean0._native.native_decide.ax_1_1,
+ TrialCubeD16.qboundC._native.native_decide.ax_1_1]
+info: Lbbcheck/TrialCubeD16.lean:553:0: 'TrialCubeD16.qboundC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD16.qboundC._native.native_decide.ax_1_1]
+info: Lbbcheck/TrialCubeD16.lean:554:0: 'TrialCubeD16.mean0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD16.mean0._native.native_decide.ax_1_1]
+⚠ [8972/8974] Built Lbbcheck.TrialCubeD24 (173s)
+warning: Lbbcheck/TrialCubeD24.lean:1458:36: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Lbbcheck/TrialCubeD24.lean:1485:0: 'TrialCubeD24.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/TrialCubeD24.lean:1486:0: 'TrialCubeD24.quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD24.mean0._native.native_decide.ax_1_1,
+ TrialCubeD24.qboundC._native.native_decide.ax_1_1]
+info: Lbbcheck/TrialCubeD24.lean:1487:0: 'TrialCubeD24.qboundC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD24.qboundC._native.native_decide.ax_1_1]
+info: Lbbcheck/TrialCubeD24.lean:1488:0: 'TrialCubeD24.mean0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD24.mean0._native.native_decide.ax_1_1]
+✔ [8973/8974] Built Lbbcheck (5.4s)
+Build completed successfully (8974 jobs).
+WALL 185.78 s  MAXRSS 9661808 KB
+EXIT 0

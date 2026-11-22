@@ -1,0 +1,59 @@
+
+warning: LbbFull/Sqf64Inst.lean:116:6: `Set.diff_eq` has been deprecated: Use `Set.sdiff_eq` instead
+
+  Set.s̲diff_eq
+error: LbbFull/Sqf64Inst.lean:159:10: failed to synthesize instance of type class
+  DecidablePred fun i => z ∈ triC i
+
+error: LbbFull/Sqf64Inst.lean:162:7: failed to synthesize instance of type class
+  DecidablePred fun i => z ∈ triC i
+
+warning: LbbFull/Sqf64Inst.lean:168:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+error: LbbFull/Sqf64Inst.lean:188:84: mod_cast has type
+  (1 - ber ↑i) ^ 2 + bei ↑i ^ 2 < (15919 / 25000) ^ 2
+but is expected to have type
+  ↑((1 - ber ↑i) ^ 2 + bei ↑i ^ 2) < (15919 / 25000) ^ 2
+error: LbbFull/Sqf64Inst.lean:251:60: Unknown identifier `div_add_div_same`
+error: LbbFull/Sqf64Inst.lean:249:49: unsolved goals
+a R : ℤ
+h : |a| + R ≤ 2 ^ 24
+h' : |↑a| + ↑R ≤ 2 ^ 24
+⊢ |↑a| / 2 ^ 24 + ↑R / 2 ^ 24 ≤ 1
+error: LbbFull/Sqf64Inst.lean:258:60: Unknown identifier `div_add_div_same`
+error: LbbFull/Sqf64Inst.lean:256:49: unsolved goals
+a R : ℤ
+h : |a| + R < 2 ^ 24
+h' : |↑a| + ↑R < 2 ^ 24
+⊢ |↑a| / 2 ^ 24 + ↑R / 2 ^ 24 < 1
+warning: LbbFull/Sqf64Inst.lean:357:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+error: LbbFull/Sqf64Inst.lean:357:19: failed to synthesize
+  Decidable (x ∈ ball (aM j) (RdM j))
+
+warning: LbbFull/Sqf64Inst.lean:360:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+error: LbbFull/Sqf64Inst.lean:365:8: failed to synthesize
+  Decidable (x ∈ ball (aM j) (RdM j))
+
+warning: LbbFull/Sqf64Inst.lean:374:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: LbbFull/Sqf64Inst.lean:374:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: LbbFull/Sqf64Inst.lean:376:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: LbbFull/Sqf64Inst.lean:376:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Some required targets logged failures:
+- LbbFull.Sqf64Inst
+error: build failed
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:56.63
+	Maximum resident set size (kbytes): 7031916
+__DONE__

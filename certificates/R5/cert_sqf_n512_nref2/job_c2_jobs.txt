@@ -1,0 +1,4 @@
+cert_sqf_n512_nref2	~/App/lbbrect/env/bin/python lbb_polygon_certify.py --weight matrix --data p1/sqf_n512.npz --kappa0 63663/100000 --nref 2 --procs 6 --log c2/cert_sqf_n512_nref2.log --dump c2/dump_sqf_n512_nref2.npz
+scan_rect_r3_4_n256_nref2	~/App/lbbrect/env/bin/python lbb_polygon_certify.py --weight matrix --data p2/rect_r3_4_n256.npz --scan 3979/6250,12733/20000,6367/10000 --nref 2 --procs 5 --log c2/scan_rect_r3_4_n256_nref2.log
+scan_rect_r7_8_n256_nref2	~/App/lbbrect/env/bin/python lbb_polygon_certify.py --weight matrix --data p2/rect_r7_8_n256.npz --scan 3979/6250,12733/20000,6367/10000 --nref 2 --procs 5 --log c2/scan_rect_r7_8_n256_nref2.log
+scan_rect_r5_8_t64_nref2	~/App/lbbrect/env/bin/python lbb_polygon_certify.py --weight matrix --data p4/rect_r5_8_t64.npz --scan 638/1000,6385/10000,639/1000,640/1000 --nref 2 --procs 5 --log c2/scan_rect_r5_8_t64_nref2.log

@@ -1,0 +1,30 @@
+✖ [8959/8959] Building LbbFull.MeshGeneral (7.0s)
+
+error: LbbFull/MeshGeneral.lean:101:2: linarith failed to find a contradiction
+P : Set ℂ
+a b c : ℝ
+h : ∀ p ∈ P, lin a b p ≤ c
+x y : ℂ
+s t : ℝ
+hs : 0 ≤ s
+ht : 0 ≤ t
+hst : s + t = 1
+hx : lin a b x ≤ c
+hy : lin a b y ≤ c
+a✝ : c < s * lin a b x + t * lin a b y
+⊢ False
+failed
+
+
+
+warning: LbbFull/MeshGeneral.lean:286:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+warning: LbbFull/MeshGeneral.lean:292:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+
+Some required targets logged failures:
+- LbbFull.MeshGeneral
+error: build failed
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.90
+	Maximum resident set size (kbytes): 6714232
+__DONE__

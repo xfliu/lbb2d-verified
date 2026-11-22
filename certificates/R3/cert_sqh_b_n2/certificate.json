@@ -1,0 +1,111 @@
+{
+ "run_id": "R3.cert_sqh_b_n2",
+ "host": "server-A",
+ "verifier": "verifier/revisions/lbb_polygon_certify_rev3_1.py",
+ "verifier_sha256": "017084927506720c96349d728d0186fd0904486e55e812ffbbbfc479c419cba0",
+ "data_file": "data/sqh_b.npz",
+ "data_sha256": "579b209c2169fc7c0a066bc5e69632d19554b4962b6da5c68d1ef435725f08bb",
+ "software_line_from_log": "python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 8",
+ "original_command": [
+  "$PY lbb_polygon_certify.py --data sqh_b.npz --kappa0 961/1000 --nref 2 --procs 8 --log cert_sqh_b_n2.log --dump dump_sqh_b_n2.npz > cert_sqh_b_n2.out 2>&1"
+ ],
+ "original_command_files": [
+  "jH2.sh"
+ ],
+ "rerun_command_from_supplement_root": "OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 LBB_THREADS=2 python verifier/revisions/lbb_polygon_certify_rev3_1.py --data data/sqh_b.npz --kappa0 961/1000 --nref 2 --procs 8 --log rerun_cert_sqh_b_n2.log --dump rerun_dump_sqh_b_n2.npz",
+ "per_kappa0_from_log": [
+  {
+   "kappa0": "961/1000",
+   "corrector_sha256": "16ffea632290d570438061381a4483de846e7ddf1a8d5c18223750f13b86e11f",
+   "Lambda_up_plus_eps": "0.999001817",
+   "result": "RESULT: CERTIFIED   kappa <= kappa0 = 961/1000 = 0.961000 ;   beta^2 >= (1-kappa0)/2 = 39/2000 = 0.019500 ;   beta >= 0.139642 (rounded down)"
+  }
+ ],
+ "total_wall_s": "2562",
+ "peak_memory_GB": "21.6",
+ "certified_entries": [
+  {
+   "round": 3,
+   "domain": "square with square hole (-1,1)^2 minus [-1/2,1/2]^2",
+   "boundary_polygons": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      -0.5,
+      -0.5
+     ],
+     [
+      -0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      -0.5
+     ]
+    ]
+   ],
+   "connectivity": "doubly connected",
+   "multiplier_design": "two-ring",
+   "design": "two-ring corner zones at all 8 corners (8 sectors per right angle, rmin 0.08, nfree 2, npass 2, hc_rel 0.4); theta_max 0.6",
+   "kappa0": "961/1000",
+   "kappa0_float": 0.961,
+   "corrector_space": "continuous P2, nref = 2",
+   "parameters": {
+    "mesh_vertices": 1208,
+    "mesh_triangles": 2228,
+    "triangles_w_zero": 1284,
+    "lossy_passive_triangles": 384,
+    "active_triangles": 560,
+    "cells": 656,
+    "taylor_centres": 128,
+    "p": 12,
+    "N": 1664,
+    "theta_max": 0.598993,
+    "nref": 2,
+    "fine_triangles": 35648,
+    "corrector_interior_nodes": 70544,
+    "eta": "2^-8",
+    "passive_constant_max_w_lossy": 0.640728920077,
+    "c_min": 0.3202711
+   },
+   "lambda_1": 0.99583978,
+   "eps": 0.003148,
+   "Lambda_up_plus_eps": 0.999001817,
+   "log": "cert_sqh_b_n2.log",
+   "script": "lbb_polygon_certify.py rev3.1",
+   "data_file": "sqh_b.npz",
+   "data_sha256": "579b209c2169fc7c0a066bc5e69632d19554b4962b6da5c68d1ef435725f08bb",
+   "compute_target": "ssh:server-A",
+   "processes": 8,
+   "beta_sq_lower": "39/2000",
+   "beta_lower_rounded_down": 0.139642,
+   "margin": 0.000998183,
+   "wall_time_s": 2562,
+   "wall_time_note": "whole run",
+   "peak_memory_GB": 21.6,
+   "id": "R3:sqh_b:nref2:961/1000",
+   "weight": "scalar"
+  }
+ ]
+}

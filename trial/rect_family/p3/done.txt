@@ -1,0 +1,33 @@
+START trial_rect_r5_8_G_deg32_m80 1795159329
+START trial_rect_r5_8_E_deg24_m160 1795159329
+START trial_rect_r5_8_H_deg24_m640 1795159329
+START trial_rect_r5_8_F_deg24_m320 1795159329
+START trial_rect_r3_4_F_deg24_m320 1795159329
+START trial_rect_r3_4_E_deg24_m160 1795159329
+END trial_rect_r3_4_F_deg24_m320 0 1795159363
+START trial_rect_r3_4_G_deg32_m80 1795159363
+END trial_rect_r5_8_H_deg24_m640 0 1795159363
+START trial_rect_r3_4_H_deg24_m640 1795159363
+END trial_rect_r5_8_F_deg24_m320 0 1795159372
+START trial_rect_r7_8_E_deg24_m160 1795159372
+END trial_rect_r3_4_E_deg24_m160 0 1795159372
+START trial_rect_r7_8_F_deg24_m320 1795159372
+END trial_rect_r5_8_E_deg24_m160 0 1795159376
+START trial_rect_r7_8_G_deg32_m80 1795159376
+END trial_rect_r5_8_G_deg32_m80 0 1795159387
+START trial_rect_r7_8_H_deg24_m640 1795159387
+END trial_rect_r3_4_H_deg24_m640 0 1795159408
+START trial_rect_r1_1_E_deg24_m160 1795159408
+END trial_rect_r7_8_E_deg24_m160 0 1795159417
+START trial_rect_r1_1_F_deg24_m320 1795159417
+END trial_rect_r7_8_F_deg24_m320 0 1795159417
+START trial_rect_r1_1_G_deg32_m80 1795159417
+END trial_rect_r7_8_H_deg24_m640 0 1795159420
+START trial_rect_r1_1_H_deg24_m640 1795159420
+END trial_rect_r3_4_G_deg32_m80 0 1795159426
+END trial_rect_r7_8_G_deg32_m80 0 1795159437
+END trial_rect_r1_1_H_deg24_m640 0 1795159457
+END trial_rect_r1_1_F_deg24_m320 0 1795159460
+END trial_rect_r1_1_E_deg24_m160 0 1795159462
+END trial_rect_r1_1_G_deg32_m80 0 1795159467
+ALLDONE

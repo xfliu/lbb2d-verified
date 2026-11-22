@@ -1,0 +1,3 @@
+MATRIX WEIGHT. pair (j,l) [part,centre,degree]            quadrature           verifier midpoint      rel.diff
+( 313,  29) [Im,  2, 1]x[Re,  2, 3]  +4.839562974572e-01   +4.838628913446e-01   7.40e-05
+worst |R_quad - R_verifier| / sqrt(R_jj R_ll) = 7.401e-05   (tolerance 5.0e-06)  ->  INCONSISTENT

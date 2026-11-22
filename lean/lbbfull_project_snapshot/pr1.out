@@ -1,0 +1,36 @@
+@disjoint_disjointed : ∀ {α : Type u_1} {ι : Type u_2} [inst : GeneralizedBooleanAlgebra α] [inst_1 : LinearOrder ι]
+  [inst_2 : LocallyFiniteOrderBot ι] (f : ι → α), Pairwise (Function.onFun Disjoint (disjointed f))
+@disjointed_subset : ∀ {α : Type u_1} {ι : Type u_2} [inst : Preorder ι] [inst_1 : LocallyFiniteOrderBot ι]
+  (f : ι → Set α) (i : ι), disjointed f i ⊆ f i
+@disjointed_le : ∀ {α : Type u_1} {ι : Type u_2} [inst : GeneralizedBooleanAlgebra α] [inst_1 : Preorder ι]
+  [inst_2 : LocallyFiniteOrderBot ι] (f : ι → α), disjointed f ≤ f
+@iUnion_disjointed : ∀ {α : Type u_1} {ι : Type u_2} [inst : PartialOrder ι] [inst_1 : LocallyFiniteOrderBot ι]
+  {f : ι → Set α}, ⋃ i, disjointed f i = ⋃ i, f i
+@MeasurableSet.disjointed : ∀ {α : Type u_1} {mα : MeasurableSpace α} {f : ℕ → Set α},
+  (∀ (i : ℕ), MeasurableSet (f i)) → ∀ (n : ℕ), MeasurableSet (disjointed f n)
+@disjointed_apply : ∀ {α : Type u_1} {ι : Type u_2} [inst : GeneralizedBooleanAlgebra α] [inst_1 : Preorder ι]
+  [inst_2 : LocallyFiniteOrderBot ι] (f : ι → α) (i : ι), disjointed f i = f i \ (Finset.Iio i).sup f
+scratch/Probe.lean:9:8: error(lean.unknownIdentifier): Unknown constant `Fin.disjointed`
+@disjointed_eq_inf_compl : ∀ {α : Type u_1} {ι : Type u_2} [inst : CompleteBooleanAlgebra α] [inst_1 : Preorder ι]
+  [inst_2 : LocallyFiniteOrderBot ι] (f : ι → α) (i : ι), disjointed f i = f i ⊓ ⨅ j, ⨅ (_ : j < i), (f j)ᶜ
+@Convex.addHaar_frontier : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E]
+  [inst_2 : MeasurableSpace E] [BorelSpace E] [FiniteDimensional ℝ E] (μ : Measure E) [μ.IsAddHaarMeasure] {s : Set E},
+  Convex ℝ s → μ (frontier s) = 0
+@convexHull_min : ∀ {𝕜 : Type u_1} {E : Type u_2} [inst : Semiring 𝕜] [inst_1 : PartialOrder 𝕜]
+  [inst_2 : AddCommMonoid E] [inst_3 : Module 𝕜 E] {s t : Set E}, s ⊆ t → Convex 𝕜 t → (convexHull 𝕜) s ⊆ t
+convex_convexHull : ∀ (𝕜 : Type u_1) {E : Type u_2} [inst : Semiring 𝕜] [inst_1 : PartialOrder 𝕜]
+  [inst_2 : AddCommMonoid E] [inst_3 : Module 𝕜 E] (s : Set E), Convex 𝕜 ((convexHull 𝕜) s)
+subset_convexHull : ∀ (𝕜 : Type u_1) {E : Type u_2} [inst : Semiring 𝕜] [inst_1 : PartialOrder 𝕜]
+  [inst_2 : AddCommMonoid E] [inst_3 : Module 𝕜 E] (s : Set E), s ⊆ (convexHull 𝕜) s
+@Rat.cast_sum : ∀ {ι : Type u_1} {α : Type u_2} [inst : DivisionRing α] [CharZero α] (s : Finset ι) (f : ι → ℚ),
+  ↑(∑ i ∈ s, f i) = ∑ i ∈ s, ↑(f i)
+Fin.ofNat : (n : ℕ) → [NeZero n] → ℕ → Fin n
+scratch/Probe.lean:17:8: error(lean.unknownIdentifier): Unknown constant `IsCompact.convexHull`
+@Finite.isCompact_convexHull : ∀ {E : Type u_1} (𝕜 : Type u_2) [inst : Field 𝕜] [inst_1 : LinearOrder 𝕜]
+  [IsStrictOrderedRing 𝕜] [inst_3 : TopologicalSpace 𝕜] [OrderClosedTopology 𝕜] [CompactIccSpace 𝕜]
+  [IsTopologicalRing 𝕜] [inst_7 : AddCommGroup E] [inst_8 : Module 𝕜 E] [inst_9 : TopologicalSpace E]
+  [IsTopologicalAddGroup E] [ContinuousSMul 𝕜 E] {s : Set E}, s.Finite → IsCompact ((convexHull 𝕜) s)
+@isOpen_biInter_finset : ∀ {X : Type u_1} {α : Type u_2} [inst : TopologicalSpace X] {s : Finset α} {f : α → Set X},
+  (∀ i ∈ s, IsOpen (f i)) → IsOpen (⋂ i ∈ s, f i)
+scratch/Probe.lean:20:84: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+__DONE__

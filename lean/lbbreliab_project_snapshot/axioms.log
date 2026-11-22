@@ -1,0 +1,162 @@
+== lake env lean AxiomsCheck.lean ==
+'LbbReliab.exists_rep_of_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.exists_rep_of_dual_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.abstract_reliability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.abstract_reliability'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.fenchel_young' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.pointwise_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.qform_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.young_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.fy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.integrated_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.integral_eq_sum_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.young_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.cells_regroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.remainder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.QSH_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.Qint_eq_QSH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.Qint_eq_MQcells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.identity_goal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.abs_le_of_re_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.re_reliability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.reliability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.kappa_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.reliability_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.reliability_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.kappa_le_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.ball_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.ball_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.ball_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.ball_moment_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.ball_poly_normsq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.taylor_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.taylor_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.taylor_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.disk_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.dbar_of_differentiableAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.Dq_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.ibp_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.dbar_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.norm_le_infDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.ibp_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.dbar_affine_of_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.mult_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.tpoly_phiB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.taylor_inst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.rep_disk_inst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.conj_dz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.rep_inst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.reliability_bergman' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.kappa_le_bergman' depends on axioms: [propext, Classical.choice, Quot.sound]
+def LbbReliab.Crit : {m : ℕ} → Matrix (Fin m) (Fin m) ℝ → Matrix (Fin m) (Fin m) ℝ → ℝ → Prop :=
+fun {m} Rup MQ ε => ∀ (α : Fin m → ℝ), Rup.mulVec α ⬝ᵥ MQ.mulVec (Rup.mulVec α) ≤ (1 - ε) * α ⬝ᵥ Rup.mulVec α
+def LbbReliab.bergman0 : Set ℂ → Set (ℂ → ℂ) :=
+fun Ω =>
+  {f | DifferentiableOn ℂ f Ω ∧ MeasureTheory.MemLp f 2 (MeasureTheory.volume.restrict Ω) ∧ ∫ (z : ℂ) in Ω, f z = 0}
+def LbbReliab.bergRep : {N : ℕ} →
+  (Fin N → ℂ) →
+    (Fin N → ℕ) → (Fin N → ℂ) → (Fin N → ℝ) → (Fin (N + N) → ℂ → ℂ) → (Fin (N + N) → ℂ) → Fin (N + N) → ℂ → ℂ :=
+fun {N} ctr deg sc Rr χ γ j z =>
+  LbbReliab.cS j * (starRingEnd ℂ) (sc (LbbReliab.cB j)) *
+        LbbReliab.diskRep (ctr (LbbReliab.cB j)) (Rr (LbbReliab.cB j)) (deg (LbbReliab.cB j)) z -
+      LbbReliab.dz (χ j) z -
+    γ j
+@LbbReliab.reliability_bergman : ∀ {Ω : Set ℂ},
+  IsOpen Ω →
+    Bornology.IsBounded Ω →
+      ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (T : ι → Set ℂ),
+        (∀ (i : ι), MeasurableSet (T i)) →
+          Pairwise (Function.onFun Disjoint T) →
+            (∀ᵐ (x : ℂ) ∂MeasureTheory.volume.restrict Ω, x ∈ ⋃ i, T i) →
+              (∀ (i : ι), MeasureTheory.volume (frontier (T i)) = 0) →
+                ∀ (w : ι → ℂ) (passive : ι → Prop) [inst_2 : DecidablePred passive] (κ0 : ℝ),
+                  0 < κ0 →
+                    (∀ (i : ι), passive i → ‖w i‖ < κ0) →
+                      ∀ (m : ℂ → ℂ) (Lm : NNReal),
+                        LipschitzWith Lm m →
+                          (∀ z ∉ Ω, m z = 0) →
+                            (∀ (i : ι), ∃ α β γ, (∀ z ∈ T i, m z = α * z + β * (starRingEnd ℂ) z + γ) ∧ w i = 1 - β) →
+                              ∀ {J : Type u_2} [inst_3 : Fintype J] (C : J → Set ℂ) (parent : J → ι),
+                                (∀ (j : J), MeasurableSet (C j)) →
+                                  Pairwise (Function.onFun Disjoint C) →
+                                    (∀ (j : J), ¬passive (parent j)) →
+                                      (∀ (i : ι), ¬passive i → T i = ⋃ j ∈ {j | parent j = i}, C j) →
+                                        ∀ (a : J → ℂ) (r Rd : J → ℝ),
+                                          (∀ (j : J), 0 ≤ r j) →
+                                            (∀ (j : J), r j < Rd j) →
+                                              (∀ (j : J), C j ⊆ Metric.closedBall (a j) (r j)) →
+                                                (∀ (j : J), Metric.ball (a j) (Rd j) ⊆ Ω) →
+                                                  ∀ (p : ℕ) {N : ℕ} (ctr : Fin N → ℂ) (deg : Fin N → ℕ)
+                                                    (sc : Fin N → ℂ),
+                                                    (∀ (b : Fin N), sc b ≠ 0) →
+                                                      ∀ (idx : J → Fin (p + 1) → Fin N),
+                                                        (∀ (j : J) (n : Fin (p + 1)), ctr (idx j n) = a j) →
+                                                          (∀ (j : J) (n : Fin (p + 1)), deg (idx j n) = ↑n) →
+                                                            ∀ (Rr : Fin N → ℝ),
+                                                              (∀ (b : Fin N), 0 < Rr b) →
+                                                                (∀ (b : Fin N), Metric.closedBall (ctr b) (Rr b) ⊆ Ω) →
+                                                                  ∀ (χ : Fin (N + N) → ℂ → ℂ)
+                                                                    (Lχ : Fin (N + N) → NNReal),
+                                                                    (∀ (j : Fin (N + N)), LipschitzWith (Lχ j) (χ j)) →
+                                                                      ⋯
+@LbbReliab.taylor_L2 : ∀ {f : ℂ → ℂ} {a : ℂ} {r R : ℝ},
+  0 ≤ r →
+    r < R →
+      DifferentiableOn ℂ f (Metric.ball a R) →
+        MeasureTheory.IntegrableOn (fun z => ‖f z‖ ^ 2) (Metric.ball a R) MeasureTheory.volume →
+          ∀ {C : Set ℂ},
+            C ⊆ Metric.closedBall a r →
+              ∀ (p : ℕ),
+                ∫ (z : ℂ) in C, ‖f z - LbbReliab.tpolyT f a (p + 1) z‖ ^ 2 ≤
+                  (r / R) ^ (2 * p + 4) * ∫ (z : ℂ) in Metric.ball a R, ‖f z‖ ^ 2
+@LbbReliab.disk_rep : ∀ {f : ℂ → ℂ} {a : ℂ} {R' R0 : ℝ},
+  0 < R' →
+    R' < R0 →
+      DifferentiableOn ℂ f (Metric.ball a R0) →
+        ∀ (n : ℕ),
+          ∫ (z : ℂ) in Metric.ball a R', f z * (starRingEnd ℂ) (LbbReliab.diskMono a R' n z) =
+            LbbReliab.tcoef f a n * ↑(LbbReliab.repNorm R' n)
+@LbbReliab.ibp_lipschitz : ∀ {Ω : Set ℂ},
+  IsOpen Ω →
+    Bornology.IsBounded Ω →
+      ∀ {F : ℂ → ℂ},
+        DifferentiableOn ℂ F Ω →
+          MeasureTheory.IntegrableOn F Ω MeasureTheory.volume →
+            ∀ {u : ℂ → ℂ} {L : NNReal},
+              LipschitzWith L u → (∀ z ∉ Ω, u z = 0) → ∫ (z : ℂ) in Ω, F z * LbbReliab.dbar u z = 0
+@LbbReliab.mult_identity : ∀ {Ω : Set ℂ},
+  IsOpen Ω →
+    Bornology.IsBounded Ω →
+      ∀ {ι : Type u_1} [inst : Fintype ι] {T : ι → Set ℂ},
+        (∀ (i : ι), MeasurableSet (T i)) →
+          Pairwise (Function.onFun Disjoint T) →
+            (∀ᵐ (x : ℂ) ∂MeasureTheory.volume.restrict Ω, x ∈ ⋃ i, T i) →
+              ∀ (w : ι → ℂ) {m : ℂ → ℂ} {Lm : NNReal},
+                LipschitzWith Lm m →
+                  (∀ z ∉ Ω, m z = 0) →
+                    (∀ (i : ι), ∃ α β γ, (∀ z ∈ T i, m z = α * z + β * (starRingEnd ℂ) z + γ) ∧ w i = 1 - β) →
+                      (∀ (i : ι), MeasureTheory.volume (frontier (T i)) = 0) →
+                        ∀ {f : ℂ → ℂ},
+                          DifferentiableOn ℂ f Ω →
+                            MeasureTheory.MemLp f 2 (MeasureTheory.volume.restrict Ω) →
+                              ∫ (x : ℂ) in Ω, f x ^ 2 =
+                                ∑ i, w i * ∫ (x : ℂ) in T i, f x ^ 2 ∂MeasureTheory.volume.restrict Ω
+@LbbReliab.rep_inst : ∀ {Ω : Set ℂ},
+  IsOpen Ω →
+    Bornology.IsBounded Ω →
+      ∀ {N : ℕ} (ctr : Fin N → ℂ) (deg : Fin N → ℕ) (sc : Fin N → ℂ) (Rr : Fin N → ℝ),
+        (∀ (b : Fin N), 0 < Rr b) →
+          (∀ (b : Fin N), Metric.closedBall (ctr b) (Rr b) ⊆ Ω) →
+            ∀ (χ : Fin (N + N) → ℂ → ℂ) {Lχ : Fin (N + N) → NNReal},
+              (∀ (j : Fin (N + N)), LipschitzWith (Lχ j) (χ j)) →
+                (∀ (j : Fin (N + N)), ∀ z ∉ Ω, χ j z = 0) →
+                  ∀ (γ : Fin (N + N) → ℂ) {f : ℂ → ℂ},
+                    f ∈ LbbReliab.bergman0 Ω →
+                      ∀ (j : Fin (N + N)),
+                        LbbReliab.realify (LbbReliab.lB ctr deg sc f) j =
+                          (∫ (x : ℂ) in Ω, f x * (starRingEnd ℂ) (LbbReliab.bergRep ctr deg sc Rr χ γ j x)).re
+
+real	0m4.743s
+user	0m3.096s
+sys	0m5.672s
+AXIOMS_EXIT 0

@@ -1,0 +1,4 @@
+CERT_DONE_rect2x1
+CERT_DONE_triangle
+CERT_DONE_square
+CERT_DONE_lshape

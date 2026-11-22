@@ -1,0 +1,102 @@
+{
+ "run_id": "R2.v2_rect_n2",
+ "host": "server-A",
+ "verifier": "verifier/revisions/lbb_polygon_certify_rev2.py",
+ "verifier_sha256": "ca4e775aca7cbbef74e4d70ac0b2f678ef1e32a6894f1452f0b361ba514ed9bf",
+ "data_file": "data/rect_r002.npz",
+ "data_sha256": "33e856c52df94c6f22839f67d6779225c10db4326a0fd6cd04fc320729cb1d1f",
+ "software_line_from_log": "python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 10",
+ "original_command": [
+  "$PY lbb_polygon_certify.py --data rect_r002.npz --kappa0 7008/10000 --nref 2 --procs 10 --log v2_rect_n2.log --dump dump_v2_rect_n2.npz > v2_rect_n2.out 2>&1 &"
+ ],
+ "original_command_files": [
+  "v2c.sh"
+ ],
+ "rerun_command_from_supplement_root": "OPENBLAS_NUM_THREADS=8 OMP_NUM_THREADS=8 MKL_NUM_THREADS=8 python verifier/revisions/lbb_polygon_certify_rev2.py --data data/rect_r002.npz --kappa0 7008/10000 --nref 2 --procs 10 --log rerun_v2_rect_n2.log --dump rerun_dump_v2_rect_n2.npz",
+ "per_kappa0_from_log": [
+  {
+   "kappa0": "438/625",
+   "corrector_sha256": "d493377dd5a9f68a25507d910c2da383fee8e241ef28c08b972230b65f59daf3",
+   "Lambda_up_plus_eps": "0.999723296",
+   "result": "RESULT: CERTIFIED   kappa <= kappa0 = 438/625 = 0.700800 ;   beta^2 >= (1-kappa0)/2 = 187/1250 = 0.149600 ;   beta >= 0.386782"
+  }
+ ],
+ "total_wall_s": null,
+ "peak_memory_GB": null,
+ "certified_entries": [
+  {
+   "round": 2,
+   "domain": "rectangle (0,2)x(0,1)",
+   "boundary_polygons": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "three-ring",
+   "design": "three-ring corner zones (16 sectors per right angle, rmin 0.002, nfree 2, npass 3); theta_max 0.4",
+   "kappa0": "438/625",
+   "kappa0_float": 0.7008,
+   "corrector_space": "continuous P2, nref = 2",
+   "parameters": {
+    "mesh_vertices": 1417,
+    "mesh_triangles": 2660,
+    "triangles_w_zero": 2012,
+    "lossy_passive_triangles": 288,
+    "active_triangles": 360,
+    "cells": 360,
+    "taylor_centres": 79,
+    "p": 12,
+    "N": 1027,
+    "theta_max": 0.368973,
+    "nref": 2,
+    "fine_triangles": 42560,
+    "corrector_interior_nodes": 84433,
+    "eta": "2^-15",
+    "passive_constant_max_w_lossy": 0.637643643854,
+    "c_min": 0.06315636
+   },
+   "lambda_1": 0.999695892,
+   "eps": 2.065e-05,
+   "Lambda_up_plus_eps": 0.999723296,
+   "log": "v2_rect_n2.log",
+   "script": "lbb_polygon_certify.py rev2",
+   "data_file": "rect_r002.npz",
+   "data_sha256": "33e856c52df94c6f22839f67d6779225c10db4326a0fd6cd04fc320729cb1d1f",
+   "compute_target": "ssh:server-A",
+   "processes": 10,
+   "beta_sq_lower": "187/1250",
+   "beta_lower_rounded_down": 0.386781,
+   "margin": 0.000276704,
+   "wall_time_s": 726,
+   "wall_time_note": "whole run",
+   "peak_memory_GB": 11.0,
+   "rerun": {
+    "log": "rr_rect_n2.log",
+    "script": "lbb_polygon_certify.py rev3.1",
+    "wall_time_s": 1304,
+    "processes": 8,
+    "lambda_1": 0.999695892,
+    "Lambda_up_plus_eps": 0.999723359,
+    "note": "rerun of the same statement with the final script revision (also CERTIFIED); lambda_1 identical to 9 decimals; Lambda_up + eps may differ in the 8th decimal because the floating-point proposal F depends on the BLAS thread count; wall time and memory of this rerun"
+   },
+   "id": "R2:rect_r002:nref2:438/625",
+   "weight": "scalar"
+  }
+ ]
+}

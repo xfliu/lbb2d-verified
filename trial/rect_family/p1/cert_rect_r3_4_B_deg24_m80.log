@@ -1,0 +1,38 @@
+CERTIFY rect_r3_4 (rectangle [0,2]x[0,3/2] (R_r with r = 3/4, scaled by 2)); precision 256 bits; polynomial degree 24; Laurent terms 0; corner exponents -1 + n/80, n in [1, 2, 3, 4, 6, 8, 12, 16, 24, 32, 40, 48, 56, 64, 72]; 84 coefficients
+  branch cuts: certified outside the closed domain (except for the corner itself) for all corners
+  corner 0: two half edges integrated, 3229 integrand evaluations, 1.8 s; radii 7.11e-23
+  corner 1: two half edges integrated, 3229 integrand evaluations, 1.9 s; radii 7.11e-23
+  corner 2: two half edges integrated, 3229 integrand evaluations, 1.8 s; radii 7.11e-23
+  corner 3: two half edges integrated, 3229 integrand evaluations, 1.9 s; radii 7.11e-23
+  area                  3.000000000000000000000000000000000000000000000000000000000000000000000000000
+  I1 = int g dA         [-0.0001048864954841527951285385858847269929128166247147459553765146414 +/- 6.67e-68] + [8.9910037620444290747310262204221262193665654565334302774423221e-6 +/- 5.62e-68]j
+     (integrated)       [-0.00010488649548415279512854 +/- 3.73e-27] + [8.99100376204442907473e-6 +/- 3.34e-27]j
+  I2 = int g^2 dA       [0.63665180797424043750103755 +/- 4.99e-27] + [-6.2510170913775437e-10 +/- 7.26e-27]j
+  N  = int |g|^2 dA     [1.000112513537542020440 +/- 3.39e-22]   (imaginary part encloses 0, radius 1.1e-22)
+  floating-point values of the same integrals (quadrature, not part of the proof): I1 [-0.00010488649522400548, 8.991003843102129e-06], I2 [0.6365794287475475, -6.251051620775883e-10], N 1.0000000036939263
+  quotient enclosure    [0.636580182797362227379 +/- 2.09e-22]
+  CERTIFIED  kappa >= 0.636580182794   (exact rational 318290091397/500000000000);   beta^2 <= 0.181709908603;   beta <= 0.426274452206
+  total time 7.5 s, 12916 integrand evaluations
+	Command being timed: "$SERVER_B_ROOT/lbbrect/env/bin/python lbb2d_certify_lower.py certify --trial p1/trial_rect_r3_4_B_deg24_m80.json --out p1/cert_rect_r3_4_B_deg24_m80.json"
+	User time (seconds): 7.60
+	System time (seconds): 0.03
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 27656
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 5228
+	Voluntary context switches: 1
+	Involuntary context switches: 10
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,28 @@
+=== lbb_polygon_certify: data = p2/rect_r3_4_n256.npz (sha256 70ff91c9b622999a441bd8561be34530479d6cf79f7ce60328c78e5006b4c6a2)
+python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 5
+SCAN MODE: floating-point predictions only -- nothing below is certified
+weight: MATRIX  C = kappa0 I - W_w on passive triangles (revision 4)
+[A] boundary: 1 simple closed polygon(s) (1 outer, 0 hole(s)), 4 sides, verified simple and disjoint; mesh: 6189 vertices, 12324 triangles tile the closure of Omega exactly (area*2^(2K+1) = 1688849860263936)
+[A] multiplier: w_T = 0 exactly on 5092 triangles; lossy passive: 7120; active: 112 (split into 112 cells, max refinement level 0)
+[A] max |w_T| over lossy passive triangles <= 0.636623833113 ;  max |w_T| over active <= 105.288893
+[A] Taylor centres: 24 (each disk D(a,R_a) verified inside the polygon), degree p = 12, functionals N = 312, theta_max = 0.392702
+[B] corrector space: continuous P2 on 197184 fine triangles (nref = 2), 394577 nodes (394161 interior); grid 2^-27
+[B] representer integrals: 564367 (triangle,disk) pairs inside (exact integers), 224862 rim candidates (ball arithmetic)  [148 s]
+[D1] moment tables: 112 overlapping centre pairs, 116376 (lossy triangle, pair) pieces  [997 s]
+[E0] cell forms S, G for 112 cells  [5 s]
+--- kappa0 = 3979/6250 = 0.6366400000
+[A] MATRIX WEIGHT C = kappa0 I - W_w on the 7120 lossy passive triangles; smallest eigenvalue of C: kappa0 - max|w_T|(lossy) >= c_min = 1.616689e-05
+[D1] representer-representer blocks (conjugated, weight al; unconjugated, weight om)  [107 s]
+[C] oracle (floating point, NOT on the proof path): real-linear P2 correctors for the 624 real functionals; float prediction lambda(eta) + eps(eta): 2^-4: 1.06067, 2^-6: 1.01590, 2^-8: 1.02155, 2^-10: 1.09027, 2^-12: 1.37667, 2^-14: 2.52515, 2^-16: 7.11979, 2^-18: 25.49854, 2^-20: 99.01359  [1061 s]
+[C] eta = 2^-7 ;  eps (exact rational) <= 1.205882e-02 ;  float prediction of lambda_1: 1.001625827  -> predicted total 1.013684647
+--- kappa0 = 12733/20000 = 0.6366500000
+[A] MATRIX WEIGHT C = kappa0 I - W_w on the 7120 lossy passive triangles; smallest eigenvalue of C: kappa0 - max|w_T|(lossy) >= c_min = 2.616689e-05
+[D1] representer-representer blocks (conjugated, weight al; unconjugated, weight om)  [118 s]
+[C] oracle (floating point, NOT on the proof path): real-linear P2 correctors for the 624 real functionals; float prediction lambda(eta) + eps(eta): 2^-4: 1.00520, 2^-6: 0.96090, 2^-8: 0.96074, 2^-10: 1.00434, 2^-12: 1.18978, 2^-14: 1.93430, 2^-16: 4.91308, 2^-18: 16.82838, 2^-20: 64.48962  [489 s]
+[C] eta = 2^-7 ;  eps (exact rational) <= 7.817968e-03 ;  float prediction of lambda_1: 0.949095387  -> predicted total 0.956913354
+--- kappa0 = 6367/10000 = 0.6367000000
+[A] MATRIX WEIGHT C = kappa0 I - W_w on the 7120 lossy passive triangles; smallest eigenvalue of C: kappa0 - max|w_T|(lossy) >= c_min = 7.616689e-05
+[D1] representer-representer blocks (conjugated, weight al; unconjugated, weight om)  [121 s]
+[C] oracle (floating point, NOT on the proof path): real-linear P2 correctors for the 624 real functionals; float prediction lambda(eta) + eps(eta): 2^-4: 0.95421, 2^-6: 0.90988, 2^-8: 0.90277, 2^-10: 0.91681, 2^-12: 0.98359, 2^-14: 1.25339, 2^-16: 2.33326, 2^-18: 6.65289, 2^-20: 23.93145  [535 s]
+[C] eta = 2^-8 ;  eps (exact rational) <= 5.646504e-03 ;  float prediction of lambda_1: 0.897119922  -> predicted total 0.902766426
+total wall time 3591 s ;  peak memory 21.0 GB (parent + worker processes, sum of proportional set sizes, sampled every 3 s)

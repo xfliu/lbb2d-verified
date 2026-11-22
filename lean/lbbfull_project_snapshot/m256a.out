@@ -1,0 +1,18 @@
+⚠ [8965/8967] Replayed Lbbcheck.Checker
+warning: Lbbcheck/Checker.lean:294:30: This simp argument is unused:
+  hlamdef
+
+  [apply] simp only [hδdef, rDelta, htdef, hqQdef, hqEdef, hf2def, rEps]
+
+warning: Lbbcheck/Checker.lean:294:62: This simp argument is unused:
+  hf2def
+
+  [apply] simp only [hδdef, rDelta, hlamdef, htdef, hqQdef, hqEdef, rEps]
+
+ℹ [8966/8967] Replayed Lbbcheck.CertSqf256Eval
+info: Lbbcheck/CertSqf256Eval.lean:24:0: 'sqf256Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256Ok_true._native.native_decide.ax_1_1]
+✔ [8967/8967] Built LbbFull.Sqf256Mesh (70s)
+Build completed successfully (8967 jobs).
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:17.62
+	Maximum resident set size (kbytes): 7055732
+__DONE__

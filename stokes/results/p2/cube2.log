@@ -1,0 +1,37 @@
+domain=cube d=3 ks=2 kf=7 CF<=0.36755259694786147 (exact 3pi^2/4) beta_lo=0.340587 beta_cmp=NaN [none computed] threads=8
+  s=1 alpha=1 etaD=2.060920e+00 sigG=3.913462e+00 fdiv=8.319679e+00 etaR=6.971382e+00 Eu=9.231239e+00 Ep=3.823536e+01 guar=true
+  s=1 alpha=4 etaD=2.060920e+00 sigG=3.963410e+00 fdiv=8.305029e+00 etaR=7.015945e+00 Eu=9.264939e+00 Ep=3.836620e+01 guar=true
+DONE s=1 nt=48 best alpha=1 Eu=9.231239e+00 Ep=3.823536e+01 true=(4.1045e+00,2.7540e-01) wall=34.3s (TH 3.5, flux 2.4, verify 3.3) bdry-only cells=0
+  s=2 alpha=1 etaD=5.346288e-01 sigG=1.442683e+00 fdiv=3.070360e+00 etaR=2.571202e+00 Eu=3.012495e+00 Ep=1.215821e+01 guar=true
+  s=2 alpha=4 etaD=5.346288e-01 sigG=1.446803e+00 fdiv=3.069152e+00 etaR=2.574878e+00 Eu=3.015632e+00 Ep=1.216901e+01 guar=true
+DONE s=2 nt=384 best alpha=1 Eu=3.012495e+00 Ep=1.215821e+01 true=(1.4230e+00,3.6397e-01) wall=22.6s (TH 0.1, flux 0.3, verify 2.5) bdry-only cells=0
+  s=4 alpha=1 etaD=2.165232e-01 sigG=4.129123e-01 fdiv=7.858667e-01 etaR=7.017597e-01 Eu=9.469034e-01 Ep=3.927029e+00 guar=true
+  s=4 alpha=4 etaD=2.165232e-01 sigG=4.132069e-01 fdiv=7.857701e-01 etaR=7.020187e-01 Eu=9.470954e-01 Ep=3.927789e+00 guar=true
+DONE s=4 nt=3072 best alpha=1 Eu=9.469034e-01 Ep=3.927029e+00 true=(4.1029e-01,5.9147e-02) wall=31.3s (TH 0.7, flux 1.9, verify 13.6) bdry-only cells=0
+  s=8 alpha=1 etaD=5.752070e-02 sigG=1.071643e-01 fdiv=1.970248e-01 etaR=1.795813e-01 Eu=2.465203e-01 Ep=1.023140e+00 guar=true
+  s=8 alpha=4 etaD=5.752070e-02 sigG=1.071836e-01 fdiv=1.970183e-01 etaR=1.795981e-01 Eu=2.465325e-01 Ep=1.023190e+00 guar=true
+DONE s=8 nt=24576 best alpha=1 Eu=2.465203e-01 Ep=1.023140e+00 true=(1.0630e-01,1.5265e-02) wall=176.2s (TH 22.1, flux 26.5, verify 103.2) bdry-only cells=0
+ALL_DONE
+	Command being timed: "julia --project=$HOME/Workspace/Julia_LIB/Lib/VFEM.jl -t 8 ../run_case.jl cube 1,2,4,8 2 1,4"
+	User time (seconds): 1148.50
+	System time (seconds): 89.23
+	Percent of CPU this job got: 438%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:41.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6264560
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 38589530
+	Voluntary context switches: 25559
+	Involuntary context switches: 2779
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 104
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

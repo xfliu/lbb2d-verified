@@ -1,0 +1,10 @@
+class-Z check of cz3.npz : 4 corners, n = 4 middle sectors (nominal), gamma = 0.200000 (nominal)
+  corner 0 at (-1, -1): opening 90.0000 deg, 6 sectors, edge sectors 11.430601 / 11.430601 deg, middle sectors 16.782644 .. 16.786755 deg, class-Z rings 0..3, s_0 = 0.0648193, s_J = 0.299988
+    |w_l| on the middle sectors in [0.865722498219284, 0.865722498244611];  kappa_{n,gamma} of the fan lemma for n = 4 and the mean edge angle: 0.865722497674966 ;  fan triangles: 42
+  corner 1 at (1, -1): opening 90.0000 deg, 6 sectors, edge sectors 11.430601 / 11.430601 deg, middle sectors 16.782644 .. 16.786755 deg, class-Z rings 0..3, s_0 = 0.0648193, s_J = 0.299988
+    |w_l| on the middle sectors in [0.865722498219284, 0.865722498244611];  kappa_{n,gamma} of the fan lemma for n = 4 and the mean edge angle: 0.865722497674966 ;  fan triangles: 42
+  corner 2 at (1, 1): opening 90.0000 deg, 6 sectors, edge sectors 11.430601 / 11.430601 deg, middle sectors 16.782644 .. 16.786755 deg, class-Z rings 0..3, s_0 = 0.0648193, s_J = 0.299988
+    |w_l| on the middle sectors in [0.865722498219284, 0.865722498244611];  kappa_{n,gamma} of the fan lemma for n = 4 and the mean edge angle: 0.865722497674966 ;  fan triangles: 42
+  corner 3 at (-1, 1): opening 90.0000 deg, 6 sectors, edge sectors 11.430601 / 11.430601 deg, middle sectors 16.782644 .. 16.786755 deg, class-Z rings 0..3, s_0 = 0.0648193, s_J = 0.299988
+    |w_l| on the middle sectors in [0.865722498219284, 0.865722498244611];  kappa_{n,gamma} of the fan lemma for n = 4 and the mean edge angle: 0.865722497674966 ;  fan triangles: 42
+RESULT: class Z verified exactly (Z1)-(Z5).  R0 = 0.296710 (grid units 652471395763/2^20);  kappa_bar = max |w| on the corner neighbourhoods <= 0.865722498245 ;  lossy passive triangles = 16 tips;  boundary triangles without corner: w = 0 exactly

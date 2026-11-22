@@ -1,0 +1,3 @@
+  multiplier: 4642 triangles, 345 free nodes, kb=0.637644, per-corner [0.637644 0.637644 0.637644 0.341296 0.637644 0.637644], active 492, max|w| active 12.904, PZ(w!=0) area 1.829e-05
+written ../validation/out/rebuild/rebuild_orig_lsh_r002.npz {'domain': 'lshape', 'n_tri': 4642, 'n_active': 492, 'n_cells': 492, 'n_centres': 116, 'N': 1508, 'theta_max': 0.39421664972325765, 'kb_float': 0.6376436351063782, 'nsplit': 0}
+exit 0

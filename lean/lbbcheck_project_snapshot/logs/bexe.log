@@ -1,0 +1,6 @@
+✔ [2/8] Built LbbExec (891ms)
+✔ [4/8] Built LbbExec:c.o (1.0s)
+✔ [5/8] Built LbbExec:shared (60ms)
+✔ [6/8] Built LbbBench (360ms)
+✔ [8/8] Built lbbbench:exe (234ms)
+Build completed successfully (8 jobs).

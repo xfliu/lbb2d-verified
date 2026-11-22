@@ -1,0 +1,29 @@
+name = "lbbcheck"
+version = "0.1.0"
+defaultTargets = ["Lbbcheck"]
+
+[leanOptions]
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0-rc3"
+
+# executable core of the checker: core Lean only, compiled to native code and loaded by
+# every module importing it (so that `native_decide` runs native code, not the IR interpreter)
+[[lean_lib]]
+name = "LbbExec"
+precompileModules = true
+
+[[lean_lib]]
+name = "Poly3Exec"
+precompileModules = true
+
+[[lean_lib]]
+name = "Lbbcheck"
+
+[[lean_exe]]
+name = "lbbbench"
+root = "LbbBench"

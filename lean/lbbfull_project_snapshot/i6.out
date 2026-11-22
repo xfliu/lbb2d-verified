@@ -1,0 +1,5 @@
+⚠ [8988/8988] Built LbbFull.Sqf64Inst (10s)
+warning: LbbFull/Sqf64Inst.lean:36:37: Variable name `hs` is not explicitly referenced.
+  [apply] _hs
+Build completed successfully (8988 jobs).
+__DONE__

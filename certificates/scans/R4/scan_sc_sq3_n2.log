@@ -1,0 +1,38 @@
+=== lbb_polygon_certify: data = sq3_r02.npz (sha256 11b87a82cd0092d50d516f4a62d0a10fb9634a0ed0b448e7f3b55a4ba7961240)
+python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 5
+SCAN MODE: floating-point predictions only -- nothing below is certified
+weight: scalar  c = kappa0 - |w_T| on passive triangles
+[A] boundary: 1 simple closed polygon(s) (1 outer, 0 hole(s)), 4 sides, verified simple and disjoint; mesh: 833 vertices, 1568 triangles tile the closure of Omega exactly (area*2^(2K+1) = 2251799813685248)
+[A] multiplier: w_T = 0 exactly on 1072 triangles; lossy passive: 288; active: 208 (split into 208 cells, max refinement level 0)
+[A] max |w_T| over lossy passive triangles <= 0.637643644653 ;  max |w_T| over active <= 9.000001
+[A] Taylor centres: 49 (each disk D(a,R_a) verified inside the polygon), degree p = 12, functionals N = 637, theta_max = 0.384306
+[B] corrector space: continuous P2 on 25088 fine triangles (nref = 2), 50561 nodes (49793 interior); grid 2^-27
+[B] representer integrals: 74914 (triangle,disk) pairs inside (exact integers), 33537 rim candidates (ball arithmetic)  [11 s]
+[D1] moment tables: 265 overlapping centre pairs, 4032 (lossy triangle, pair) pieces  [20 s]
+[E0] cell forms S, G for 208 cells  [2 s]
+--- kappa0 = 6377/10000 = 0.6377000000
+[A] c_min = kappa0 - max|w_T|(lossy) = 5.635535e-05
+[D1] representer-representer blocks  [2 s]
+[C] oracle (floating point, NOT on the proof path): P2 correctors computed; float prediction lambda(eta) + eps(eta): 2^-4: 2.39733, 2^-6: 2.24927, 2^-8: 2.21259, 2^-10: 2.20394, 2^-12: 2.20375, 2^-14: 2.21164, 2^-16: 2.24531, 2^-18: 2.38055, 2^-20: 2.92164  [26 s]
+[C] eta = 2^-11 ;  eps (exact rational) <= 1.409805e-03 ;  float prediction of lambda_1: 2.201700521  -> predicted total 2.203110325
+--- kappa0 = 319/500 = 0.6380000000
+[A] c_min = kappa0 - max|w_T|(lossy) = 3.563553e-04
+[D1] representer-representer blocks  [2 s]
+[C] oracle (floating point, NOT on the proof path): P2 correctors computed; float prediction lambda(eta) + eps(eta): 2^-4: 1.39782, 2^-6: 1.32629, 2^-8: 1.30847, 2^-10: 1.30410, 2^-12: 1.30332, 2^-14: 1.30441, 2^-16: 1.30981, 2^-18: 1.33165, 2^-20: 1.41910  [18 s]
+[C] eta = 2^-12 ;  eps (exact rational) <= 4.555789e-04 ;  float prediction of lambda_1: 1.302866493  -> predicted total 1.303322072
+--- kappa0 = 639/1000 = 0.6390000000
+[A] c_min = kappa0 - max|w_T|(lossy) = 1.356355e-03
+[D1] representer-representer blocks  [3 s]
+[C] oracle (floating point, NOT on the proof path): P2 correctors computed; float prediction lambda(eta) + eps(eta): 2^-4: 1.22427, 2^-6: 1.16549, 2^-8: 1.15081, 2^-10: 1.14716, 2^-12: 1.14633, 2^-14: 1.14646, 2^-16: 1.14785, 2^-18: 1.15359, 2^-20: 1.17664  [17 s]
+[C] eta = 2^-13 ;  eps (exact rational) <= 2.400891e-04 ;  float prediction of lambda_1: 1.146060907  -> predicted total 1.146300996
+--- kappa0 = 16/25 = 0.6400000000
+[A] c_min = kappa0 - max|w_T|(lossy) = 2.356355e-03
+[D1] representer-representer blocks  [2 s]
+[C] oracle (floating point, NOT on the proof path): P2 correctors computed; float prediction lambda(eta) + eps(eta): 2^-4: 1.17987, 2^-6: 1.12414, 2^-8: 1.11022, 2^-10: 1.10675, 2^-12: 1.10593, 2^-14: 1.10592, 2^-16: 1.10670, 2^-18: 1.11000, 2^-20: 1.12327  [16 s]
+[C] eta = 2^-13 ;  eps (exact rational) <= 1.382629e-04 ;  float prediction of lambda_1: 1.105717961  -> predicted total 1.105856224
+--- kappa0 = 13/20 = 0.6500000000
+[A] c_min = kappa0 - max|w_T|(lossy) = 1.235636e-02
+[D1] representer-representer blocks  [2 s]
+[C] oracle (floating point, NOT on the proof path): P2 correctors computed; float prediction lambda(eta) + eps(eta): 2^-4: 1.06398, 2^-6: 1.01541, 2^-8: 1.00327, 2^-10: 1.00024, 2^-12: 0.99949, 2^-14: 0.99934, 2^-16: 0.99945, 2^-18: 1.00007, 2^-20: 1.00260  [15 s]
+[C] eta = 2^-14 ;  eps (exact rational) <= 5.275691e-05 ;  float prediction of lambda_1: 0.999283603  -> predicted total 0.999336360
+total wall time 137 s ;  peak memory 1.9 GB (parent + worker processes, sum of proportional set sizes, sampled every 3 s)

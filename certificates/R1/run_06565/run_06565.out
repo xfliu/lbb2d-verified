@@ -1,0 +1,47 @@
+=== lbb_square_certify: kappa0 = 1313/2000 = 0.6565000000,  data = lbb_square_cert_data.npz
+python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 8
+certificate data sha256 = 972a877733b51d55fb0304b128695bc2bfed84edcea001f65ec27da161a7d0c5
+[A] triangulation of the square verified exactly: 833 vertices, 1568 triangles, sum of areas = 4
+[A] multiplier: w_T = 0 exactly on 1080 triangles; lossy passive: 280; active: 208
+[A] max |w_T| over lossy passive triangles <= 0.637643652064 ;  max |w_T| over active <= 7.139310
+[A] c_min = kappa0 - max|w_T|(lossy) = 1.885635e-02
+[A] Taylor centres: 48, degree p = 10, functionals N = 528, theta_max = 0.400046, eta = 2^-12
+[A] eps (exact rational sup of rho/c), upper bound: 2.928690e-04
+[B] corrector mesh: 100352 fine triangles, 50561 nodes (49793 interior); grid 2^-23
+[B] representer integrals: 365484 (triangle,disk) pairs inside (exact), 71708 rim candidates (ball arithmetic)  [11 s]
+[D1] representer-representer blocks: 268 overlapping centre pairs  [16 s]
+[C] oracle (floating point, NOT on the proof path): correctors computed  [29 s]
+[C] correctors chi_alpha = sum_j (Xr+i Xi)[j,alpha] 2^-sx[alpha] phi_j : integer arrays (50561, 528), sha256 = 178950e54f4215e381ca4d2cd6d1bf7588472c35bfc6c9f506a95535cc3160d9
+[D2] corrector-corrector Gram (exact integer arithmetic, weights rounded UP)  [88 s]
+[D3] representer-corrector cross terms (exact integers inside disks, balls on rim triangles); tiling identity sum_τ ∫_{τ∩D} = ∫_D verified for all 48 disks and degrees  [119 s]
+[D5] R_up assembled: N = 528, diag in [5.004e-01, 1.997e+00], max entry radius 4.84e-90, hermitian defect of midpoints 8.50e-109  [17 s]
+[E1] cell forms: ||S||_2 + ||H||_2 <= q = 3.889641e-01  [2 s]
+[E2] R_up <= F F^* + delta I with delta = ||R_up - F F^*||_F <= 1.558491e-13 ;  ||F||_F <= 2.399912e+01 ; eig(R_mid) in [4.458e-05, 1.558e+01]  [5 s]
+[E3] lambda_1 >= lambda_max(M) certified by Gershgorin after congruence:  lambda_1 = 0.998318039   (float eig: 0.998318039)  [59 s]
+[F] sup Q <= Lambda_up = max(lambda_1, delta q) + sqrt(delta) q ||F|| <= 0.998321724 ;  eps <= 2.929e-04 ;  Lambda_up + eps <= 0.998614593
+RESULT: CERTIFIED   kappa(square) <= kappa0 = 1313/2000 = 0.656500 ;   beta^2 >= (1-kappa0)/2 = 687/4000 = 0.171750 ;   beta >= 0.414427
+total wall time 349 s
+	Command being timed: "$SERVER_A_ROOT/lbbcert/env/bin/python lbb_square_certify.py --data lbb_square_cert_data.npz --procs 8 --log runs/run_06565.log --kappa0 1313/2000 --dump runs/dump_06565.npz"
+	User time (seconds): 1847.00
+	System time (seconds): 60.66
+	Percent of CPU this job got: 516%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:09.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2858196
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 18713941
+	Voluntary context switches: 99334
+	Involuntary context switches: 5522
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 319152
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0

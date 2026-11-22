@@ -1,0 +1,40 @@
+domain=square d=2 ks=3 kf=5 CF<=0.4501581580785532 (exact pi^2/2) beta_lo=0.426245 beta_cmp=0.3826834323650896 [HP sin(pi/8)] threads=16
+  s=4 alpha=1 etaD=1.968195e-01 sigG=3.120076e-01 fdiv=6.594818e-02 etaR=3.416947e-01 Eu=5.744302e-01 Ep=1.884941e+00 guar=true
+  s=4 alpha=4 etaD=1.968195e-01 sigG=3.122725e-01 fdiv=6.516053e-02 etaR=3.416051e-01 Eu=5.743769e-01 Ep=1.884731e+00 guar=true
+DONE s=4 nt=128 best alpha=4 Eu=5.743769e-01 Ep=1.884731e+00 true=(3.1104e-01,4.1361e-02) wall=13.1s (TH 3.1, flux 2.0, verify 3.3) bdry-only cells=0
+  s=8 alpha=1 etaD=5.172202e-02 sigG=8.223279e-02 fdiv=8.049961e-03 etaR=8.585655e-02 Eu=1.486458e-01 Ep=4.861053e-01 guar=true
+  s=8 alpha=4 etaD=5.172202e-02 sigG=8.225030e-02 fdiv=7.937395e-03 etaR=8.582338e-02 Eu=1.486266e-01 Ep=4.860275e-01 guar=true
+DONE s=8 nt=512 best alpha=4 Eu=1.486266e-01 Ep=4.860275e-01 true=(8.1387e-02,1.3652e-02) wall=0.4s (TH 0.1, flux 0.1, verify 0.2) bdry-only cells=0
+  s=16 alpha=1 etaD=1.297456e-02 sigG=2.084545e-02 fdiv=9.996676e-04 etaR=2.129546e-02 Eu=3.714892e-02 Ep=1.213731e-01 guar=true
+  s=16 alpha=4 etaD=1.297456e-02 sigG=2.084657e-02 fdiv=9.849503e-04 etaR=2.128995e-02 Eu=3.714577e-02 Ep=1.213602e-01 guar=true
+DONE s=16 nt=2048 best alpha=4 Eu=3.714577e-02 Ep=1.213602e-01 true=(2.0548e-02,3.8640e-03) wall=1.5s (TH 0.4, flux 0.5, verify 0.4) bdry-only cells=0
+  s=32 alpha=1 etaD=3.241687e-03 sigG=5.229273e-03 fdiv=1.247591e-04 etaR=5.285434e-03 Eu=9.261489e-03 Ep=3.024236e-02 guar=true
+  s=32 alpha=4 etaD=3.241687e-03 sigG=5.229344e-03 fdiv=1.228875e-04 etaR=5.284662e-03 Eu=9.261048e-03 Ep=3.024055e-02 guar=true
+DONE s=32 nt=8192 best alpha=4 Eu=9.261048e-03 Ep=3.024055e-02 true=(5.1490e-03,9.8167e-04) wall=8.3s (TH 5.2, flux 1.4, verify 1.4) bdry-only cells=0
+  s=64 alpha=1 etaD=8.099236e-04 sigG=1.308052e-03 fdiv=1.558922e-05 etaR=1.315069e-03 Eu=2.310828e-03 Ep=7.543093e-03 guar=true
+  s=64 alpha=4 etaD=8.099236e-04 sigG=1.308056e-03 fdiv=1.535370e-05 etaR=1.314968e-03 Eu=2.310770e-03 Ep=7.542855e-03 guar=true
+DONE s=64 nt=32768 best alpha=4 Eu=2.310770e-03 Ep=7.542855e-03 true=(1.2879e-03,2.4274e-04) wall=53.0s (TH 40.6, flux 6.3, verify 5.2) bdry-only cells=0
+ALL_DONE
+	Command being timed: "julia --project=$HOME/Workspace/Julia_LIB/Lib/VFEM.jl -t 16 ../run_case.jl square 4,8,16,32,64 3 1,4"
+	User time (seconds): 537.81
+	System time (seconds): 10.80
+	Percent of CPU this job got: 649%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:24.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2992864
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 5162946
+	Voluntary context switches: 35738
+	Involuntary context switches: 1306
+	Swaps: 0
+	File system inputs: 152
+	File system outputs: 72
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

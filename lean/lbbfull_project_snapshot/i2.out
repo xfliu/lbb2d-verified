@@ -1,0 +1,72 @@
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+warning: LbbReliab/Bergman/Assemble.lean:263:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+⚠ [8980/8988] Replayed Lbbcheck.Checker
+warning: Lbbcheck/Checker.lean:294:30: This simp argument is unused:
+  hlamdef
+
+  [apply] simp only [hδdef, rDelta, htdef, hqQdef, hqEdef, hf2def, rEps]
+
+warning: Lbbcheck/Checker.lean:294:62: This simp argument is unused:
+  hf2def
+
+  [apply] simp only [hδdef, rDelta, hlamdef, htdef, hqQdef, hqEdef, rEps]
+
+ℹ [8981/8988] Replayed Lbbcheck.CertSqf64Eval
+info: Lbbcheck/CertSqf64Eval.lean:24:0: 'sqf64Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf64Ok_true._native.native_decide.ax_1_1]
+ℹ [8982/8988] Replayed Lbbcheck.CertSqf256Eval
+info: Lbbcheck/CertSqf256Eval.lean:24:0: 'sqf256Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256Ok_true._native.native_decide.ax_1_1]
+ℹ [8984/8988] Replayed Lbbcheck.CertSqf64
+info: Lbbcheck/CertSqf64.lean:31:0: 'Lbb.final_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/CertSqf64.lean:32:0: 'LbbCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/CertSqf64.lean:33:0: 'sqf64Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf64Ok_true._native.native_decide.ax_1_1]
+info: Lbbcheck/CertSqf64.lean:34:0: 'sqf64_final' depends on axioms: [propext, Classical.choice, Quot.sound, sqf64Ok_true._native.native_decide.ax_1_1]
+ℹ [8985/8988] Replayed Lbbcheck.CertSqf256
+info: Lbbcheck/CertSqf256.lean:31:0: 'Lbb.final_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/CertSqf256.lean:32:0: 'LbbCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/CertSqf256.lean:33:0: 'sqf256Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256Ok_true._native.native_decide.ax_1_1]
+info: Lbbcheck/CertSqf256.lean:34:0: 'sqf256_final' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256Ok_true._native.native_decide.ax_1_1]
+✖ [8988/8988] Building LbbFull.Sqf64Inst (7.9s)
+warning: LbbFull/Sqf64Inst.lean:36:37: Variable name `hs` is not explicitly referenced.
+
+  [apply] _hs
+
+error: LbbFull/Sqf64Inst.lean:78:3: failed to synthesize instance of type class
+  Field 𝕜✝
+
+error: LbbFull/Sqf64Inst.lean:160:10: failed to synthesize instance of type class
+  DecidablePred fun i => z ∈ triC i
+
+error: LbbFull/Sqf64Inst.lean:163:7: failed to synthesize instance of type class
+  DecidablePred fun i => z ∈ triC i
+
+
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Some required targets logged failures:
+- LbbFull.Sqf64Inst
+error: build failed
+__DONE__

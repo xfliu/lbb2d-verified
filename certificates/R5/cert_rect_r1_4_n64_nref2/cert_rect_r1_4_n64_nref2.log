@@ -1,0 +1,40 @@
+=== lbb_polygon_certify: data = p1/rect_r1_4_n64.npz (sha256 1dbe8979c33bad6033dc481b3bb49b1d31aa21c8e83c698f192805fa6538268b)
+python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 6
+weight: MATRIX  C = kappa0 I - W_w on passive triangles (revision 4)
+[A] boundary: 1 simple closed polygon(s) (1 outer, 0 hole(s)), 4 sides, verified simple and disjoint; mesh: 1703 vertices, 3316 triangles tile the closure of Omega exactly (area*2^(2K+1) = 562949953421312)
+[A] multiplier: w_T = 0 exactly on 1396 triangles; lossy passive: 1744; active: 176 (split into 176 cells, max refinement level 0)
+[A] max |w_T| over lossy passive triangles <= 0.636683759387 ;  max |w_T| over active <= 27.475502
+[A] Taylor centres: 42 (each disk D(a,R_a) verified inside the polygon), degree p = 12, functionals N = 546, theta_max = 0.394600
+[B] corrector space: continuous P2 on 53056 fine triangles (nref = 2), 106465 nodes (105761 interior); grid 2^-27
+[B] representer integrals: 156285 (triangle,disk) pairs inside (exact integers), 65896 rim candidates (ball arithmetic)  [34 s]
+[D1] moment tables: 235 overlapping centre pairs, 28542 (lossy triangle, pair) pieces  [173 s]
+[E0] cell forms S, G for 176 cells  [3 s]
+--- kappa0 = 1131/1250 = 0.9048000000
+[A] MATRIX WEIGHT C = kappa0 I - W_w on the 1744 lossy passive triangles; smallest eigenvalue of C: kappa0 - max|w_T|(lossy) >= c_min = 2.681162e-01
+[D1] representer-representer blocks (conjugated, weight al; unconjugated, weight om)  [14 s]
+[C] oracle (floating point, NOT on the proof path): real-linear P2 correctors for the 1092 real functionals; float prediction lambda(eta) + eps(eta): 2^-4: 1.06407, 2^-6: 1.01585, 2^-8: 1.00379, 2^-10: 1.00078, 2^-12: 1.00003, 2^-14: 0.99987, 2^-16: 0.99994, 2^-18: 1.00038, 2^-20: 1.00216  [320 s]
+[C] eta = 2^-14 ;  eps (exact rational) <= 3.734523e-05 ;  float prediction of lambda_1: 0.999836833  -> predicted total 0.999874178
+[C] correctors chi_j = sum_v (Xr+i Xi)[v,j] 2^-sx[j] phi_v (P2 nodal basis), j = s*N + al: integer arrays (106465, 1092), sha256 = 2aaec17033feb3385845af10846bfeb8853e4ae4c9ec652b60d4d90164c0aded
+[D2] corrector-corrector Gram (exact integer arithmetic, matrix weights rounded UP in the Loewner order)  [473 s]
+[D3] representer-corrector cross terms; tiling identities (zeroth and first moments) verified for all 42 disks and degrees  [2561 s]
+[D5] R_up assembled (real symmetric): 2N = 1092, diag in [4.110e-01, 1.996e+00], max entry radius 2.03e-86  [75 s]
+[E2] q = ||S||+||H|| <= 2.5672e-01 ; R_up <= F F^T + delta I, delta <= 2.2005e-13 ; ||F||_F <= 3.2837e+01 ; eig(R_mid) in [2.145e-05, 1.311e+01]  [8 s]
+[E3] lambda_1 >= lambda_max(M) certified by Gershgorin after congruence:  lambda_1 = 0.999836833   (float eig: 0.999836833)  [89 s]
+[F] sup Q <= Lambda_up = max(lambda_1, delta q) + sqrt(delta) q ||F|| <= 0.999840787 ;  eps <= 3.735e-05 ;  Lambda_up + eps <= 0.999878132
+RESULT: CERTIFIED   kappa <= kappa0 = 1131/1250 = 0.904800 ;   beta^2 >= (1-kappa0)/2 = 119/2500 = 0.047600 ;   beta >= 0.218174 (rounded down)   [matrix weight]
+    wall time for this kappa0: 3554 s
+--- kappa0 = 181/200 = 0.9050000000
+[A] MATRIX WEIGHT C = kappa0 I - W_w on the 1744 lossy passive triangles; smallest eigenvalue of C: kappa0 - max|w_T|(lossy) >= c_min = 2.683162e-01
+[D1] representer-representer blocks (conjugated, weight al; unconjugated, weight om)  [26 s]
+[C] oracle (floating point, NOT on the proof path): real-linear P2 correctors for the 1092 real functionals; float prediction lambda(eta) + eps(eta): 2^-4: 1.06383, 2^-6: 1.01562, 2^-8: 1.00357, 2^-10: 1.00055, 2^-12: 0.99981, 2^-14: 0.99965, 2^-16: 0.99971, 2^-18: 1.00015, 2^-20: 1.00194  [478 s]
+[C] eta = 2^-14 ;  eps (exact rational) <= 3.731739e-05 ;  float prediction of lambda_1: 0.999610420  -> predicted total 0.999647737
+[C] correctors chi_j = sum_v (Xr+i Xi)[v,j] 2^-sx[j] phi_v (P2 nodal basis), j = s*N + al: integer arrays (106465, 1092), sha256 = 0cee45710fbc6054d1d30e9154662060c5172949a9490b10424b8e6f670d80b5
+[D2] corrector-corrector Gram (exact integer arithmetic, matrix weights rounded UP in the Loewner order)  [541 s]
+[D3] representer-corrector cross terms; tiling identities (zeroth and first moments) verified for all 42 disks and degrees  [1456 s]
+[D5] R_up assembled (real symmetric): 2N = 1092, diag in [4.110e-01, 1.996e+00], max entry radius 2.03e-86  [70 s]
+[E2] q = ||S||+||H|| <= 2.5672e-01 ; R_up <= F F^T + delta I, delta <= 2.2600e-13 ; ||F||_F <= 3.2833e+01 ; eig(R_mid) in [2.144e-05, 1.311e+01]  [9 s]
+[E3] lambda_1 >= lambda_max(M) certified by Gershgorin after congruence:  lambda_1 = 0.999610420   (float eig: 0.999610420)  [53 s]
+[F] sup Q <= Lambda_up = max(lambda_1, delta q) + sqrt(delta) q ||F|| <= 0.999614427 ;  eps <= 3.732e-05 ;  Lambda_up + eps <= 0.999651744
+RESULT: CERTIFIED   kappa <= kappa0 = 181/200 = 0.905000 ;   beta^2 >= (1-kappa0)/2 = 19/400 = 0.047500 ;   beta >= 0.217944 (rounded down)   [matrix weight]
+    wall time for this kappa0: 2640 s
+total wall time 6407 s ;  peak memory 11.3 GB (parent + worker processes, sum of proportional set sizes, sampled every 3 s)

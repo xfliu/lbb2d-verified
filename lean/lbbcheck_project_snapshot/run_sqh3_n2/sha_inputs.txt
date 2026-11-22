@@ -1,0 +1,2 @@
+f83ca4ffa28fd2a3f6019e4fc6e5c2dad37cc05625d0d84be2cf2499438f8149  sqh3_r08.npz
+cbe4b5afd3ee3f21102b264de2648e495cf157e4c371f23c202800b17dc21b2f  ../verifier/lbb_polygon_certify.py

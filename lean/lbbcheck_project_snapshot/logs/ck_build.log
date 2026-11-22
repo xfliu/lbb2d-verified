@@ -1,0 +1,18 @@
+⚠ [8964/8964] Built Lbbcheck.Checker (10s)
+warning: Lbbcheck/Checker.lean:294:30: This simp argument is unused:
+  hlamdef
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hδdef, rDelta, htdef, hqQdef, hqEdef, hf2def, rEps]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lbbcheck/Checker.lean:294:62: This simp argument is unused:
+  hf2def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hδdef, rDelta, hlamdef, htdef, hqQdef, hqEdef, rEps]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (8964 jobs).
+WALL 22.07 s  MAXRSS 6671536 KB
+EXIT 0

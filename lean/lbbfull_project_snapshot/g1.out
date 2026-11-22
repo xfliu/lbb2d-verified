@@ -1,0 +1,99 @@
+hx : lin a b x ≤ c
+hy : lin a b y ≤ c
+a✝ : c < s * lin a b x + t * lin a b y
+⊢ False
+failed
+error: LbbFull/MeshGeneral.lean:112:21: linarith failed to find a contradiction
+case refine_1
+P : Set ℂ
+a b c : ℝ
+h : ∀ p ∈ P, lin a b p ≤ c
+H : Set ℂ := (convexHull ℝ) {p | p ∈ P ∧ lin a b p = c}
+K : Set ℂ := {x | lin a b x ≤ c ∧ (lin a b x = c → x ∈ H)}
+x : ℂ
+hx : x ∈ K
+y : ℂ
+hy : y ∈ K
+s t : ℝ
+hs : 0 ≤ s
+ht : 0 ≤ t
+hst : s + t = 1
+hx1 : lin a b x ≤ c
+hy1 : lin a b y ≤ c
+a✝ : c < s * lin a b x + t * lin a b y
+⊢ False
+failed
+error: LbbFull/MeshGeneral.lean:125:8: linarith failed to find a contradiction
+case h1
+P : Set ℂ
+a b c : ℝ
+h : ∀ p ∈ P, lin a b p ≤ c
+H : Set ℂ := (convexHull ℝ) {p | p ∈ P ∧ lin a b p = c}
+K : Set ℂ := {x | lin a b x ≤ c ∧ (lin a b x = c → x ∈ H)}
+x : ℂ
+hx : x ∈ K
+y : ℂ
+hy : y ∈ K
+s t : ℝ
+hs : 0 ≤ s
+ht : 0 ≤ t
+hst : s + t = 1
+hx1 : lin a b x ≤ c
+hy1 : lin a b y ≤ c
+he : s * lin a b x + t * lin a b y = c
+hs0 : ¬s = 0
+ht0 : ¬t = 0
+hsp : 0 < s
+htp : 0 < t
+a✝ : lin a b x < c
+⊢ False
+failed
+error: LbbFull/MeshGeneral.lean:127:8: linarith failed to find a contradiction
+case h1
+P : Set ℂ
+a b c : ℝ
+h : ∀ p ∈ P, lin a b p ≤ c
+H : Set ℂ := (convexHull ℝ) {p | p ∈ P ∧ lin a b p = c}
+K : Set ℂ := {x | lin a b x ≤ c ∧ (lin a b x = c → x ∈ H)}
+x : ℂ
+hx : x ∈ K
+y : ℂ
+hy : y ∈ K
+s t : ℝ
+hs : 0 ≤ s
+ht : 0 ≤ t
+hst : s + t = 1
+hx1 : lin a b x ≤ c
+hy1 : lin a b y ≤ c
+he : s * lin a b x + t * lin a b y = c
+hs0 : ¬s = 0
+ht0 : ¬t = 0
+hsp : 0 < s
+htp : 0 < t
+hxe : lin a b x = c
+a✝ : lin a b y < c
+⊢ False
+failed
+
+
+
+error: LbbFull/MeshGeneral.lean:269:2: unsolved goals
+case refine_2
+v : Fin 3 → ℂ
+z : ℂ
+h1 : 0 ≤ z.re
+h2 : 0 ≤ z.im
+h3 : z.re + z.im ≤ 1
+⊢ 1 - z.re - z.im + z.re + z.im = 1
+warning: LbbFull/MeshGeneral.lean:284:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+warning: LbbFull/MeshGeneral.lean:290:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+
+error: LbbFull/MeshGeneral.lean:360:35: Invalid `⟨...⟩` notation: The expected type of this term could not be determined
+Some required targets logged failures:
+- LbbFull.MeshGeneral
+error: build failed
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.64
+	Maximum resident set size (kbytes): 6697432
+__DONE__

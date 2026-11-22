@@ -1,0 +1,275 @@
+OK   M001   Table tab:square             kappa_P (fan floor)    paper=0.637644          log value 0.637643644653
+OK   M002   Table tab:square             N (complex functionals paper=637               N = 637
+OK   M003   Table tab:square             corrector nodes (inter paper=12353             corrector_interior_nodes = 12353
+OK   M004   Table tab:square             kappa <= kappa0        paper=0.638             certificate JSON + RESULT line of log
+OK   M005   Table tab:square             beta >= (rounded down) paper=0.425440          floor(10^6 sqrt((1-kappa0)/2)) = 0.425440
+OK   M006   Table tab:square             margin = 1 - (Lambda_u paper=1.9e-2            1 - 0.981015646 = 1.9e-2
+OK   M007   Table tab:square             kappa_P (fan floor)    paper=0.637644          log value 0.637643644653
+OK   M008   Table tab:square             N (complex functionals paper=637               N = 637
+OK   M009   Table tab:square             corrector nodes (inter paper=49793             corrector_interior_nodes = 49793
+OK   M010   Table tab:square             kappa <= kappa0        paper=0.63775           certificate JSON + RESULT line of log
+OK   M011   Table tab:square             beta >= (rounded down) paper=0.425587          floor(10^6 sqrt((1-kappa0)/2)) = 0.425587
+OK   M012   Table tab:square             margin = 1 - (Lambda_u paper=2.8e-2            1 - 0.971731362 = 2.8e-2
+OK   M013   Table tab:square             kappa_P (fan floor)    paper=0.636684          log value 0.636683760411
+OK   M014   Table tab:square             N (complex functionals paper=286               N = 286
+OK   M015   Table tab:square             corrector nodes (inter paper=24545             corrector_interior_nodes = 24545
+OK   M016   Table tab:square             kappa <= kappa0        paper=0.63676           certificate JSON + RESULT line of log
+OK   M017   Table tab:square             beta >= (rounded down) paper=0.426168          floor(10^6 sqrt((1-kappa0)/2)) = 0.426168
+OK   M018   Table tab:square             margin = 1 - (Lambda_u paper=4.3e-2            1 - 0.957095592 = 4.3e-2
+OK   M019   Table tab:square             kappa_P (fan floor)    paper=0.636636          log value 0.636635818356
+OK   M020   Table tab:square             N (complex functionals paper=286               N = 286
+OK   M021   Table tab:square             corrector nodes (inter paper=49121             corrector_interior_nodes = 49121
+OK   M022   Table tab:square             kappa <= kappa0        paper=0.63671           certificate JSON + RESULT line of log
+OK   M023   Table tab:square             beta >= (rounded down) paper=0.426198          floor(10^6 sqrt((1-kappa0)/2)) = 0.426198
+OK   M024   Table tab:square             margin = 1 - (Lambda_u paper=2.5e-2            1 - 0.975190412 = 2.5e-2
+OK   M025   Table tab:square             kappa_P (fan floor)    paper=0.636636          log value 0.636635818356
+OK   M026   Table tab:square             N (complex functionals paper=286               N = 286
+OK   M027   Table tab:square             corrector nodes (inter paper=196673            corrector_interior_nodes = 196673
+OK   M028   Table tab:square             kappa <= kappa0        paper=0.63665           certificate JSON + RESULT line of log
+OK   M029   Table tab:square             beta >= (rounded down) paper=0.426233          floor(10^6 sqrt((1-kappa0)/2)) = 0.426233
+OK   M030   Table tab:square             margin = 1 - (Lambda_u paper=3.2e-2            1 - 0.968367320 = 3.2e-2
+OK   M031   Table tab:square             kappa_P (fan floor)    paper=0.636624          log value 0.636623832215
+OK   M032   Table tab:square             N (complex functionals paper=286               N = 286
+OK   M033   Table tab:square             corrector nodes (inter paper=393281            corrector_interior_nodes = 393281
+OK   M034   Table tab:square             kappa <= kappa0        paper=0.63664           certificate JSON + RESULT line of log
+OK   M035   Table tab:square             beta >= (rounded down) paper=0.426239          floor(10^6 sqrt((1-kappa0)/2)) = 0.426239
+OK   M036   Table tab:square             margin = 1 - (Lambda_u paper=7.3e-2            1 - 0.926516543 = 7.3e-2
+OK   M037   Table tab:square             kappa_P (fan floor)    paper=0.636621          log value 0.636620860811
+OK   M038   Table tab:square             N (complex functionals paper=286               N = 286
+OK   M039   Table tab:square             corrector nodes (inter paper=786497            corrector_interior_nodes = 786497
+OK   M040   Table tab:square             kappa <= kappa0        paper=0.63663           certificate JSON + RESULT line of log
+OK   M041   Table tab:square             beta >= (rounded down) paper=0.426245          floor(10^6 sqrt((1-kappa0)/2)) = 0.426245
+OK   M042   Table tab:square             margin = 1 - (Lambda_u paper=2.2e-2            1 - 0.977900284 = 2.2e-2
+OK   M043   Table tab:other              N (complex functionals paper=1027              N = 1027
+OK   M044   Table tab:other              corrector nodes (inter paper=20937             corrector_interior_nodes = 20937
+OK   M045   Table tab:other              kappa <= kappa0        paper=0.7004            certificate JSON + RESULT line of log
+OK   M046   Table tab:other              beta >= (rounded down) paper=0.387040          floor(10^6 sqrt((1-kappa0)/2)) = 0.387040
+OK   M047   Table tab:other              margin = 1 - (Lambda_u paper=1.6e-4            1 - 0.999843638 = 1.6e-4
+OK   M048   Table tab:other              N (complex functionals paper=1027              N = 1027
+OK   M049   Table tab:other              corrector nodes (inter paper=84433             corrector_interior_nodes = 84433
+OK   M050   Table tab:other              kappa <= kappa0        paper=0.7002            certificate JSON + RESULT line of log
+OK   M051   Table tab:other              beta >= (rounded down) paper=0.387169          floor(10^6 sqrt((1-kappa0)/2)) = 0.387169
+OK   M052   Table tab:other              margin = 1 - (Lambda_u paper=8.9e-5            1 - 0.999911390 = 8.9e-5
+OK   M053   Table tab:other              kappa <= kappa0        paper=0.70012           certificate JSON + RESULT line of log
+OK   M054   Table tab:other              beta >= (rounded down) paper=0.387220          floor(10^6 sqrt((1-kappa0)/2)) = 0.387220
+OK   M055   Table tab:other              margin = 1 - (Lambda_u paper=1.8e-5            1 - 0.999982386 = 1.8e-5
+OK   M056   Table tab:other              N (complex functionals paper=1508              N = 1508
+OK   M057   Table tab:other              corrector nodes (inter paper=36669             corrector_interior_nodes = 36669
+OK   M058   Table tab:other              kappa <= kappa0        paper=0.8153            certificate JSON + RESULT line of log
+OK   M059   Table tab:other              beta >= (rounded down) paper=0.303891          floor(10^6 sqrt((1-kappa0)/2)) = 0.303891
+OK   M060   Table tab:other              margin = 1 - (Lambda_u paper=5.1e-5            1 - 0.999949179 = 5.1e-5
+OK   M061   Table tab:other              N (complex functionals paper=1508              N = 1508
+OK   M062   Table tab:other              corrector nodes (inter paper=147609            corrector_interior_nodes = 147609
+OK   M063   Table tab:other              kappa <= kappa0        paper=0.8152            certificate JSON + RESULT line of log
+OK   M064   Table tab:other              beta >= (rounded down) paper=0.303973          floor(10^6 sqrt((1-kappa0)/2)) = 0.303973
+OK   M065   Table tab:other              margin = 1 - (Lambda_u paper=3.6e-5            1 - 0.999964076 = 3.6e-5
+OK   M066   Table tab:other              N (complex functionals paper=1300              N = 1300
+OK   M067   Table tab:other              corrector nodes (inter paper=23400             corrector_interior_nodes = 23400
+OK   M068   Table tab:other              kappa <= kappa0        paper=0.9524            certificate JSON + RESULT line of log
+OK   M069   Table tab:other              beta >= (rounded down) paper=0.154272          floor(10^6 sqrt((1-kappa0)/2)) = 0.154272
+OK   M070   Table tab:other              margin = 1 - (Lambda_u paper=1.0e-4            1 - 0.999896805 = 1.0e-4
+OK   M071   Table tab:other              N (complex functionals paper=1300              N = 1300
+OK   M072   Table tab:other              corrector nodes (inter paper=94608             corrector_interior_nodes = 94608
+OK   M073   Table tab:other              kappa <= kappa0        paper=0.9522            certificate JSON + RESULT line of log
+OK   M074   Table tab:other              beta >= (rounded down) paper=0.154596          floor(10^6 sqrt((1-kappa0)/2)) = 0.154596
+OK   M075   Table tab:other              margin = 1 - (Lambda_u paper=1.5e-5            1 - 0.999985490 = 1.5e-5
+OK   M076   Table tab:rect               kappa <= kappa0        paper=0.9047            certificate JSON + RESULT line of log
+OK   M077   Table tab:rect               beta >= (rounded down) paper=0.218288          floor(10^6 sqrt((1-kappa0)/2)) = 0.218288
+OK   M078   Table tab:rect               kappa >= (enclosed tri paper=0.904564387222    kappa_low_exact = 452282193611/500000000000, ncoef 92
+OK   M079   Table tab:rect               beta <= (rounded up)   paper=0.218445          ceil(10^6 sqrt((1-kappa_low)/2)) = 0.218445
+OK   M080   Table tab:rect               isolated (yes/open)    paper=yes               trial kappa_low > 2/pi (rigorous)
+OK   M081   Table tab:rect               kappa <= kappa0        paper=0.805             certificate JSON + RESULT line of log
+OK   M082   Table tab:rect               beta >= (rounded down) paper=0.312249          floor(10^6 sqrt((1-kappa0)/2)) = 0.312249
+OK   M083   Table tab:rect               kappa >= (enclosed tri paper=0.804867674457    kappa_low_exact = 804867674457/1000000000000, ncoef 76
+OK   M084   Table tab:rect               beta <= (rounded up)   paper=0.312356          ceil(10^6 sqrt((1-kappa_low)/2)) = 0.312356
+OK   M085   Table tab:rect               isolated (yes/open)    paper=yes               trial kappa_low > 2/pi (rigorous)
+OK   M086   Table tab:rect               kappa <= kappa0        paper=0.70012           certificate JSON + RESULT line of log
+OK   M087   Table tab:rect               beta >= (rounded down) paper=0.387220          floor(10^6 sqrt((1-kappa0)/2)) = 0.387220
+OK   M088   Table tab:rect               kappa >= (enclosed tri paper=0.700056156290    kappa_low_exact = 70005615629/100000000000, ncoef 76
+OK   M089   Table tab:rect               beta <= (rounded up)   paper=0.387263          ceil(10^6 sqrt((1-kappa_low)/2)) = 0.387263
+OK   M090   Table tab:rect               isolated (yes/open)    paper=yes               trial kappa_low > 2/pi (rigorous)
+OK   M091   Table tab:rect               kappa <= kappa0        paper=0.6581            certificate JSON + RESULT line of log
+OK   M092   Table tab:rect               beta >= (rounded down) paper=0.413461          floor(10^6 sqrt((1-kappa0)/2)) = 0.413461
+OK   M093   Table tab:rect               kappa >= (enclosed tri paper=0.657887461604    kappa_low_exact = 164471865401/250000000000, ncoef 92
+OK   M094   Table tab:rect               beta <= (rounded up)   paper=0.413590          ceil(10^6 sqrt((1-kappa_low)/2)) = 0.413590
+OK   M095   Table tab:rect               isolated (yes/open)    paper=yes               trial kappa_low > 2/pi (rigorous)
+OK   M096   Table tab:rect               kappa <= kappa0        paper=0.6382            certificate JSON + RESULT line of log
+OK   M097   Table tab:rect               beta >= (rounded down) paper=0.425323          floor(10^6 sqrt((1-kappa0)/2)) = 0.425323
+OK   M098   Table tab:rect               kappa >= (enclosed tri paper=0.636712977439    kappa_low_exact = 636712977439/1000000000000, ncoef 92
+OK   M099   Table tab:rect               beta <= (rounded up)   paper=0.426197          ceil(10^6 sqrt((1-kappa_low)/2)) = 0.426197
+OK   M100   Table tab:rect               isolated (yes/open)    paper=yes               trial kappa_low > 2/pi (rigorous)
+OK   M101   Table tab:rect               kappa <= kappa0        paper=0.63664           certificate JSON + RESULT line of log
+OK   M102   Table tab:rect               beta >= (rounded down) paper=0.426239          floor(10^6 sqrt((1-kappa0)/2)) = 0.426239
+OK   M103   Table tab:rect               kappa >= kappa_ess     paper=2/pi              kappa >= kappa_ess = 2/pi (Lemma kess; essential spectrum, literature)
+OK   M104   Table tab:rect               beta <= sqrt(1/2-1/pi) paper=0.426252          sqrt(1/2-1/pi) rounded up = 0.426252
+OK   M105   Table tab:rect               isolated (yes/open)    paper=open              no trial bound exceeds 2/pi -> open
+OK   M106   Table tab:rect               kappa <= kappa0        paper=0.636635          certificate JSON + RESULT line of log
+OK   M107   Table tab:rect               beta >= (rounded down) paper=0.426242          floor(10^6 sqrt((1-kappa0)/2)) = 0.426242
+OK   M108   Table tab:rect               kappa >= kappa_ess     paper=2/pi              kappa >= kappa_ess = 2/pi (Lemma kess; essential spectrum, literature)
+OK   M109   Table tab:rect               beta <= sqrt(1/2-1/pi) paper=0.426252          sqrt(1/2-1/pi) rounded up = 0.426252
+OK   M110   Table tab:rect               isolated (yes/open)    paper=open              no trial bound exceeds 2/pi -> open
+OK   M111   Table tab:rect               kappa <= kappa0        paper=0.63663           certificate JSON + RESULT line of log
+OK   M112   Table tab:rect               beta >= (rounded down) paper=0.426245          floor(10^6 sqrt((1-kappa0)/2)) = 0.426245
+OK   M113   Table tab:rect               kappa >= kappa_ess     paper=2/pi              kappa >= kappa_ess = 2/pi (Lemma kess; essential spectrum, literature)
+OK   M114   Table tab:rect               beta <= sqrt(1/2-1/pi) paper=0.426252          sqrt(1/2-1/pi) rounded up = 0.426252
+OK   M115   Table tab:rect               isolated (yes/open)    paper=open              no trial bound exceeds 2/pi -> open
+OK   M116   Table tab:summary            kappa <= kappa0        paper=0.63663           certificate JSON + RESULT line of log
+OK   M117   Table tab:summary            beta >= (rounded down) paper=0.426245          floor(10^6 sqrt((1-kappa0)/2)) = 0.426245
+OK   M118   Table tab:summary            kappa >= kappa_ess     paper=2/pi              kappa >= kappa_ess = 2/pi (Lemma kess; essential spectrum, literature)
+OK   M119   Table tab:summary            beta <= sqrt(1/2-1/pi) paper=0.426252          sqrt(1/2-1/pi) rounded up = 0.426252
+OK   M120   Table tab:summary            kappa <= kappa0        paper=0.70012           certificate JSON + RESULT line of log
+OK   M121   Table tab:summary            beta >= (rounded down) paper=0.387220          floor(10^6 sqrt((1-kappa0)/2)) = 0.387220
+OK   M122   Table tab:summary            kappa >= (enclosed tri paper=0.700056156290    kappa_low_exact = 70005615629/100000000000, ncoef 76
+OK   M123   Table tab:summary            beta <= (rounded up)   paper=0.387263          ceil(10^6 sqrt((1-kappa_low)/2)) = 0.387263
+OK   M124   Table tab:summary            kappa <= kappa0        paper=0.8152            certificate JSON + RESULT line of log
+OK   M125   Table tab:summary            beta >= (rounded down) paper=0.303973          floor(10^6 sqrt((1-kappa0)/2)) = 0.303973
+OK   M126   Table tab:summary            kappa >= (enclosed tri paper=0.815074344196    kappa_low_exact = 203768586049/250000000000, ncoef 98
+OK   M127   Table tab:summary            beta <= (rounded up)   paper=0.304078          ceil(10^6 sqrt((1-kappa_low)/2)) = 0.304078
+OK   M128   Table tab:summary            kappa <= kappa0        paper=0.9522            certificate JSON + RESULT line of log
+OK   M129   Table tab:summary            beta >= (rounded down) paper=0.154596          floor(10^6 sqrt((1-kappa0)/2)) = 0.154596
+OK   M130   Table tab:summary            kappa >= (enclosed tri paper=0.952086244272    kappa_low_exact = 59505390267/62500000000, ncoef 176
+OK   M131   Table tab:summary            beta <= (rounded up)   paper=0.154781          ceil(10^6 sqrt((1-kappa_low)/2)) = 0.154781
+OK   M132   Abstract / headline          beta >=                paper=0.426245          floor(10^6 sqrt((1-kappa0)/2)) = 0.426245
+OK   M133   Abstract / headline          beta <= sqrt(1/2-1/pi) paper=0.426252          sqrt(1/2-1/pi) rounded up = 0.426252
+OK   M134   Abstract / headline          beta >=                paper=0.387220          floor(10^6 sqrt((1-kappa0)/2)) = 0.387220
+OK   M135   Abstract / headline          beta <= (rounded up)   paper=0.387263          ceil(10^6 sqrt((1-kappa_low)/2)) = 0.387263
+OK   M136   Abstract / headline          beta >=                paper=0.303973          floor(10^6 sqrt((1-kappa0)/2)) = 0.303973
+OK   M137   Abstract / headline          beta <= (rounded up)   paper=0.304078          ceil(10^6 sqrt((1-kappa_low)/2)) = 0.304078
+OK   M138   Abstract / headline          beta >=                paper=0.154596          floor(10^6 sqrt((1-kappa0)/2)) = 0.154596
+OK   M139   Abstract / headline          beta <= (rounded up)   paper=0.154781          ceil(10^6 sqrt((1-kappa_low)/2)) = 0.154781
+OK   M140   Sec. num. results (text)     kappa_P (fan floor)    paper=0.637644          log value 0.637643644653
+OK   M141   Sec. num. results (text)     kappa_P (fan floor)    paper=0.636684          log value 0.636683760411
+OK   M142   Sec. num. results (text)     kappa_P (fan floor)    paper=0.636636          log value 0.636635818356
+OK   M143   Sec. num. results (text)     kappa_P (fan floor)    paper=0.636624          log value 0.636623832215
+OK   M144   Sec. num. results (text)     kappa_P (fan floor)    paper=0.636621          log value 0.636620860811
+OK   M145   Sec. num. results (text)     kappa_ess = 2/pi       paper=0.636620          2/pi rounded = 0.636620
+OK   M146   Sec. Square (text)           kappa <= kappa0        paper=0.63663           certificate JSON + RESULT line of log
+OK   M147   Sec. Square (text)           kappa0 - 2/pi          paper=1.4e-4            kappa0 - 2/pi = 1.4e-4
+OK   M148   Sec. Square (text)           kappa0 - 2/pi          paper=3.0e-5            kappa0 - 2/pi = 3.0e-5
+OK   M149   Sec. Square (text)           kappa0 - 2/pi          paper=2.0e-5            kappa0 - 2/pi = 2.0e-5
+OK   M150   Sec. Square (text)           kappa0 - 2/pi          paper=1.0e-5            kappa0 - 2/pi = 1.0e-5
+SKIP M151   Sec. Square (text)           3.1e6 nodes, not feasi paper=3.1e6             no automatic rule (status INFO)
+SKIP M152   Sec. Square (text)           length of beta enclosu paper=6.3e-6            no automatic rule (status DISCREPANCY)
+OK   M153   Sec. rect/L/hole (text)      kappa >= (enclosed tri paper=0.700056156290    kappa_low_exact = 70005615629/100000000000, ncoef 76
+OK   M154   Sec. rect/L/hole (text)      kappa >= (enclosed tri paper=0.815074344196    kappa_low_exact = 203768586049/250000000000, ncoef 98
+OK   M155   Sec. rect/L/hole (text)      kappa >= (enclosed tri paper=0.952086244272    kappa_low_exact = 59505390267/62500000000, ncoef 176
+OK   M156   Sec. rect/L/hole (text)      kappa >= (enclosed tri paper=0.951895821127    kappa_low_exact = 951895821127/1000000000000, ncoef 36
+OK   M157   Sec. rect/L/hole (text)      kappa0 NOT certified ( paper=0.7001            log block for kappa0=7001/10000 ends NOT CERTIFIED
+OK   M158   Sec. rect/L/hole (text)      kappa0 NOT certified ( paper=0.8152            log block for kappa0=1019/1250 ends NOT CERTIFIED
+OK   M159   Sec. rect/L/hole (text)      kappa0 NOT certified ( paper=0.9522            log block for kappa0=4761/5000 ends NOT CERTIFIED
+SKIP M160   Sec. rect/L/hole (text)      literature value 0.387 paper=0.387262          no automatic rule (status ANALYTIC_LITERATURE)
+OK   M161   Sec. rectangles (text)       trial bound - 2/pi     paper=9.3e-5            trial - 2/pi = 9.3e-5
+SKIP M162   Sec. rectangles (text)       best trial bound < 0.6 paper=0.6366187         no automatic rule (status INFO)
+SKIP M163   Sec. rectangles (text)       windows above 2/pi     paper=1.0-2.0e-5        no automatic rule (status DERIVED)
+OK   M164   Sec. summary, scalar weight  kappa <= kappa0 (scala paper=0.63772           certificate JSON + RESULT line of log
+OK   M165   Sec. summary, scalar weight  kappa <= kappa0 (scala paper=0.7008            certificate JSON + RESULT line of log
+OK   M166   Sec. summary, scalar weight  kappa <= kappa0 (scala paper=0.8154            certificate JSON + RESULT line of log
+OK   M167   Sec. summary, scalar weight  kappa <= kappa0 (scala paper=0.955             certificate JSON + RESULT line of log
+OK   M168   Sec. summary, scalar weight  N (complex functionals paper=1649              N = 1649
+OK   M169   Sec. summary, scalar weight  corrector nodes (inter paper=150977            corrector_interior_nodes = 150977
+SKIP M170   Sec. summary, scalar weight  float gap kappa0_pass  paper=8.5e-3            no automatic rule (status MISSING)
+SKIP M171   Sec. summary, scalar weight  float gap kappa0_pass  paper=1.9e-2            no automatic rule (status MISSING)
+SKIP M172   Sec. summary, scalar weight  float gap kappa0_pass  paper=6.2e-5            no automatic rule (status MISSING)
+SKIP M173   Sec. summary, other polygons kappa0_pass            paper=0.505404          no automatic rule (status FLOAT_NOT_CERTIFIED)
+SKIP M174   Sec. summary, other polygons kappa_b                paper=0.505372          no automatic rule (status FLOAT_NOT_CERTIFIED)
+SKIP M175   Sec. summary, other polygons kappa0_pass            paper=0.8282            no automatic rule (status FLOAT_NOT_CERTIFIED)
+SKIP M176   Sec. summary, other polygons kappa_b                paper=0.828044          no automatic rule (status FLOAT_NOT_CERTIFIED)
+SKIP M177   Sec. summary, other polygons kappa0_pass            paper=0.965953          no automatic rule (status FLOAT_NOT_CERTIFIED)
+OK   M178   Sec. summary, other polygons kappa >= (enclosed tri paper=0.826974445484    kappa_low_exact = 206743611371/250000000000, ncoef 61
+SKIP M179   Sec. summary, cost (text)    wall time              paper=200 s             no automatic rule (status INFO)
+SKIP M180   Sec. summary, cost (text)    wall time / memory     paper=about 2 h, 40 GB  no automatic rule (status INFO)
+SKIP M181   Sec. summary, cost (text)    wall time              paper=10 min            no automatic rule (status INFO)
+SKIP M182   Sec. summary, cost (text)    wall time              paper=100 min           no automatic rule (status INFO)
+OK   M183   Table tab:app-square         eta_R                  paper=3.42\cdot10^{-1}  tables.tex tab:app-square row 0 col 1 = $3.42\cdot10^{-1}$
+OK   M184   Table tab:app-square         eta_D                  paper=1.97\cdot10^{-1}  tables.tex tab:app-square row 0 col 2 = $1.97\cdot10^{-1}$
+OK   M185   Table tab:app-square         |u-u_h|_1 <=           paper=5.75\cdot10^{-1}  tables.tex tab:app-square row 0 col 3 = $5.75\cdot10^{-1}$
+OK   M186   Table tab:app-square         eff (u, float)         paper=1.85              tables.tex tab:app-square row 0 col 4 = 1.85
+OK   M187   Table tab:app-square         |u-u_h|_1 <= with HP b paper=6.18\cdot10^{-1}  tables.tex tab:app-square row 0 col 5 = $6.18\cdot10^{-1}$
+OK   M188   Table tab:app-square         ||p-p_h|| <=           paper=1.89              tables.tex tab:app-square row 0 col 6 = $1.89$
+OK   M189   Table tab:app-square         eff (p, float)         paper=45.6              tables.tex tab:app-square row 0 col 7 = 45.6
+OK   M190   Table tab:app-square         ||p-p_h|| <= with HP b paper=2.24              tables.tex tab:app-square row 0 col 8 = $2.24$
+OK   M191   Table tab:app-square         eta_R                  paper=8.59\cdot10^{-2}  tables.tex tab:app-square row 1 col 1 = $8.59\cdot10^{-2}$
+OK   M192   Table tab:app-square         eta_D                  paper=5.18\cdot10^{-2}  tables.tex tab:app-square row 1 col 2 = $5.18\cdot10^{-2}$
+OK   M193   Table tab:app-square         |u-u_h|_1 <=           paper=1.49\cdot10^{-1}  tables.tex tab:app-square row 1 col 3 = $1.49\cdot10^{-1}$
+OK   M194   Table tab:app-square         eff (u, float)         paper=1.83              tables.tex tab:app-square row 1 col 4 = 1.83
+OK   M195   Table tab:app-square         |u-u_h|_1 <= with HP b paper=1.61\cdot10^{-1}  tables.tex tab:app-square row 1 col 5 = $1.61\cdot10^{-1}$
+OK   M196   Table tab:app-square         ||p-p_h|| <=           paper=4.87\cdot10^{-1}  tables.tex tab:app-square row 1 col 6 = $4.87\cdot10^{-1}$
+OK   M197   Table tab:app-square         eff (p, float)         paper=35.6              tables.tex tab:app-square row 1 col 7 = 35.6
+OK   M198   Table tab:app-square         ||p-p_h|| <= with HP b paper=5.78\cdot10^{-1}  tables.tex tab:app-square row 1 col 8 = $5.78\cdot10^{-1}$
+OK   M199   Table tab:app-square         eta_R                  paper=2.13\cdot10^{-2}  tables.tex tab:app-square row 2 col 1 = $2.13\cdot10^{-2}$
+OK   M200   Table tab:app-square         eta_D                  paper=1.30\cdot10^{-2}  tables.tex tab:app-square row 2 col 2 = $1.30\cdot10^{-2}$
+OK   M201   Table tab:app-square         |u-u_h|_1 <=           paper=3.72\cdot10^{-2}  tables.tex tab:app-square row 2 col 3 = $3.72\cdot10^{-2}$
+OK   M202   Table tab:app-square         eff (u, float)         paper=1.81              tables.tex tab:app-square row 2 col 4 = 1.81
+OK   M203   Table tab:app-square         |u-u_h|_1 <= with HP b paper=4.01\cdot10^{-2}  tables.tex tab:app-square row 2 col 5 = $4.01\cdot10^{-2}$
+OK   M204   Table tab:app-square         ||p-p_h|| <=           paper=1.22\cdot10^{-1}  tables.tex tab:app-square row 2 col 6 = $1.22\cdot10^{-1}$
+OK   M205   Table tab:app-square         eff (p, float)         paper=31.4              tables.tex tab:app-square row 2 col 7 = 31.4
+OK   M206   Table tab:app-square         ||p-p_h|| <= with HP b paper=1.45\cdot10^{-1}  tables.tex tab:app-square row 2 col 8 = $1.45\cdot10^{-1}$
+OK   M207   Table tab:app-square         eta_R                  paper=5.29\cdot10^{-3}  tables.tex tab:app-square row 3 col 1 = $5.29\cdot10^{-3}$
+OK   M208   Table tab:app-square         eta_D                  paper=3.25\cdot10^{-3}  tables.tex tab:app-square row 3 col 2 = $3.25\cdot10^{-3}$
+OK   M209   Table tab:app-square         |u-u_h|_1 <=           paper=9.27\cdot10^{-3}  tables.tex tab:app-square row 3 col 3 = $9.27\cdot10^{-3}$
+OK   M210   Table tab:app-square         eff (u, float)         paper=1.80              tables.tex tab:app-square row 3 col 4 = 1.80
+OK   M211   Table tab:app-square         |u-u_h|_1 <= with HP b paper=9.99\cdot10^{-3}  tables.tex tab:app-square row 3 col 5 = $9.99\cdot10^{-3}$
+OK   M212   Table tab:app-square         ||p-p_h|| <=           paper=3.03\cdot10^{-2}  tables.tex tab:app-square row 3 col 6 = $3.03\cdot10^{-2}$
+OK   M213   Table tab:app-square         eff (p, float)         paper=30.8              tables.tex tab:app-square row 3 col 7 = 30.8
+OK   M214   Table tab:app-square         ||p-p_h|| <= with HP b paper=3.60\cdot10^{-2}  tables.tex tab:app-square row 3 col 8 = $3.60\cdot10^{-2}$
+OK   M215   Table tab:app-square         eta_R                  paper=1.32\cdot10^{-3}  tables.tex tab:app-square row 4 col 1 = $1.32\cdot10^{-3}$
+OK   M216   Table tab:app-square         eta_D                  paper=8.10\cdot10^{-4}  tables.tex tab:app-square row 4 col 2 = $8.10\cdot10^{-4}$
+OK   M217   Table tab:app-square         |u-u_h|_1 <=           paper=2.32\cdot10^{-3}  tables.tex tab:app-square row 4 col 3 = $2.32\cdot10^{-3}$
+OK   M218   Table tab:app-square         eff (u, float)         paper=1.79              tables.tex tab:app-square row 4 col 4 = 1.79
+OK   M219   Table tab:app-square         |u-u_h|_1 <= with HP b paper=2.50\cdot10^{-3}  tables.tex tab:app-square row 4 col 5 = $2.50\cdot10^{-3}$
+OK   M220   Table tab:app-square         ||p-p_h|| <=           paper=7.55\cdot10^{-3}  tables.tex tab:app-square row 4 col 6 = $7.55\cdot10^{-3}$
+OK   M221   Table tab:app-square         eff (p, float)         paper=31.1              tables.tex tab:app-square row 4 col 7 = 31.1
+OK   M222   Table tab:app-square         ||p-p_h|| <= with HP b paper=8.97\cdot10^{-3}  tables.tex tab:app-square row 4 col 8 = $8.97\cdot10^{-3}$
+OK   M223   Table tab:app-square         eta_R                  paper=3.28\cdot10^{-4}  tables.tex tab:app-square row 5 col 1 = $3.28\cdot10^{-4}$
+OK   M224   Table tab:app-square         eta_D                  paper=2.03\cdot10^{-4}  tables.tex tab:app-square row 5 col 2 = $2.03\cdot10^{-4}$
+OK   M225   Table tab:app-square         |u-u_h|_1 <=           paper=5.78\cdot10^{-4}  tables.tex tab:app-square row 5 col 3 = $5.78\cdot10^{-4}$
+OK   M226   Table tab:app-square         eff (u, float)         paper=1.79              tables.tex tab:app-square row 5 col 4 = 1.79
+OK   M227   Table tab:app-square         |u-u_h|_1 <= with HP b paper=6.23\cdot10^{-4}  tables.tex tab:app-square row 5 col 5 = $6.23\cdot10^{-4}$
+OK   M228   Table tab:app-square         ||p-p_h|| <=           paper=1.89\cdot10^{-3}  tables.tex tab:app-square row 5 col 6 = $1.89\cdot10^{-3}$
+OK   M229   Table tab:app-square         eff (p, float)         paper=31.4              tables.tex tab:app-square row 5 col 7 = 31.4
+OK   M230   Table tab:app-square         ||p-p_h|| <= with HP b paper=2.24\cdot10^{-3}  tables.tex tab:app-square row 5 col 8 = $2.24\cdot10^{-3}$
+OK   M231   Table tab:app-all            1/h                    paper=128               tables.tex tab:app-all row 0 col 1 = 128
+OK   M232   Table tab:app-all            beta_0                 paper=0.426245          floor(10^6 sqrt((1-kappa0)/2)) = 0.426245
+OK   M233   Table tab:app-all            |u-u_h|_1 <=           paper=5.78\cdot10^{-4}  tables.tex tab:app-all row 0 col 3 = $5.78\cdot10^{-4}$
+OK   M234   Table tab:app-all            ||p-p_h|| <=           paper=1.89\cdot10^{-3}  tables.tex tab:app-all row 0 col 4 = $1.89\cdot10^{-3}$
+OK   M235   Table tab:app-all            gap (relative, float)  paper=2.6\cdot10^{-5}   tables.tex tab:app-all row 0 col 5 = $2.6\cdot10^{-5}$
+OK   M236   Table tab:app-all            comparison beta        paper=0.38268           tables.tex tab:app-all row 0 col 6 = $0.38268$
+OK   M237   Table tab:app-all            |u-u_h|_1 <= (comparis paper=6.23\cdot10^{-4}  tables.tex tab:app-all row 0 col 7 = $6.23\cdot10^{-4}$
+OK   M238   Table tab:app-all            ||p-p_h|| <= (comparis paper=2.24\cdot10^{-3}  tables.tex tab:app-all row 0 col 8 = $2.24\cdot10^{-3}$
+OK   M239   Table tab:app-all            1/h                    paper=128               tables.tex tab:app-all row 1 col 1 = 128
+OK   M240   Table tab:app-all            beta_0                 paper=0.387220          floor(10^6 sqrt((1-kappa0)/2)) = 0.387220
+OK   M241   Table tab:app-all            |u-u_h|_1 <=           paper=1.44\cdot10^{-4}  tables.tex tab:app-all row 1 col 3 = $1.44\cdot10^{-4}$
+OK   M242   Table tab:app-all            ||p-p_h|| <=           paper=5.19\cdot10^{-4}  tables.tex tab:app-all row 1 col 4 = $5.19\cdot10^{-4}$
+OK   M243   Table tab:app-all            gap (relative, float)  paper=1.7\cdot10^{-4}   tables.tex tab:app-all row 1 col 5 = $1.7\cdot10^{-4}$
+OK   M244   Table tab:app-all            comparison beta        paper=0.22975           tables.tex tab:app-all row 1 col 6 = $0.22975$
+OK   M245   Table tab:app-all            |u-u_h|_1 <= (comparis paper=2.09\cdot10^{-4}  tables.tex tab:app-all row 1 col 7 = $2.09\cdot10^{-4}$
+OK   M246   Table tab:app-all            ||p-p_h|| <= (comparis paper=1.21\cdot10^{-3}  tables.tex tab:app-all row 1 col 8 = $1.21\cdot10^{-3}$
+OK   M247   Table tab:app-all            1/h                    paper=128               tables.tex tab:app-all row 2 col 1 = 128
+OK   M248   Table tab:app-all            beta_0                 paper=0.303973          floor(10^6 sqrt((1-kappa0)/2)) = 0.303973
+OK   M249   Table tab:app-all            |u-u_h|_1 <=           paper=9.23\cdot10^{-3}  tables.tex tab:app-all row 2 col 3 = $9.23\cdot10^{-3}$
+OK   M250   Table tab:app-all            ||p-p_h|| <=           paper=3.82\cdot10^{-2}  tables.tex tab:app-all row 2 col 4 = $3.82\cdot10^{-2}$
+OK   M251   Table tab:app-all            gap (relative, float)  paper=6.1\cdot10^{-4}   tables.tex tab:app-all row 2 col 5 = $6.1\cdot10^{-4}$
+OK   M252   Table tab:app-all            comparison beta        paper=0.16018           tables.tex tab:app-all row 2 col 6 = $0.16018$
+OK   M253   Table tab:app-all            |u-u_h|_1 <= (comparis paper=1.70\cdot10^{-2}  tables.tex tab:app-all row 2 col 7 = $1.70\cdot10^{-2}$
+OK   M254   Table tab:app-all            ||p-p_h|| <= (comparis paper=1.22\cdot10^{-1}  tables.tex tab:app-all row 2 col 8 = $1.22\cdot10^{-1}$
+OK   M255   Table tab:app-all            1/h                    paper=128               tables.tex tab:app-all row 3 col 1 = 128
+OK   M256   Table tab:app-all            beta_0                 paper=0.154596          floor(10^6 sqrt((1-kappa0)/2)) = 0.154596
+OK   M257   Table tab:app-all            |u-u_h|_1 <=           paper=2.60\cdot10^{-2}  tables.tex tab:app-all row 3 col 3 = $2.60\cdot10^{-2}$
+OK   M258   Table tab:app-all            ||p-p_h|| <=           paper=1.93\cdot10^{-1}  tables.tex tab:app-all row 3 col 4 = $1.93\cdot10^{-1}$
+OK   M259   Table tab:app-all            gap (relative, float)  paper=2.2\cdot10^{-3}   tables.tex tab:app-all row 3 col 5 = $2.2\cdot10^{-3}$
+OK   M260   Table tab:app-all            comparison beta        paper=--                tables.tex tab:app-all row 3 col 6 = --
+OK   M261   Table tab:app-all            |u-u_h|_1 <= (comparis paper=--                tables.tex tab:app-all row 3 col 7 = --
+OK   M262   Table tab:app-all            ||p-p_h|| <= (comparis paper=--                tables.tex tab:app-all row 3 col 8 = --
+OK   M263   Sec. application (text)      lambda_1 >=            paper=9.549224          lambda1 >= 9.5492249579 (log)
+OK   M264   Sec. application (text)      lambda_1 >=            paper=34.743177         lambda1 >= 34.7431775624 (log)
+OK   M265   Sec. application (text)      C_F <=                 paper=0.32361           C_F <= 0.32361
+OK   M266   Sec. application (text)      C_F <=                 paper=0.16966           C_F <= 0.16966
+OK   M267   Sec. application (text)      lambda_1 >=            paper=9.609018          lambda1 >= 9.6090184287 (log)
+OK   M268   Sec. application (text)      lambda_1 >=            paper=35.424448         lambda1 >= 35.4244482188 (log)
+SKIP M269   Sec. implementation, Lean pa Level B checked certif paper=sqf_n64 15919/25000; sqf_n256 3979/6250; rect 3501/5000; L 1019/1250; hole 4761/5000  no automatic rule (status INFO)
+SKIP M270   Sec. implementation, Lean pa mesh facts, triangle p paper=4.7e6 and 7.6e7   no automatic rule (status INFO)
+SKIP M271   Sec. implementation, Lean pa corrector coefficients paper=2.8e7 and 4.5e8   no automatic rule (status INFO)
+SKIP M272   Sec. implementation, Lean pa kappa0 -> beta roundin paper=all               no automatic rule (status DISCREPANCY)
+
+summary: 272 rows, 251 OK, 0 FAIL, 21 without automatic rule
+exit 0

@@ -1,0 +1,12 @@
+domain=square d=2 ks=3 kf=5 CF<=0.4501581580785532 (exact pi^2/2) beta_lo=0.426245 beta_cmp=0.3826834323650896 [HP sin(pi/8)] threads=4
+  s=4 alpha=1 etaD=1.968195e-01 sigG=3.120076e-01 fdiv=6.594818e-02 etaR=3.416947e-01 Eu=5.744302e-01 Ep=1.884941e+00 guar=true
+  s=4 alpha=4 etaD=1.968195e-01 sigG=3.122725e-01 fdiv=6.516053e-02 etaR=3.416051e-01 Eu=5.743769e-01 Ep=1.884731e+00 guar=true
+DONE s=4 nt=128 best alpha=4 Eu=5.743769e-01 Ep=1.884731e+00 true=(3.1104e-01,4.1361e-02) wall=13.0s (TH 3.3, flux 2.1, verify 2.7) bdry-only cells=0
+  s=8 alpha=1 etaD=5.172202e-02 sigG=8.223279e-02 fdiv=8.049961e-03 etaR=8.585655e-02 Eu=1.486458e-01 Ep=4.861053e-01 guar=true
+  s=8 alpha=4 etaD=5.172202e-02 sigG=8.225030e-02 fdiv=7.937395e-03 etaR=8.582338e-02 Eu=1.486266e-01 Ep=4.860275e-01 guar=true
+DONE s=8 nt=512 best alpha=4 Eu=1.486266e-01 Ep=4.860275e-01 true=(8.1387e-02,1.3652e-02) wall=0.5s (TH 0.1, flux 0.1, verify 0.3) bdry-only cells=0
+  s=16 alpha=1 etaD=1.297456e-02 sigG=2.084545e-02 fdiv=9.996676e-04 etaR=2.129546e-02 Eu=3.714892e-02 Ep=1.213731e-01 guar=true
+  s=16 alpha=4 etaD=1.297456e-02 sigG=2.084657e-02 fdiv=9.849503e-04 etaR=2.128995e-02 Eu=3.714577e-02 Ep=1.213602e-01 guar=true
+DONE s=16 nt=2048 best alpha=4 Eu=3.714577e-02 Ep=1.213602e-01 true=(2.0548e-02,3.8640e-03) wall=1.9s (TH 0.5, flux 0.4, verify 0.9) bdry-only cells=0
+ALL_DONE
+exit 0

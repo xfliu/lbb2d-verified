@@ -1,0 +1,28 @@
+domain=cube d=3 ks=2 kf=7 CF<=0.36755259694786147 (exact 3pi^2/4) beta_lo=0.340587 beta_cmp=NaN [none computed] threads=16
+  s=12 alpha=1 etaD=2.576775e-02 sigG=4.793420e-02 fdiv=8.773531e-02 etaR=8.018154e-02 Eu=1.102408e-01 Ep=4.575583e-01 guar=true
+  s=12 alpha=4 etaD=2.576775e-02 sigG=4.793803e-02 fdiv=8.773400e-02 etaR=8.018489e-02 Eu=1.102433e-01 Ep=4.575682e-01 guar=true
+DONE s=12 nt=82944 best alpha=1 Eu=1.102408e-01 Ep=4.575583e-01 true=(4.7536e-02,6.9227e-03) wall=545.4s (TH 240.6, flux 73.8, verify 190.3) bdry-only cells=0
+ALL_DONE
+	Command being timed: "julia --project=$HOME/Workspace/Julia_LIB/Lib/VFEM.jl -t 16 ../run_case.jl cube 12 2 1,4"
+	User time (seconds): 5910.82
+	System time (seconds): 204.04
+	Percent of CPU this job got: 1089%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 9:21.06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 48838128
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 106132335
+	Voluntary context switches: 124937
+	Involuntary context switches: 11500
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 40
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,107 @@
+{
+ "run_id": "R3.cert_cz5_n1",
+ "host": "server-A",
+ "verifier": "verifier/revisions/lbb_polygon_certify_rev3_1.py",
+ "verifier_sha256": "017084927506720c96349d728d0186fd0904486e55e812ffbbbfc479c419cba0",
+ "data_file": "data/cz5.npz",
+ "data_sha256": "c1716dad193dbe7eeabd1777aa38a9c26cd75417e7abe34f4d3499e5482d1de1",
+ "software_line_from_log": "python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 8",
+ "original_command": [
+  "$PY lbb_polygon_certify.py --data cz5.npz --kappa0 149/200,3/4 --nref 1 --procs 8 --log cert_cz5_n1.log --dump dump_cz5_n1.npz > cert_cz5_n1.out 2>&1"
+ ],
+ "original_command_files": [
+  "jZ5.sh"
+ ],
+ "rerun_command_from_supplement_root": "OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 LBB_THREADS=2 python verifier/revisions/lbb_polygon_certify_rev3_1.py --data data/cz5.npz --kappa0 149/200,3/4 --nref 1 --procs 8 --log rerun_cert_cz5_n1.log --dump rerun_dump_cz5_n1.npz",
+ "per_kappa0_from_log": [
+  {
+   "kappa0": "149/200",
+   "corrector_sha256": "89f2c6106b1741ddafcfcde8e08e8263cd01996ea0d2dc98dff8df5007a89b2c",
+   "Lambda_up_plus_eps": "1.023029872",
+   "result": "RESULT: NOT CERTIFIED at kappa0 = 149/200 (Lambda_up + eps is not certified < 1); no statement about kappa is made."
+  },
+  {
+   "kappa0": "3/4",
+   "corrector_sha256": "7241a5d2b49b15675373819e17fb732d0f9cf6d47186dc44b0e4a91a094bf6db",
+   "Lambda_up_plus_eps": "0.783057789",
+   "result": "RESULT: CERTIFIED   kappa <= kappa0 = 3/4 = 0.750000 ;   beta^2 >= (1-kappa0)/2 = 1/8 = 0.125000 ;   beta >= 0.353553 (rounded down)"
+  }
+ ],
+ "total_wall_s": "8307",
+ "peak_memory_GB": "28.1",
+ "certified_entries": [
+  {
+   "round": 3,
+   "domain": "square (-1,1)^2",
+   "boundary_polygons": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      -1,
+      1
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "class Z",
+   "design": "class Z: n = 6 middle sectors, gamma = 0.1 (nominal), ring ratio 0.6, tip radius r0 = 0.18, class-Z rings up to radius 0.3 (R0 = 0.2979), fan mesh up to 0.5; free nodes outside the fans by least squares; theta_max 0.6",
+   "kappa0": "3/4",
+   "kappa0_float": 0.75,
+   "corrector_space": "continuous P2, nref = 1",
+   "parameters": {
+    "mesh_vertices": 197,
+    "mesh_triangles": 348,
+    "triangles_w_zero": 84,
+    "lossy_passive_triangles": 24,
+    "active_triangles": 240,
+    "cells": 792,
+    "taylor_centres": 194,
+    "p": 12,
+    "N": 2522,
+    "theta_max": 0.589854,
+    "nref": 1,
+    "fine_triangles": 1392,
+    "corrector_interior_nodes": 2697,
+    "eta": "2^-5",
+    "passive_constant_max_w_lossy": 0.735641155958,
+    "c_min": 0.01435884
+   },
+   "lambda_1": 0.764546961,
+   "eps": 0.0185,
+   "Lambda_up_plus_eps": 0.783057789,
+   "log": "cert_cz5_n1.log",
+   "script": "lbb_polygon_certify.py rev3.1",
+   "data_file": "cz5.npz",
+   "data_sha256": "c1716dad193dbe7eeabd1777aa38a9c26cd75417e7abe34f4d3499e5482d1de1",
+   "compute_target": "ssh:server-A",
+   "processes": 8,
+   "class_Z": {
+    "n": 6,
+    "gamma_nominal": 0.1,
+    "kappa_bar_upper": 0.735641155959,
+    "r0": 0.18,
+    "R0": 0.297927,
+    "class_z_check_log": "classz_cz5.log"
+   },
+   "beta_sq_lower": "1/8",
+   "beta_lower_rounded_down": 0.353553,
+   "margin": 0.216942211,
+   "wall_time_s": 4784,
+   "wall_time_note": "this kappa0 only (the kappa0-independent geometry stage is shared with the other kappa0 of the same run; total wall time of the run 8307 s)",
+   "peak_memory_GB": 28.1,
+   "id": "R3:cz5:nref1:3/4",
+   "weight": "scalar"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+✖ [8988/8988] Building LbbFull.Sqf64Inst (8.1s)
+warning: LbbFull/Sqf64Inst.lean:36:37: Variable name `hs` is not explicitly referenced.
+
+  [apply] _hs
+
+error: LbbFull/Sqf64Inst.lean:79:9: failed to synthesize instance of type class
+  Field 𝕜✝
+
+
+
+
+
+
+
+
+
+Some required targets logged failures:
+- LbbFull.Sqf64Inst
+error: build failed
+__DONE__

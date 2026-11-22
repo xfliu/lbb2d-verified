@@ -1,0 +1,42 @@
+TASKDONE build rect_r7_8 rect_r7_8_n64 64 0
+TASKDONE build rect_r1_4 rect_r1_4_n64 64 0
+TASKDONE build rect_r3_4 rect_r3_4_n64 64 0
+TASKDONE build rect_r3_8 rect_r3_8_n64 64 0
+TASKDONE build rect_r9_16 rect_r9_16_n64 64 0
+TASKDONE build rect_r5_8 rect_r5_8_n64 64 0
+TASKDONE build rect_r1_2 rect_r1_2_n64 64 0
+TASKDONE build square sqf_n256_regr 256 0
+TASKDONE trial rect_r3_4 A 32 20 1,2,3,4,6,8,10,12,14,16,18 0
+TASKDONE trial rect_r1_1 A 32 20 1,2,3,4,6,8,10,12,14,16,18 0
+TASKDONE trial rect_r5_8 B 24 80 1,2,3,4,6,8,12,16,24,32,40,48,56,64,72 0
+TASKDONE trial rect_r7_8 B 24 80 1,2,3,4,6,8,12,16,24,32,40,48,56,64,72 0
+TASKDONE trial rect_r5_8 A 32 20 1,2,3,4,6,8,10,12,14,16,18 0
+TASKDONE trial rect_r9_16 A 32 20 1,2,3,4,6,8,10,12,14,16,18 0
+TASKDONE build square sqf_n512 512 0
+TASKDONE trial rect_r1_1 B 24 80 1,2,3,4,6,8,12,16,24,32,40,48,56,64,72 0
+TASKDONE trial rect_r9_16 C 40 40 1,2,3,4,6,8,12,16,20,24,28,32,36 0
+TASKDONE trial rect_r1_2 A 32 20 1,2,3,4,6,8,10,12,14,16,18 0
+TASKDONE trial rect_r7_8 A 32 20 1,2,3,4,6,8,10,12,14,16,18 0
+TASKDONE trial rect_r1_1 C 40 40 1,2,3,4,6,8,12,16,20,24,28,32,36 0
+TASKDONE trial rect_r1_1 D 48 20 1,2,3,4,6,8,10,12,14,16,18 0
+TASKDONE trial rect_r7_8 D 48 20 1,2,3,4,6,8,10,12,14,16,18 0
+TASKDONE trial rect_r3_4 B 24 80 1,2,3,4,6,8,12,16,24,32,40,48,56,64,72 0
+TASKDONE trial rect_r3_4 D 48 20 1,2,3,4,6,8,10,12,14,16,18 0
+TASKDONE trial rect_r5_8 C 40 40 1,2,3,4,6,8,12,16,20,24,28,32,36 0
+TASKDONE trial rect_r9_16 D 48 20 1,2,3,4,6,8,10,12,14,16,18 0
+TASKDONE trial rect_r5_8 D 48 20 1,2,3,4,6,8,10,12,14,16,18 0
+TASKDONE trial rect_r9_16 B 24 80 1,2,3,4,6,8,12,16,24,32,40,48,56,64,72 0
+TASKDONE trial rect_r1_2 B 24 80 1,2,3,4,6,8,12,16,24,32,40,48,56,64,72 0
+TASKDONE trial rect_r3_4 C 40 40 1,2,3,4,6,8,12,16,20,24,28,32,36 0
+TASKDONE trial rect_r7_8 C 40 40 1,2,3,4,6,8,12,16,20,24,28,32,36 0
+TASKDONE trial rect_r1_2 C 40 40 1,2,3,4,6,8,12,16,20,24,28,32,36 0
+TASKDONE trial rect_r3_8 A 32 20 1,2,3,4,6,8,10,12,14,16,18 0
+TASKDONE trial rect_r1_2 D 48 20 1,2,3,4,6,8,10,12,14,16,18 0
+TASKDONE trial rect_r1_4 A 32 20 1,2,3,4,6,8,10,12,14,16,18 0
+TASKDONE trial rect_r3_8 B 24 80 1,2,3,4,6,8,12,16,24,32,40,48,56,64,72 0
+TASKDONE trial rect_r3_8 C 40 40 1,2,3,4,6,8,12,16,20,24,28,32,36 0
+TASKDONE trial rect_r1_4 B 24 80 1,2,3,4,6,8,12,16,24,32,40,48,56,64,72 0
+TASKDONE trial rect_r3_8 D 48 20 1,2,3,4,6,8,10,12,14,16,18 0
+TASKDONE trial rect_r1_4 C 40 40 1,2,3,4,6,8,12,16,20,24,28,32,36 0
+TASKDONE trial rect_r1_4 D 48 20 1,2,3,4,6,8,10,12,14,16,18 0
+ALLDONE

@@ -1,0 +1,485 @@
+'Lbb.final_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sqf64Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf64Ok_true._native.native_decide.ax_1_1]
+'sqf256Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256Ok_true._native.native_decide.ax_1_1]
+'sqf64_final' depends on axioms: [propext, Classical.choice, Quot.sound, sqf64Ok_true._native.native_decide.ax_1_1]
+'sqf256_final' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256Ok_true._native.native_decide.ax_1_1]
+'sqf64EpsOk' depends on axioms: [propext, Classical.choice, Quot.sound, sqf64EpsOk._native.native_decide.ax_1_1]
+'sqf256EpsOk' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256EpsOk._native.native_decide.ax_1_1]
+'LbbReliab.reliability_bergman' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.kappa_le_bergman' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbFull.kappa_le_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbFull.square_sqf256_kappa_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf256EpsOk._native.native_decide.ax_1_1,
+ sqf256Ok_true._native.native_decide.ax_1_1]
+'LbbFull.square_sqf64_kappa_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf64EpsOk._native.native_decide.ax_1_1,
+ sqf64Ok_true._native.native_decide.ax_1_1]
+'LbbFull.square_sqf256_beta_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf256EpsOk._native.native_decide.ax_1_1,
+ sqf256Ok_true._native.native_decide.ax_1_1]
+'LbbFull.square_sqf64_beta_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf64EpsOk._native.native_decide.ax_1_1,
+ sqf64Ok_true._native.native_decide.ax_1_1]
+'LbbFull.Sqf64M.chkInterp_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf64M.chkInterp_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf64M.chkPas_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf64M.chkPas_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf64M.chkWbar_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf64M.chkWbar_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf64M.chkCells_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf64M.chkCells_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf64M.chkBall_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf64M.chkBall_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf64M.chkDisk_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf64M.chkDisk_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf64M.chkEm_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf64M.chkEm_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf64M.chkRho_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf64M.chkRho_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf64M.chkBd_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf64M.chkBd_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf64M.hTd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbFull.Sqf64M.hTfr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbFull.Sqf64M.hm_aff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbFull.Sqf64M.hm0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf64M.chkBd_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf64M.hCcov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf64M.chkCells_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf64M.hCball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf64M.chkBall_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf64M.hρ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf64EpsOk._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkBall_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkDisk_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkEm_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkRho_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkWbar_ok._native.native_decide.ax_1_1]
+'LbbFull.square_sqf64_kappa_le_mesh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf64EpsOk._native.native_decide.ax_1_1,
+ sqf64Ok_true._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkBall_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkBd_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkCells_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkDisk_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkEm_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkPas_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkRho_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkWbar_ok._native.native_decide.ax_1_1]
+'LbbFull.square_sqf64_beta_sq_mesh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf64EpsOk._native.native_decide.ax_1_1,
+ sqf64Ok_true._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkBall_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkBd_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkCells_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkDisk_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkEm_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkPas_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkRho_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkWbar_ok._native.native_decide.ax_1_1]
+'LbbFull.MeshGen.lipschitzWith_of_closed_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbFull.MeshGen.pair_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbFull.MeshGen.cover_of_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbFull.Sqf64M.pairs64_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf64M.pairs64_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf64M.chkArea_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf64M.chkArea_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf64M.pair64' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf64M.chkInterp_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.pairs64_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf64M.cover64' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf64M.chkArea_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkBd_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkInterp_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.pairs64_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf64M.m64_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf64M.chkArea_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkBd_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkInterp_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.pairs64_ok._native.native_decide.ax_1_1]
+'LbbFull.square_sqf64_kappa_le_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf64EpsOk._native.native_decide.ax_1_1,
+ sqf64Ok_true._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkArea_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkBall_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkBd_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkCells_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkDisk_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkEm_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkInterp_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkPas_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkRho_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkWbar_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.pairs64_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf256M.chkInterp_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf256M.chkInterp_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf256M.chkPas_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf256M.chkPas_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf256M.chkWbar_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf256M.chkWbar_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf256M.chkCells_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf256M.chkCells_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf256M.chkBall_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf256M.chkBall_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf256M.chkDisk_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf256M.chkDisk_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf256M.chkEm_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf256M.chkEm_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf256M.chkRho_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf256M.chkRho_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf256M.chkBd_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf256M.chkBd_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf256M.hm0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf256M.chkBd_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf256M.hρ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf256EpsOk._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkBall_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkDisk_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkEm_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkRho_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkWbar_ok._native.native_decide.ax_1_1]
+'LbbFull.square_sqf256_kappa_le_mesh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf256EpsOk._native.native_decide.ax_1_1,
+ sqf256Ok_true._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkBall_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkBd_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkCells_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkDisk_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkEm_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkPas_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkRho_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkWbar_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf256M.pairs256_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf256M.pairs256_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf256M.chkArea_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf256M.chkArea_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf256M.pair256' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf256M.chkInterp_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.pairs256_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf256M.cover256' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf256M.chkArea_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkBd_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkInterp_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.pairs256_ok._native.native_decide.ax_1_1]
+'LbbFull.Sqf256M.m256_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LbbFull.Sqf256M.chkArea_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkBd_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkInterp_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.pairs256_ok._native.native_decide.ax_1_1]
+'LbbFull.square_sqf256_kappa_le_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf256EpsOk._native.native_decide.ax_1_1,
+ sqf256Ok_true._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkArea_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkBall_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkBd_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkCells_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkDisk_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkEm_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkInterp_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkPas_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkRho_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkWbar_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.pairs256_ok._native.native_decide.ax_1_1]
+'LbbFull.square_sqf64_kappa_le_enc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf64EpsOk._native.native_decide.ax_1_1,
+ sqf64Ok_true._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkArea_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkBall_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkBd_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkCells_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkDisk_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkEm_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkInterp_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkPas_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkRho_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkWbar_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.pairs64_ok._native.native_decide.ax_1_1]
+'LbbFull.square_sqf64_beta_sq_enc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf64EpsOk._native.native_decide.ax_1_1,
+ sqf64Ok_true._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkArea_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkBall_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkBd_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkCells_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkDisk_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkEm_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkInterp_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkPas_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkRho_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.chkWbar_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf64M.pairs64_ok._native.native_decide.ax_1_1]
+'LbbFull.square_sqf256_kappa_le_enc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf256EpsOk._native.native_decide.ax_1_1,
+ sqf256Ok_true._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkArea_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkBall_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkBd_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkCells_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkDisk_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkEm_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkInterp_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkPas_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkRho_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkWbar_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.pairs256_ok._native.native_decide.ax_1_1]
+'LbbFull.square_sqf256_beta_sq_enc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf256EpsOk._native.native_decide.ax_1_1,
+ sqf256Ok_true._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkArea_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkBall_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkBd_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkCells_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkDisk_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkEm_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkInterp_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkPas_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkRho_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.chkWbar_ok._native.native_decide.ax_1_1,
+ LbbFull.Sqf256M.pairs256_ok._native.native_decide.ax_1_1]
+def Crit : {m : ℕ} → Matrix (Fin m) (Fin m) ℝ → Matrix (Fin m) (Fin m) ℝ → ℝ → Prop :=
+fun {m} Rup MQ eps => ∀ (α : Fin m → ℝ), Rup.mulVec α ⬝ᵥ MQ.mulVec (Rup.mulVec α) ≤ (1 - eps) * α ⬝ᵥ Rup.mulVec α
+LbbCheck.check_sound : ∀ (c : LbbExec.Cert),
+  LbbExec.check c = true →
+    (LbbCheck.rRup c).PosDef ∧
+      (∀ (R : Matrix (Fin c.n) (Fin c.n) ℝ),
+          (∀ (i j : Fin c.n), |R i j - LbbCheck.rRm c i j| ≤ LbbCheck.rRr c i j) →
+            ∀ (x : Fin c.n → ℝ), x ⬝ᵥ R.mulVec x ≤ x ⬝ᵥ (LbbCheck.rRup c).mulVec x) ∧
+        ∀ (MQ : Matrix (Fin c.n) (Fin c.n) ℝ),
+          (∀ (i j : Fin c.n), |MQ i j - LbbCheck.rQm c i j| ≤ LbbCheck.rQr c i j) →
+            Crit (LbbCheck.rRup c) MQ (LbbCheck.rEps c)
+@LbbFull.square_sqf256_kappa_le : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (T : ι → Set ℂ),
+  (∀ (i : ι), MeasurableSet (T i)) →
+    Pairwise (Function.onFun Disjoint T) →
+      (∀ᵐ (x : ℂ) ∂MeasureTheory.volume.restrict LbbFull.squareΩ, x ∈ ⋃ i, T i) →
+        (∀ (i : ι), MeasureTheory.volume (frontier (T i)) = 0) →
+          ∀ (w : ι → ℂ) (passive : ι → Prop) [inst_2 : DecidablePred passive],
+            (∀ (i : ι), passive i → ‖w i‖ < 3979 / 6250) →
+              ∀ (m : ℂ → ℂ) (Lm : NNReal),
+                LipschitzWith Lm m →
+                  (∀ z ∉ LbbFull.squareΩ, m z = 0) →
+                    (∀ (i : ι), ∃ α β γ, (∀ z ∈ T i, m z = α * z + β * (starRingEnd ℂ) z + γ) ∧ w i = 1 - β) →
+                      ∀ {J : Type u_2} [inst_3 : Fintype J] (C : J → Set ℂ) (parent : J → ι),
+                        (∀ (j : J), MeasurableSet (C j)) →
+                          Pairwise (Function.onFun Disjoint C) →
+                            (∀ (j : J), ¬passive (parent j)) →
+                              (∀ (i : ι), ¬passive i → T i = ⋃ j ∈ {j | parent j = i}, C j) →
+                                ∀ (a : J → ℂ) (r Rd : J → ℝ),
+                                  (∀ (j : J), 0 ≤ r j) →
+                                    (∀ (j : J), r j < Rd j) →
+                                      (∀ (j : J), C j ⊆ Metric.closedBall (a j) (r j)) →
+                                        (∀ (j : J), Metric.ball (a j) (Rd j) ⊆ LbbFull.squareΩ) →
+                                          ∀ (p : ℕ) (ctr : Fin 286 → ℂ) (deg : Fin 286 → ℕ) (sc : Fin 286 → ℂ),
+                                            (∀ (b : Fin 286), sc b ≠ 0) →
+                                              ∀ (idx : J → Fin (p + 1) → Fin 286),
+                                                (∀ (j : J) (n : Fin (p + 1)), ctr (idx j n) = a j) →
+                                                  (∀ (j : J) (n : Fin (p + 1)), deg (idx j n) = ↑n) →
+                                                    ∀ (Rr : Fin 286 → ℝ),
+                                                      (∀ (b : Fin 286), 0 < Rr b) →
+                                                        (∀ (b : Fin 286),
+                                                            Metric.closedBall (ctr b) (Rr b) ⊆ LbbFull.squareΩ) →
+                                                          ∀ (χ : Fin (286 + 286) → ℂ → ℂ)
+                                                            (Lχ : Fin (286 + 286) → NNReal),
+                                                            (∀ (j : Fin (286 + 286)), LipschitzWith (Lχ j) (χ j)) →
+                                                              (∀ (j : Fin (286 + 286)),
+                                                                  ∀ z ∉ LbbFull.squareΩ, χ j z = 0) →
+                                                                ∀ (γ : Fin (286 + 286) → ℂ),
+                                                                  (∀ (i : ι), ∀ x ∈ T i, ⋯) →
+                                                                    (∃ R,
+                                                                        (∀ (i j : Fin sqf256.n),
+                                                                            |R i j - LbbCheck.rRm sqf256 i j| ≤
+                                                                              LbbCheck.rRr sqf256 i j) ∧
+                                                                          ⋯) →
+                                                                      (∃ MQ, ⋯) →
+                                                                        LbbFull.kappaOf LbbFull.squareΩ ≤ 3979 / 6250
+LbbFull.square_sqf64_kappa_le_mesh : (∀ᵐ (x : ℂ) ∂MeasureTheory.volume.restrict LbbFull.squareΩ,
+    x ∈ ⋃ i, LbbFull.Sqf64M.triC i) →
+  ∀ (Lm : NNReal),
+    LipschitzWith Lm LbbFull.Sqf64M.m64 →
+      ∀ (sc : Fin 286 → ℂ),
+        (∀ (b : Fin 286), sc b ≠ 0) →
+          ∀ (χ : Fin (286 + 286) → ℂ → ℂ) (Lχ : Fin (286 + 286) → NNReal),
+            (∀ (j : Fin (286 + 286)), LipschitzWith (Lχ j) (χ j)) →
+              (∀ (j : Fin (286 + 286)), ∀ z ∉ LbbFull.squareΩ, χ j z = 0) →
+                ∀ (γ : Fin (286 + 286) → ℂ),
+                  (∃ R,
+                      (∀ (i j : Fin sqf64.n), |R i j - LbbCheck.rRm sqf64 i j| ≤ LbbCheck.rRr sqf64 i j) ∧
+                        ∀ (y : Fin sqf64.n → ℝ),
+                          LbbReliab.gramR (MeasureTheory.volume.restrict LbbFull.squareΩ) LbbFull.Sqf64M.Tm
+                              (15919 / 25000) LbbFull.Sqf64M.wM LbbFull.Sqf64M.pasM
+                              (fun j =>
+                                LbbReliab.bergRep LbbFull.Sqf64M.ctrB LbbFull.Sqf64M.degB sc LbbFull.Sqf64M.RrB χ γ
+                                  (Fin.cast LbbFull.sqf64_hn j))
+                              y ≤
+                            y ⬝ᵥ R.mulVec y) →
+                    (∃ MQ,
+                        (∀ (i j : Fin sqf64.n), |MQ i j - LbbCheck.rQm sqf64 i j| ≤ LbbCheck.rQr sqf64 i j) ∧
+                          ∀ (c : Fin 286 → ℂ),
+                            LbbReliab.Qint (MeasureTheory.volume.restrict LbbFull.squareΩ) LbbFull.Sqf64M.Cm
+                                LbbFull.Sqf64M.wM LbbFull.Sqf64M.parentN
+                                (LbbReliab.phiB LbbFull.Sqf64M.aM sc LbbFull.Sqf64M.idxM) LbbFull.Sqf64M.idxM (1 / 256)
+                                c ≤
+                              (fun k => LbbReliab.realify c (Fin.cast LbbFull.sqf64_hn k)) ⬝ᵥ
+                                MQ.mulVec fun k => LbbReliab.realify c (Fin.cast LbbFull.sqf64_hn k)) →
+                      LbbFull.kappaOf LbbFull.squareΩ ≤ 15919 / 25000
+LbbFull.square_sqf64_kappa_le_enc : LbbFull.Enc_sqf64 → LbbFull.kappaOf LbbFull.squareΩ ≤ 15919 / 25000
+LbbFull.square_sqf256_kappa_le_enc : LbbFull.Enc_sqf256 → LbbFull.kappaOf LbbFull.squareΩ ≤ 3979 / 6250
+def LbbFull.Enc_sqf64 : Prop :=
+∃ sc χ Lχ γ,
+  (∀ (b : Fin 286), sc b ≠ 0) ∧
+    (∀ (j : Fin (286 + 286)), LipschitzWith (Lχ j) (χ j)) ∧
+      (∀ (j : Fin (286 + 286)), ∀ z ∉ LbbFull.squareΩ, χ j z = 0) ∧
+        (∃ R,
+            (∀ (i j : Fin sqf64.n), |R i j - LbbCheck.rRm sqf64 i j| ≤ LbbCheck.rRr sqf64 i j) ∧
+              ∀ (y : Fin sqf64.n → ℝ),
+                LbbReliab.gramR (MeasureTheory.volume.restrict LbbFull.squareΩ) LbbFull.Sqf64M.Tm (15919 / 25000)
+                    LbbFull.Sqf64M.wM LbbFull.Sqf64M.pasM
+                    (fun j =>
+                      LbbReliab.bergRep LbbFull.Sqf64M.ctrB LbbFull.Sqf64M.degB sc LbbFull.Sqf64M.RrB χ γ
+                        (Fin.cast LbbFull.sqf64_hn j))
+                    y ≤
+                  y ⬝ᵥ R.mulVec y) ∧
+          ∃ MQ,
+            (∀ (i j : Fin sqf64.n), |MQ i j - LbbCheck.rQm sqf64 i j| ≤ LbbCheck.rQr sqf64 i j) ∧
+              ∀ (c : Fin 286 → ℂ),
+                LbbReliab.Qint (MeasureTheory.volume.restrict LbbFull.squareΩ) LbbFull.Sqf64M.Cm LbbFull.Sqf64M.wM
+                    LbbFull.Sqf64M.parentN (LbbReliab.phiB LbbFull.Sqf64M.aM sc LbbFull.Sqf64M.idxM) LbbFull.Sqf64M.idxM
+                    (1 / 256) c ≤
+                  (fun k => LbbReliab.realify c (Fin.cast LbbFull.sqf64_hn k)) ⬝ᵥ
+                    MQ.mulVec fun k => LbbReliab.realify c (Fin.cast LbbFull.sqf64_hn k)
+def LbbFull.Enc_sqf256 : Prop :=
+∃ sc χ Lχ γ,
+  (∀ (b : Fin 286), sc b ≠ 0) ∧
+    (∀ (j : Fin (286 + 286)), LipschitzWith (Lχ j) (χ j)) ∧
+      (∀ (j : Fin (286 + 286)), ∀ z ∉ LbbFull.squareΩ, χ j z = 0) ∧
+        (∃ R,
+            (∀ (i j : Fin sqf256.n), |R i j - LbbCheck.rRm sqf256 i j| ≤ LbbCheck.rRr sqf256 i j) ∧
+              ∀ (y : Fin sqf256.n → ℝ),
+                LbbReliab.gramR (MeasureTheory.volume.restrict LbbFull.squareΩ) LbbFull.Sqf256M.Tm (3979 / 6250)
+                    LbbFull.Sqf256M.wM LbbFull.Sqf256M.pasM
+                    (fun j =>
+                      LbbReliab.bergRep LbbFull.Sqf256M.ctrB LbbFull.Sqf256M.degB sc LbbFull.Sqf256M.RrB χ γ
+                        (Fin.cast LbbFull.sqf256_hn j))
+                    y ≤
+                  y ⬝ᵥ R.mulVec y) ∧
+          ∃ MQ,
+            (∀ (i j : Fin sqf256.n), |MQ i j - LbbCheck.rQm sqf256 i j| ≤ LbbCheck.rQr sqf256 i j) ∧
+              ∀ (c : Fin 286 → ℂ),
+                LbbReliab.Qint (MeasureTheory.volume.restrict LbbFull.squareΩ) LbbFull.Sqf256M.Cm LbbFull.Sqf256M.wM
+                    LbbFull.Sqf256M.parentN (LbbReliab.phiB LbbFull.Sqf256M.aM sc LbbFull.Sqf256M.idxM)
+                    LbbFull.Sqf256M.idxM (1 / 128) c ≤
+                  (fun k => LbbReliab.realify c (Fin.cast LbbFull.sqf256_hn k)) ⬝ᵥ
+                    MQ.mulVec fun k => LbbReliab.realify c (Fin.cast LbbFull.sqf256_hn k)
+@LbbFull.MeshGen.lipschitzWith_of_closed_cover : ∀ {F : Type u_1} [inst : PseudoMetricSpace F] {ι : Type u_2}
+  [Fintype ι] [DecidableEq ι] (K : ι → Set ℂ),
+  (∀ (k : ι), IsClosed (K k)) →
+    (∀ (x : ℂ), ∃ k, x ∈ K k) → ∀ (f : ℂ → F) (L : NNReal), (∀ (k : ι), LipschitzOnWith L f (K k)) → LipschitzWith L f
+@LbbFull.MeshGen.cover_of_area : ∀ {ι : Type u_1} [inst : Fintype ι] (v : ι → Fin 3 → ℂ),
+  (∀ (i : ι) (k : Fin 3), |(v i k).re| ≤ 1 ∧ |(v i k).im| ≤ 1) →
+    (∀ (i j : ι),
+        i ≠ j → MeasureTheory.volume ((convexHull ℝ) (Set.range (v i)) ∩ (convexHull ℝ) (Set.range (v j))) = 0) →
+      8 ≤ ∑ i, |LbbFull.MeshGen.cross3 (v i)| → LbbFull.MeshGen.sqO ⊆ ⋃ i, (convexHull ℝ) (Set.range (v i))
+@LbbFull.MeshGen.pair_cert : ∀ {P Q : Set ℂ} {a b c a2 b2 c2 : ℝ},
+  a ≠ 0 ∨ b ≠ 0 →
+    (∀ p ∈ P, LbbFull.MeshGen.lin a b p ≤ c) →
+      (∀ q ∈ Q, c ≤ LbbFull.MeshGen.lin a b q) →
+        (∀ p ∈ P, LbbFull.MeshGen.lin a b p = c → LbbFull.MeshGen.lin a2 b2 p ≤ c2) →
+          (∀ q ∈ Q, LbbFull.MeshGen.lin a b q = c → c2 ≤ LbbFull.MeshGen.lin a2 b2 q) →
+            MeasureTheory.volume ((convexHull ℝ) P ∩ (convexHull ℝ) Q) = 0 ∧
+              (convexHull ℝ) P ∩ (convexHull ℝ) Q ⊆
+                (convexHull ℝ) {p | p ∈ P ∧ LbbFull.MeshGen.lin a b p = c ∧ LbbFull.MeshGen.lin a2 b2 p = c2} ∩
+                  (convexHull ℝ) {q | q ∈ Q ∧ LbbFull.MeshGen.lin a b q = c ∧ LbbFull.MeshGen.lin a2 b2 q = c2}
+AX_EXIT 0

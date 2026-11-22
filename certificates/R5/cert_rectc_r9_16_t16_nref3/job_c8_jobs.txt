@@ -1,0 +1,3 @@
+cert_rectc_r1_2_t16_nref3	~/App/lbbrect/env/bin/python lbb_polygon_certify.py --weight matrix --data c7/rectc_r1_2_t16.npz --kappa0 17503/25000 --nref 3 --procs 5 --log c8/cert_rectc_r1_2_t16_nref3.log
+cert_rectc_r9_16_t16_nref3	~/App/lbbrect/env/bin/python lbb_polygon_certify.py --weight matrix --data c7/rectc_r9_16_t16.npz --kappa0 6581/10000 --nref 3 --procs 5 --log c8/cert_rectc_r9_16_t16_nref3.log
+regr_sqf_n256_v4	~/App/lbbrect/env/bin/python lbb_polygon_build_data.py --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12 --domain square --nsec 256 --out c8/sqf_n256_v4.npz > /dev/null && sha256sum c8/sqf_n256_v4.npz

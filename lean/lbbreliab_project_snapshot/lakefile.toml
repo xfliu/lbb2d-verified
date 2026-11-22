@@ -1,0 +1,17 @@
+name = "lbbreliab"
+version = "0.1.0"
+defaultTargets = ["LbbReliab"]
+packagesDir = "../mathproofs/.lake/packages"
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0-rc3"
+
+[[lean_lib]]
+name = "LbbReliab"

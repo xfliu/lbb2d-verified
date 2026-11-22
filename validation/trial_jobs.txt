@@ -1,0 +1,13 @@
+trial/rect_family/p1/cert_rect_r1_2_A_deg32_m20.json
+trial/rect_family/p1/cert_rect_r1_4_C_deg40_m40.json
+trial/rect_family/p1/cert_rect_r3_8_A_deg32_m20.json
+trial/rect_family/p1/cert_rect_r9_16_C_deg40_m40.json
+trial/rect_family/p3/cert_rect_r1_1_H_deg24_m640.json
+trial/rect_family/p3/cert_rect_r3_4_H_deg24_m640.json
+trial/rect_family/p3/cert_rect_r5_8_G_deg32_m80.json
+trial/rect_family/p3/cert_rect_r7_8_H_deg24_m640.json
+trial/round2/cert_lshape_m20_deg32.json
+trial/round2/cert_rect2x1_m20_deg32.json
+trial/round2/cert_triangle_m80_deg16.json
+trial/round3_square_hole/cert_squarehole_d32_L32_m40_n14.json
+trial/round3_square_hole/cert_squarehole_d6_L6_m20_n3.json

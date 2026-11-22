@@ -1,0 +1,250 @@
+{
+ "run_id": "R4.cert_mw_sqf64_n1",
+ "host": "server-A",
+ "verifier": "verifier/lbb_polygon_certify.py",
+ "verifier_sha256": "f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b",
+ "data_file": "data/sqf_n64.npz",
+ "data_sha256": "d1e966e4192193e31ff5c60e3b93eaf0e1b28768b49ec2a15f337fb1a65401ec",
+ "software_line_from_log": "python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 4",
+ "original_command": [
+  "$PY lbb_polygon_certify.py --data sqf_n64.npz --weight matrix --kappa0 2547/4000,15919/25000,31839/50000,398/625 --nref 1 --procs 4 --log cert_mw_sqf64_n1.log --dump dump_mw_sqf64_n1.npz > cert_mw_sqf64_n1.out 2>&1"
+ ],
+ "original_command_files": [
+  "c7.sh"
+ ],
+ "rerun_command_from_supplement_root": "OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 LBB_THREADS=2 python verifier/lbb_polygon_certify.py --data data/sqf_n64.npz --weight matrix --kappa0 2547/4000,15919/25000,31839/50000,398/625 --nref 1 --procs 4 --log rerun_cert_mw_sqf64_n1.log --dump rerun_dump_mw_sqf64_n1.npz",
+ "per_kappa0_from_log": [
+  {
+   "kappa0": "2547/4000",
+   "corrector_sha256": "9832ed14e53242bc15a38e2a0fc1e55e231650a9bf9f750da6565ab7421133d6",
+   "Lambda_up_plus_eps": "1.024722707",
+   "result": "RESULT: NOT CERTIFIED at kappa0 = 2547/4000 (Lambda_up + eps is not certified < 1); no statement about kappa is made."
+  },
+  {
+   "kappa0": "15919/25000",
+   "corrector_sha256": "3fd6e8c8c8b2141dd312c9514f921c60cdc8cb6d18d4a3505de85e404894dcdb",
+   "Lambda_up_plus_eps": "0.957095592",
+   "result": "RESULT: CERTIFIED   kappa <= kappa0 = 15919/25000 = 0.636760 ;   beta^2 >= (1-kappa0)/2 = 9081/50000 = 0.181620 ;   beta >= 0.426168 (rounded down)   [matrix weight]"
+  },
+  {
+   "kappa0": "31839/50000",
+   "corrector_sha256": "c0ca98403908552e8c861673c21e098ec75f11ccd16ab2171a84e168426753af",
+   "Lambda_up_plus_eps": "0.892572304",
+   "result": "RESULT: CERTIFIED   kappa <= kappa0 = 31839/50000 = 0.636780 ;   beta^2 >= (1-kappa0)/2 = 18161/100000 = 0.181610 ;   beta >= 0.426157 (rounded down)   [matrix weight]"
+  },
+  {
+   "kappa0": "398/625",
+   "corrector_sha256": "b45730730e592cf07131f8716371153d6338da16cdfc2de56833376ada360033",
+   "Lambda_up_plus_eps": "0.861254230",
+   "result": "RESULT: CERTIFIED   kappa <= kappa0 = 398/625 = 0.636800 ;   beta^2 >= (1-kappa0)/2 = 227/1250 = 0.181600 ;   beta >= 0.426145 (rounded down)   [matrix weight]"
+  }
+ ],
+ "total_wall_s": "1095",
+ "peak_memory_GB": "3.7",
+ "certified_entries": [
+  {
+   "round": 4,
+   "weight": "matrix",
+   "domain": "square (-1,1)^2",
+   "boundary_polygons": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      -1,
+      1
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "fine-fan (three free rings, four passive rings)",
+   "design": "corner fans with 64 sectors per right angle, rmin 0.2, nfree 3, npass 4, hc_rel 0.3 (builder version 2); theta_max 0.4",
+   "kappa0": "15919/25000",
+   "kappa0_float": 0.63676,
+   "corrector_space": "continuous P2, nref = 1, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 1565,
+    "mesh_triangles": 3080,
+    "triangles_w_zero": 1240,
+    "lossy_passive_triangles": 1744,
+    "active_triangles": 96,
+    "cells": 96,
+    "taylor_centres": 22,
+    "p": 12,
+    "N": 286,
+    "theta_max": 0.3946,
+    "nref": 1,
+    "fine_triangles": 12320,
+    "corrector_interior_nodes": 24545,
+    "eta": "2^-8",
+    "passive_constant_max_w_lossy": 0.636683760411,
+    "c_min": 7.623959e-05,
+    "real_functionals_2N": 572
+   },
+   "lambda_1": 0.955104157,
+   "eps": 0.001975,
+   "Lambda_up_plus_eps": 0.957095592,
+   "log": "cert_mw_sqf64_n1.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix)",
+   "data_file": "sqf_n64.npz",
+   "data_sha256": "d1e966e4192193e31ff5c60e3b93eaf0e1b28768b49ec2a15f337fb1a65401ec",
+   "compute_target": "ssh:server-A",
+   "processes": 4,
+   "beta_sq_lower": "9081/50000",
+   "beta_lower_rounded_down": 0.426168,
+   "margin": 0.042904408,
+   "wall_time_s": 211,
+   "wall_time_note": "this kappa0 only (the kappa0-independent geometry stage is shared; total wall time of the run 1095 s)",
+   "peak_memory_GB": 3.7,
+   "certified_lower_bound_of_kappa_supplied_by_lead": 0.63662,
+   "gap_to_lower_bound": 0.00014,
+   "id": "R4:sqf_n64:nref1:15919/25000:matrix"
+  },
+  {
+   "round": 4,
+   "weight": "matrix",
+   "domain": "square (-1,1)^2",
+   "boundary_polygons": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      -1,
+      1
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "fine-fan (three free rings, four passive rings)",
+   "design": "corner fans with 64 sectors per right angle, rmin 0.2, nfree 3, npass 4, hc_rel 0.3 (builder version 2); theta_max 0.4",
+   "kappa0": "31839/50000",
+   "kappa0_float": 0.63678,
+   "corrector_space": "continuous P2, nref = 1, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 1565,
+    "mesh_triangles": 3080,
+    "triangles_w_zero": 1240,
+    "lossy_passive_triangles": 1744,
+    "active_triangles": 96,
+    "cells": 96,
+    "taylor_centres": 22,
+    "p": 12,
+    "N": 286,
+    "theta_max": 0.3946,
+    "nref": 1,
+    "fine_triangles": 12320,
+    "corrector_interior_nodes": 24545,
+    "eta": "2^-9",
+    "passive_constant_max_w_lossy": 0.636683760411,
+    "c_min": 9.623959e-05,
+    "real_functionals_2N": 572
+   },
+   "lambda_1": 0.889403075,
+   "eps": 0.003156,
+   "Lambda_up_plus_eps": 0.892572304,
+   "log": "cert_mw_sqf64_n1.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix)",
+   "data_file": "sqf_n64.npz",
+   "data_sha256": "d1e966e4192193e31ff5c60e3b93eaf0e1b28768b49ec2a15f337fb1a65401ec",
+   "compute_target": "ssh:server-A",
+   "processes": 4,
+   "beta_sq_lower": "18161/100000",
+   "beta_lower_rounded_down": 0.426157,
+   "margin": 0.107427696,
+   "wall_time_s": 209,
+   "wall_time_note": "this kappa0 only (the kappa0-independent geometry stage is shared; total wall time of the run 1095 s)",
+   "peak_memory_GB": 3.7,
+   "certified_lower_bound_of_kappa_supplied_by_lead": 0.63662,
+   "gap_to_lower_bound": 0.00016,
+   "id": "R4:sqf_n64:nref1:31839/50000:matrix"
+  },
+  {
+   "round": 4,
+   "weight": "matrix",
+   "domain": "square (-1,1)^2",
+   "boundary_polygons": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      -1,
+      1
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "fine-fan (three free rings, four passive rings)",
+   "design": "corner fans with 64 sectors per right angle, rmin 0.2, nfree 3, npass 4, hc_rel 0.3 (builder version 2); theta_max 0.4",
+   "kappa0": "398/625",
+   "kappa0_float": 0.6368,
+   "corrector_space": "continuous P2, nref = 1, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 1565,
+    "mesh_triangles": 3080,
+    "triangles_w_zero": 1240,
+    "lossy_passive_triangles": 1744,
+    "active_triangles": 96,
+    "cells": 96,
+    "taylor_centres": 22,
+    "p": 12,
+    "N": 286,
+    "theta_max": 0.3946,
+    "nref": 1,
+    "fine_triangles": 12320,
+    "corrector_interior_nodes": 24545,
+    "eta": "2^-9",
+    "passive_constant_max_w_lossy": 0.636683760411,
+    "c_min": 0.0001162396,
+    "real_functionals_2N": 572
+   },
+   "lambda_1": 0.858607643,
+   "eps": 0.002631,
+   "Lambda_up_plus_eps": 0.86125423,
+   "log": "cert_mw_sqf64_n1.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix)",
+   "data_file": "sqf_n64.npz",
+   "data_sha256": "d1e966e4192193e31ff5c60e3b93eaf0e1b28768b49ec2a15f337fb1a65401ec",
+   "compute_target": "ssh:server-A",
+   "processes": 4,
+   "beta_sq_lower": "227/1250",
+   "beta_lower_rounded_down": 0.426145,
+   "margin": 0.13874577,
+   "wall_time_s": 200,
+   "wall_time_note": "this kappa0 only (the kappa0-independent geometry stage is shared; total wall time of the run 1095 s)",
+   "peak_memory_GB": 3.7,
+   "certified_lower_bound_of_kappa_supplied_by_lead": 0.63662,
+   "gap_to_lower_bound": 0.00018,
+   "id": "R4:sqf_n64:nref1:398/625:matrix"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "run_id": "R1.run_0657",
+ "host": "server-A",
+ "verifier": "verifier/revisions/lbb_square_certify_round1.py",
+ "verifier_sha256": "82f6d2ed6cebfbac5939bf60f90bac279e0c70c7a012001d89da4ff560993829",
+ "data_file": "data/lbb_square_cert_data.npz",
+ "data_sha256": "972a877733b51d55fb0304b128695bc2bfed84edcea001f65ec27da161a7d0c5",
+ "software_line_from_log": "python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 8",
+ "original_command": [
+  "/usr/bin/time -v $PY lbb_square_certify.py --data lbb_square_cert_data.npz --procs 8 --log runs/run_0657.log --kappa0 657/1000 --dump runs/dump_0657.npz > runs/run_0657.out 2>&1   [expanded from run() in driver.sh; OPENBLAS/OMP/MKL_NUM_THREADS=4]"
+ ],
+ "original_command_files": [
+  "driver.sh"
+ ],
+ "rerun_command_from_supplement_root": "OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 MKL_NUM_THREADS=4 python verifier/revisions/lbb_square_certify_round1.py --data data/lbb_square_cert_data.npz --procs 8 --kappa0 657/1000 --dump rerun_dump_0657.npz --log rerun_run_0657.log",
+ "per_kappa0_from_log": [
+  {
+   "kappa0": "657/1000",
+   "corrector_sha256": "d41d43c2485bd605b709c9ddfb0a40a1a6250aa0d9baf9b804865d88a925bd5d",
+   "Lambda_up_plus_eps": "0.995803003",
+   "result": "RESULT: CERTIFIED   kappa(square) <= kappa0 = 657/1000 = 0.657000 ;   beta^2 >= (1-kappa0)/2 = 343/2000 = 0.171500 ;   beta >= 0.414126"
+  }
+ ],
+ "total_wall_s": null,
+ "peak_memory_GB": null,
+ "certified_entries": [
+  {
+   "round": 1,
+   "domain": "square (-1,1)^2",
+   "boundary_polygons": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      -1,
+      1
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "three-ring",
+   "design": "three-ring corner zones (16 sectors per right angle, ring ratio 0.7, rmin 0.02, nfree 2, npass 3; round-1 builder lbb_square_build_data.py); P1 correctors on a red-refined mesh; theta_max 0.4",
+   "kappa0": "657/1000",
+   "kappa0_float": 0.657,
+   "corrector_space": "continuous P1 on the 3-fold red-refined mesh",
+   "parameters": {
+    "mesh_vertices": 833,
+    "mesh_triangles": 1568,
+    "triangles_w_zero": 1080,
+    "lossy_passive_triangles": 280,
+    "active_triangles": 208,
+    "cells": 208,
+    "taylor_centres": 48,
+    "p": 10,
+    "N": 528,
+    "theta_max": 0.400046,
+    "nref": null,
+    "fine_triangles": 100352,
+    "corrector_interior_nodes": 49793,
+    "eta": "2^-12",
+    "passive_constant_max_w_lossy": 0.637643652064,
+    "c_min": 0.01935635
+   },
+   "lambda_1": 0.995506666,
+   "eps": 0.0002926,
+   "Lambda_up_plus_eps": 0.995803003,
+   "log": "run_0657.log",
+   "script": "lbb_square_certify.py (round 1)",
+   "data_file": "lbb_square_cert_data.npz",
+   "data_sha256": "972a877733b51d55fb0304b128695bc2bfed84edcea001f65ec27da161a7d0c5",
+   "compute_target": "ssh:server-A",
+   "processes": 8,
+   "beta_sq_lower": "343/2000",
+   "beta_lower_rounded_down": 0.414125,
+   "margin": 0.004196997,
+   "wall_time_s": 362,
+   "wall_time_note": "whole run",
+   "peak_memory_GB": 5.71,
+   "rerun": {
+    "log": "mw_r1_657_1000.txt",
+    "wall_time_s": 195,
+    "note": "rerun of the round-1 script under memwatch.py; memory measured in this rerun"
+   },
+   "id": "R1:lbb_square_cert_data:P1:657/1000",
+   "weight": "scalar"
+  }
+ ]
+}

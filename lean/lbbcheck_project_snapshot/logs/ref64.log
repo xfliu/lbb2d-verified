@@ -1,0 +1,9 @@
+parsed n = 572 0.6 s
+scales sR 422 sRr 394 sQ 459 sQr 423 sF 81 sV 73 ; delta scale 425 lambda scale 384
+products 5.5 s
+hR: sum e^2 / delta^2 = 1.000000000000
+Gershgorin: max num/den = 0.955104156576534 ; lambda1 (export) = 0.955104156576534
+qQ 2.134964e+00 qE 2.423e-111 f2 549.043516 t 1.241639e-05
+A = 0.955130665131  B = 0.000026508555  1-eps = 0.998024699495   max(A,B)+eps = 0.957105965637  (verifier total 0.957095592299)
+conditions: {'delta>0': True, 'lambda>=0': True, 'hR': True, 'gersh': True, 't>0': True, 'hA': True, 'hB': True}  ALL_OK = True  7.3 s
+WALL 7.45 s MAXRSS 433284 KB

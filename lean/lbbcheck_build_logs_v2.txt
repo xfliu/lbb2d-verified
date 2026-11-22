@@ -1,0 +1,807 @@
+
+===== logs/CertSqf64.log =====
+'Lbb.final_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertSqf64.ok_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ CertSqf64.ok_true._native.native_decide.ax_1_1]
+'CertSqf64.final' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ CertSqf64.ok_true._native.native_decide.ax_1_1]
+	Command being timed: "taskset -c 8-15 lake env lean -j 12 --load-dynlib=.lake/build/lib/liblbbcheck_LbbExec.so Lbbcheck/CertSqf64.lean"
+	User time (seconds): 197.62
+	System time (seconds): 3.64
+	Percent of CPU this job got: 467%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:43.05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6955896
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 282326
+	Voluntary context switches: 2113
+	Involuntary context switches: 12094
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+EXIT 0
+
+===== logs/CertSqf256.log =====
+'Lbb.final_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertSqf256.ok_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ CertSqf256.ok_true._native.native_decide.ax_1_1]
+'CertSqf256.final' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ CertSqf256.ok_true._native.native_decide.ax_1_1]
+	Command being timed: "taskset -c 8-15 lake env lean -j 12 --load-dynlib=.lake/build/lib/liblbbcheck_LbbExec.so Lbbcheck/CertSqf256.lean"
+	User time (seconds): 203.31
+	System time (seconds): 3.66
+	Percent of CPU this job got: 467%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:44.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6959248
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 278282
+	Voluntary context switches: 2326
+	Involuntary context switches: 18833
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+EXIT 0
+
+===== logs/CertRect.log =====
+'Lbb.final_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertRect.ok_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ CertRect.ok_true._native.native_decide.ax_1_1]
+'CertRect.final' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ CertRect.ok_true._native.native_decide.ax_1_1]
+	Command being timed: "taskset -c 10-15 lake env lean -j 12 --load-dynlib=.lake/build/lib/liblbbcheck_LbbExec.so Lbbcheck/CertRect.lean"
+	User time (seconds): 7633.38
+	System time (seconds): 7.81
+	Percent of CPU this job got: 496%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 25:37.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 11118876
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 658301
+	Voluntary context switches: 1426
+	Involuntary context switches: 468284
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+EXIT 0
+
+===== logs/CertHole.log =====
+'Lbb.final_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertHole.ok_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ CertHole.ok_true._native.native_decide.ax_1_1]
+'CertHole.final' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ CertHole.ok_true._native.native_decide.ax_1_1]
+	Command being timed: "taskset -c 8-15 lake env lean -j 12 --load-dynlib=.lake/build/lib/liblbbcheck_LbbExec.so Lbbcheck/CertHole.lean"
+	User time (seconds): 13996.83
+	System time (seconds): 11.28
+	Percent of CPU this job got: 550%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 42:26.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 14385540
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1316001
+	Voluntary context switches: 2154
+	Involuntary context switches: 462899
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+EXIT 0
+
+===== logs/CertLsh.log =====
+'Lbb.final_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertLsh.ok_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ CertLsh.ok_true._native.native_decide.ax_1_1]
+'CertLsh.final' depends on axioms: [propext, Classical.choice, Quot.sound, CertLsh.ok_true._native.native_decide.ax_1_1]
+	Command being timed: "taskset -c 4-23 lake env lean -j 12 --load-dynlib=.lake/build/lib/liblbbcheck_LbbExec.so Lbbcheck/CertLsh.lean"
+	User time (seconds): 20591.46
+	System time (seconds): 13.52
+	Percent of CPU this job got: 967%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 35:29.84
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 16898336
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1481570
+	Voluntary context switches: 2756
+	Involuntary context switches: 33099
+	Swaps: 0
+	File system inputs: 96
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+EXIT 0
+
+===== logs/lc48_build.log =====
+✔ [8961/8966] Built Poly3Exec (1.1s)
+✔ [8963/8966] Built Poly3Exec:c.o (528ms)
+✔ [8964/8966] Built Poly3Exec:shared (94ms)
+⚠ [8965/8966] Built Lbbcheck.Poly3 (7.5s)
+warning: Lbbcheck/Poly3.lean:58:55: This simp argument is unused:
+  smul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mono, dT, Derivation.leibniz, pderiv_C, add_zero, smul_eq_mul, pderiv_X_pow_self,
+    pderiv_X_pow_ne (by decide : (0 : Fin 3) ≠ 1), pderiv_X_pow_ne (by decide : (0 : Fin 3) ≠ 2),
+    pderiv_X_pow_ne (by decide : (1 : Fin 3) ≠ 0), pderiv_X_pow_ne (by decide : (1 : Fin 3) ≠ 2),
+    pderiv_X_pow_ne (by decide : (2 : Fin 3) ≠ 0), pderiv_X_pow_ne (by decide : (2 : Fin 3) ≠ 1), map_mul, map_natCast,
+    Fin.reduceFinMk, Fin.isValue]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lbbcheck/Poly3.lean:58:66: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mono, dT, Derivation.leibniz, pderiv_C, smul_zero, smul_eq_mul, pderiv_X_pow_self,
+    pderiv_X_pow_ne (by decide : (0 : Fin 3) ≠ 1), pderiv_X_pow_ne (by decide : (0 : Fin 3) ≠ 2),
+    pderiv_X_pow_ne (by decide : (1 : Fin 3) ≠ 0), pderiv_X_pow_ne (by decide : (1 : Fin 3) ≠ 2),
+    pderiv_X_pow_ne (by decide : (2 : Fin 3) ≠ 0), pderiv_X_pow_ne (by decide : (2 : Fin 3) ≠ 1), map_mul, map_natCast,
+    Fin.reduceFinMk, Fin.isValue]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8966/8966] Built Lbbcheck.TrialCubeD48 (364s)
+warning: Lbbcheck/TrialCubeD48.lean:80:36: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Lbbcheck/TrialCubeD48.lean:107:0: 'TrialCubeD48.admissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD48.r1._native.native_decide.ax_1_1,
+ TrialCubeD48.r2._native.native_decide.ax_1_1,
+ TrialCubeD48.r3._native.native_decide.ax_1_1,
+ TrialCubeD48.r4._native.native_decide.ax_1_1]
+info: Lbbcheck/TrialCubeD48.lean:108:0: 'TrialCubeD48.quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD48.mean0._native.native_decide.ax_1_1,
+ TrialCubeD48.qboundC._native.native_decide.ax_1_1]
+info: Lbbcheck/TrialCubeD48.lean:109:0: 'TrialCubeD48.qboundC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD48.qboundC._native.native_decide.ax_1_1]
+info: Lbbcheck/TrialCubeD48.lean:110:0: 'TrialCubeD48.mean0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD48.mean0._native.native_decide.ax_1_1]
+Build completed successfully (8966 jobs).
+WALL 380.54 s  MAXRSS 6716800 KB
+EXIT 0
+
+===== logs/full2_build.log =====
+ℹ [8965/8974] Replayed Lbbcheck.LevelA
+info: Lbbcheck/LevelA.lean:337:0: 'LbbLevelA.lower_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:338:0: 'LbbLevelA.upper_of_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:339:0: 'LbbLevelA.cert2d_01' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:340:0: 'LbbLevelA.cert2d_02' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:341:0: 'LbbLevelA.cert2d_03' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:342:0: 'LbbLevelA.cert2d_04' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:343:0: 'LbbLevelA.cert2d_05' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:344:0: 'LbbLevelA.cert2d_06' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:345:0: 'LbbLevelA.cert2d_07' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:346:0: 'LbbLevelA.cert2d_08' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:347:0: 'LbbLevelA.cert2d_09' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:348:0: 'LbbLevelA.cert2d_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:349:0: 'LbbLevelA.cert2d_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:350:0: 'LbbLevelA.cert2d_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:351:0: 'LbbLevelA.cert2d_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:352:0: 'LbbLevelA.cert2d_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:353:0: 'LbbLevelA.cert2d_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:354:0: 'LbbLevelA.cert2d_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:355:0: 'LbbLevelA.cert2d_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:356:0: 'LbbLevelA.cert2d_18' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:357:0: 'LbbLevelA.cert2d_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:358:0: 'LbbLevelA.cert2d_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:359:0: 'LbbLevelA.cert2d_21' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:360:0: 'LbbLevelA.cert2d_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:361:0: 'LbbLevelA.cert2d_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:362:0: 'LbbLevelA.cert2d_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:363:0: 'LbbLevelA.cert2d_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:364:0: 'LbbLevelA.cert2d_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:365:0: 'LbbLevelA.cert2d_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:366:0: 'LbbLevelA.cert2d_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:367:0: 'LbbLevelA.cert2d_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:368:0: 'LbbLevelA.cert2d_30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:369:0: 'LbbLevelA.cert2d_31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:370:0: 'LbbLevelA.cert2d_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:371:0: 'LbbLevelA.cert2d_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:372:0: 'LbbLevelA.cert2d_34' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:373:0: 'LbbLevelA.cert2d_35' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:374:0: 'LbbLevelA.cert2d_36' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:375:0: 'LbbLevelA.cert2d_37' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:376:0: 'LbbLevelA.trial3d_box211_d04' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:377:0: 'LbbLevelA.trial3d_box211_d08' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:378:0: 'LbbLevelA.trial3d_box211_d12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:379:0: 'LbbLevelA.trial3d_box211_d16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:380:0: 'LbbLevelA.trial3d_box211_d20' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:381:0: 'LbbLevelA.trial3d_box211_d24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:382:0: 'LbbLevelA.trial3d_box211_d28' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:383:0: 'LbbLevelA.trial3d_box211_d30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:384:0: 'LbbLevelA.trial3d_box211_d32' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:385:0: 'LbbLevelA.trial3d_box211_d34' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:386:0: 'LbbLevelA.trial3d_box211_d36' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:387:0: 'LbbLevelA.trial3d_cube_d04' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:388:0: 'LbbLevelA.trial3d_cube_d08' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:389:0: 'LbbLevelA.trial3d_cube_d12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:390:0: 'LbbLevelA.trial3d_cube_d16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:391:0: 'LbbLevelA.trial3d_cube_d20' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:392:0: 'LbbLevelA.trial3d_cube_d24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:393:0: 'LbbLevelA.trial3d_cube_d28' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:394:0: 'LbbLevelA.trial3d_cube_d30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:395:0: 'LbbLevelA.trial3d_cube_d32' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:396:0: 'LbbLevelA.trial3d_cube_d34' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:397:0: 'LbbLevelA.trial3d_cube_d36' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:398:0: 'LbbLevelA.trial3d_fichera_d04' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:399:0: 'LbbLevelA.trial3d_fichera_d08' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:400:0: 'LbbLevelA.trial3d_fichera_d12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:401:0: 'LbbLevelA.trial3d_fichera_d16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:402:0: 'LbbLevelA.trial3d_fichera_d18' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:403:0: 'LbbLevelA.trial3d_fichera_d20' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:404:0: 'LbbLevelA.trial3d_lprism_d04' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:405:0: 'LbbLevelA.trial3d_lprism_d08' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:406:0: 'LbbLevelA.trial3d_lprism_d12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:407:0: 'LbbLevelA.trial3d_lprism_d16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:408:0: 'LbbLevelA.trial3d_lprism_d20' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:409:0: 'LbbLevelA.trial3d_lprism_d22' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:410:0: 'LbbLevelA.trial3d_lprism_d24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:411:0: 'LbbLevelA.trial3d_cube_d38' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:412:0: 'LbbLevelA.trial3d_cube_d40' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:413:0: 'LbbLevelA.trial3d_box211_d38' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:414:0: 'LbbLevelA.trial3d_box211_d40' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:415:0: 'LbbLevelA.trial3d_cube_d44' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/LevelA.lean:416:0: 'LbbLevelA.trial3d_cube_d48' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8968/8974] Replayed Lbbcheck.Checker
+warning: Lbbcheck/Checker.lean:98:36: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Lbbcheck/Checker.lean:329:30: This simp argument is unused:
+  hlamdef
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hδdef, rDelta, htdef, hqQdef, hqEdef, hf2def, rEps]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lbbcheck/Checker.lean:329:62: This simp argument is unused:
+  hf2def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hδdef, rDelta, hlamdef, htdef, hqQdef, hqEdef, rEps]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8969/8974] Replayed Lbbcheck.Poly3
+warning: Lbbcheck/Poly3.lean:58:55: This simp argument is unused:
+  smul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mono, dT, Derivation.leibniz, pderiv_C, add_zero, smul_eq_mul, pderiv_X_pow_self,
+    pderiv_X_pow_ne (by decide : (0 : Fin 3) ≠ 1), pderiv_X_pow_ne (by decide : (0 : Fin 3) ≠ 2),
+    pderiv_X_pow_ne (by decide : (1 : Fin 3) ≠ 0), pderiv_X_pow_ne (by decide : (1 : Fin 3) ≠ 2),
+    pderiv_X_pow_ne (by decide : (2 : Fin 3) ≠ 0), pderiv_X_pow_ne (by decide : (2 : Fin 3) ≠ 1), map_mul, map_natCast,
+    Fin.reduceFinMk, Fin.isValue]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lbbcheck/Poly3.lean:58:66: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mono, dT, Derivation.leibniz, pderiv_C, smul_zero, smul_eq_mul, pderiv_X_pow_self,
+    pderiv_X_pow_ne (by decide : (0 : Fin 3) ≠ 1), pderiv_X_pow_ne (by decide : (0 : Fin 3) ≠ 2),
+    pderiv_X_pow_ne (by decide : (1 : Fin 3) ≠ 0), pderiv_X_pow_ne (by decide : (1 : Fin 3) ≠ 2),
+    pderiv_X_pow_ne (by decide : (2 : Fin 3) ≠ 0), pderiv_X_pow_ne (by decide : (2 : Fin 3) ≠ 1), map_mul, map_natCast,
+    Fin.reduceFinMk, Fin.isValue]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8970/8974] Built Lbbcheck.TrialCubeD08 (15s)
+warning: Lbbcheck/TrialCubeD08.lean:150:36: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Lbbcheck/TrialCubeD08.lean:177:0: 'TrialCubeD08.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/TrialCubeD08.lean:178:0: 'TrialCubeD08.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/TrialCubeD08.lean:179:0: 'TrialCubeD08.qboundC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/TrialCubeD08.lean:180:0: 'TrialCubeD08.mean0' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8971/8974] Built Lbbcheck.TrialCubeD16 (26s)
+warning: Lbbcheck/TrialCubeD16.lean:524:36: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Lbbcheck/TrialCubeD16.lean:551:0: 'TrialCubeD16.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/TrialCubeD16.lean:552:0: 'TrialCubeD16.quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD16.mean0._native.native_decide.ax_1_1,
+ TrialCubeD16.qboundC._native.native_decide.ax_1_1]
+info: Lbbcheck/TrialCubeD16.lean:553:0: 'TrialCubeD16.qboundC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD16.qboundC._native.native_decide.ax_1_1]
+info: Lbbcheck/TrialCubeD16.lean:554:0: 'TrialCubeD16.mean0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD16.mean0._native.native_decide.ax_1_1]
+⚠ [8972/8974] Built Lbbcheck.TrialCubeD24 (173s)
+warning: Lbbcheck/TrialCubeD24.lean:1458:36: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Lbbcheck/TrialCubeD24.lean:1485:0: 'TrialCubeD24.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/TrialCubeD24.lean:1486:0: 'TrialCubeD24.quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD24.mean0._native.native_decide.ax_1_1,
+ TrialCubeD24.qboundC._native.native_decide.ax_1_1]
+info: Lbbcheck/TrialCubeD24.lean:1487:0: 'TrialCubeD24.qboundC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD24.qboundC._native.native_decide.ax_1_1]
+info: Lbbcheck/TrialCubeD24.lean:1488:0: 'TrialCubeD24.mean0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TrialCubeD24.mean0._native.native_decide.ax_1_1]
+✔ [8973/8974] Built Lbbcheck (5.4s)
+Build completed successfully (8974 jobs).
+WALL 185.78 s  MAXRSS 9661808 KB
+EXIT 0
+
+===== logs/prep64.log =====
+read n=572  1 s
+F' = round(F V): scale 59, max bits 60  2 s
+delta' = 2.881228e-13  2 s
+lambda' (Gershgorin, G = I) = 0.955104156577  6 s
+qQ 2.134964 qE 2.423e-111 f2 549.044 eps 1.975301e-03 ; best k=2: A=0.955104157927 B=0.533741 ; max(A,B)+eps = 0.957079458433 ; verifier total 0.957095592299 ; OK=True
+proposal written: prop_sqf64.txt sha256 9f1af4667bb5409b044f20b4f70d4b7d3a4210b8a7334e7c8873e008ff936567 ; total 6 s
+WALL 6.06 s MAXRSS 271088 KB
+
+===== logs/prep256.log =====
+read n=572  1 s
+F' = round(F V): scale 59, max bits 60  2 s
+delta' = 2.218058e-13  3 s
+lambda' (Gershgorin, G = I) = 0.917779660867  6 s
+qQ 1.955672 qE 1.029e-110 f2 575.884 eps 8.722950e-03 ; best k=2: A=0.917779661866 B=0.488918 ; max(A,B)+eps = 0.926502611433 ; verifier total 0.926516542982 ; OK=True
+proposal written: ../data/prop_sqf256_n2_k3979_6250.txt sha256 275ee15de1f7110da8fc1326a63c21710ffb7fe9857b9e58d95b790dcf838390 ; total 6 s
+WALL 6.32 s MAXRSS 278136 KB
+
+===== logs/preprect.log =====
+read n=2054  7 s
+F' = round(F V): scale 60, max bits 60  38 s
+delta' = 3.944240e-13  53 s
+lambda' (Gershgorin, G = I) = 0.999879804889  176 s
+qQ 0.412302 qE 1.544e-115 f2 2214.602 eps 2.085059e-05 ; best k=0: A=0.999879805249 B=0.412302 ; max(A,B)+eps = 0.999900655836 ; verifier total 0.999911389823 ; OK=True
+proposal written: ../data/prop_rect_n2_k3501_5000.txt sha256 139135d3fc0694ac7262366b809a56416239f13aab12552cd3112a526400c823 ; total 179 s
+WALL 178.99 s MAXRSS 3145164 KB
+
+===== logs/prep_sqh3_n2.log =====
+read n=2600  12 s
+F' = round(F V): scale 59, max bits 60  65 s
+delta' = 5.449315e-13  92 s
+lambda' (Gershgorin, G = I) = 0.999941602250  442 s
+qQ 0.407101 qE 2.332e-115 f2 2743.506 eps 3.007129e-05 ; best k=0: A=0.999941602859 B=0.407101 ; max(A,B)+eps = 0.999971674153 ; verifier total 0.999985489538 ; OK=True
+proposal written: ../data/prop_sqh3_n2_k4761_5000.txt sha256 217195b05806daceaf65f4e46e67cdc841d34e980dbd5ab722f71930a86c8f92 ; total 446 s
+WALL 446.22 s MAXRSS 6565880 KB
+
+===== logs/prep_lsh_n2.log =====
+read n=3016  14 s
+F' = round(F V): scale 60, max bits 60  90 s
+delta' = 1.029992e-12  128 s
+lambda' (Gershgorin, G = I) = 0.999902047050  603 s
+qQ 0.432062 qE 1.588e-115 f2 3283.360 eps 4.135379e-05 ; best k=0: A=0.999902048511 B=0.432062 ; max(A,B)+eps = 0.999943402297 ; verifier total 0.999964076080 ; OK=True
+proposal written: ../data/prop_lsh_n2_k1019_1250.txt sha256 8a700dcaaa1619e7f10becb6122c69a397d6587711fc1c74bb46286e931771b9 ; total 607 s
+WALL 607.24 s MAXRSS 8495816 KB
+
+===== runreg64/reg.log =====
+=== lbb_polygon_certify: data = sqf_n64.npz (sha256 d1e966e4192193e31ff5c60e3b93eaf0e1b28768b49ec2a15f337fb1a65401ec)
+python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 4
+weight: MATRIX  C = kappa0 I - W_w on passive triangles (revision 4)
+[A] boundary: 1 simple closed polygon(s) (1 outer, 0 hole(s)), 4 sides, verified simple and disjoint; mesh: 1565 vertices, 3080 triangles tile the closure of Omega exactly (area*2^(2K+1) = 2251799813685248)
+[A] multiplier: w_T = 0 exactly on 1240 triangles; lossy passive: 1744; active: 96 (split into 96 cells, max refinement level 0)
+[A] max |w_T| over lossy passive triangles <= 0.636683760411 ;  max |w_T| over active <= 27.467886
+[A] Taylor centres: 22 (each disk D(a,R_a) verified inside the polygon), degree p = 12, functionals N = 286, theta_max = 0.394600
+[B] corrector space: continuous P2 on 12320 fine triangles (nref = 1), 24737 nodes (24545 interior); grid 2^-26
+[B] representer integrals: 29812 (triangle,disk) pairs inside (exact integers), 24843 rim candidates (ball arithmetic)  [9 s]
+[D1] moment tables: 95 overlapping centre pairs, 26982 (lossy triangle, pair) pieces  [171 s]
+[E0] cell forms S, G for 96 cells  [1 s]
+--- kappa0 = 15919/25000 = 0.6367600000
+[A] MATRIX WEIGHT C = kappa0 I - W_w on the 1744 lossy passive triangles; smallest eigenvalue of C: kappa0 - max|w_T|(lossy) >= c_min = 7.623959e-05
+[D1] representer-representer blocks (conjugated, weight al; unconjugated, weight om)  [13 s]
+[C] oracle (floating point, NOT on the proof path): real-linear P2 correctors for the 572 real functionals; float prediction lambda(eta) + eps(eta): 2^-4: 1.01250, 2^-6: 0.96705, 2^-8: 0.95708, 2^-10: 0.96012, 2^-12: 0.98302, 2^-14: 1.07728, 2^-16: 1.45502, 2^-18: 2.96614, 2^-20: 9.01065  [14 s]
+[C] eta = 2^-8 ;  eps (exact rational) <= 1.975301e-03 ;  float prediction of lambda_1: 0.955104157  -> predicted total 0.957079457
+[C] correctors chi_j = sum_v (Xr+i Xi)[v,j] 2^-sx[j] phi_v (P2 nodal basis), j = s*N + al: integer arrays (24737, 572), sha256 = 3fd6e8c8c8b2141dd312c9514f921c60cdc8cb6d18d4a3505de85e404894dcdb
+[D2] corrector-corrector Gram (exact integer arithmetic, matrix weights rounded UP in the Loewner order)  [37 s]
+[D3] representer-corrector cross terms; tiling identities (zeroth and first moments) verified for all 22 disks and degrees  [108 s]
+[D5] R_up assembled (real symmetric): 2N = 572, diag in [2.433e-02, 1.977e+00], max entry radius 1.22e-85  [10 s]
+[E2] q = ||S||+||H|| <= 1.2995e+00 ; R_up <= F F^T + delta I, delta <= 2.8079e-13 ; ||F||_F <= 2.3432e+01 ; eig(R_mid) in [3.853e-04, 2.232e+01]  [1 s]
+[E3] lambda_1 >= lambda_max(M) certified by Gershgorin after congruence:  lambda_1 = 0.955104157   (float eig: 0.955104157)  [7 s]
+[F] sup Q <= Lambda_up = max(lambda_1, delta q) + sqrt(delta) q ||F|| <= 0.955120292 ;  eps <= 1.975e-03 ;  Lambda_up + eps <= 0.957095592
+[X] EXPORT (not on the proof path): final-stage data written to lbbx_reg_k15919_25000.txt (sha256 ab9816f87fe7da58fdcde17e203bb1dca6ec33e28201960c5e54905e831af330, 64.4 MB)  [2 s]
+RESULT: CERTIFIED   kappa <= kappa0 = 15919/25000 = 0.636760 ;   beta^2 >= (1-kappa0)/2 = 9081/50000 = 0.181620 ;   beta >= 0.426168 (rounded down)   [matrix weight]
+    wall time for this kappa0: 192 s
+total wall time 374 s ;  peak memory 3.1 GB (parent + worker processes, sum of proportional set sizes, sampled every 3 s)
+
+===== run_rect_n2/cert_rect_n2_export.log =====
+=== lbb_polygon_certify: data = rect_r002.npz (sha256 33e856c52df94c6f22839f67d6779225c10db4326a0fd6cd04fc320729cb1d1f)
+python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 6
+weight: MATRIX  C = kappa0 I - W_w on passive triangles (revision 4)
+[A] boundary: 1 simple closed polygon(s) (1 outer, 0 hole(s)), 4 sides, verified simple and disjoint; mesh: 1417 vertices, 2660 triangles tile the closure of Omega exactly (area*2^(2K+1) = 1125899906842624)
+[A] multiplier: w_T = 0 exactly on 2012 triangles; lossy passive: 288; active: 360 (split into 360 cells, max refinement level 0)
+[A] max |w_T| over lossy passive triangles <= 0.637643643854 ;  max |w_T| over active <= 7.778858
+[A] Taylor centres: 79 (each disk D(a,R_a) verified inside the polygon), degree p = 12, functionals N = 1027, theta_max = 0.368973
+[B] corrector space: continuous P2 on 42560 fine triangles (nref = 2), 85809 nodes (84433 interior); grid 2^-27
+[B] representer integrals: 121507 (triangle,disk) pairs inside (exact integers), 53210 rim candidates (ball arithmetic)  [14 s]
+[D1] moment tables: 388 overlapping centre pairs, 4032 (lossy triangle, pair) pieces  [20 s]
+[E0] cell forms S, G for 360 cells  [4 s]
+--- kappa0 = 3501/5000 = 0.7002000000
+[A] MATRIX WEIGHT C = kappa0 I - W_w on the 288 lossy passive triangles; smallest eigenvalue of C: kappa0 - max|w_T|(lossy) >= c_min = 6.255636e-02
+[D1] representer-representer blocks (conjugated, weight al; unconjugated, weight om)  [2 s]
+[C] oracle (floating point, NOT on the proof path): real-linear P2 correctors for the 2054 real functionals; float prediction lambda(eta) + eps(eta): 2^-4: 1.06655, 2^-6: 1.01652, 2^-8: 1.00401, 2^-10: 1.00089, 2^-12: 1.00011, 2^-14: 0.99992, 2^-16: 0.99991, 2^-18: 1.00002, 2^-20: 1.00052  [169 s]
+[C] eta = 2^-15 ;  eps (exact rational) <= 2.085059e-05 ;  float prediction of lambda_1: 0.999879805  -> predicted total 0.999900655
+[C] correctors chi_j = sum_v (Xr+i Xi)[v,j] 2^-sx[j] phi_v (P2 nodal basis), j = s*N + al: integer arrays (85809, 2054), sha256 = 65972dc07c331d675dc891a6d9744458b466e3902e58510c72c275bc6a52cc5a
+[D2] corrector-corrector Gram (exact integer arithmetic, matrix weights rounded UP in the Loewner order)  [773 s]
+[D3] representer-corrector cross terms; tiling identities (zeroth and first moments) verified for all 79 disks and degrees  [397 s]
+[D5] R_up assembled (real symmetric): 2N = 2054, diag in [3.352e-01, 1.998e+00], max entry radius 1.20e-86  [47 s]
+[E2] q = ||S||+||H|| <= 3.7654e-01 ; R_up <= F F^T + delta I, delta <= 3.6697e-13 ; ||F||_F <= 4.7060e+01 ; eig(R_mid) in [1.596e-05, 1.215e+01]  [31 s]
+[E3] lambda_1 >= lambda_max(M) certified by Gershgorin after congruence:  lambda_1 = 0.999879805   (float eig: 0.999879805)  [313 s]
+[F] sup Q <= Lambda_up = max(lambda_1, delta q) + sqrt(delta) q ||F|| <= 0.999890539 ;  eps <= 2.085e-05 ;  Lambda_up + eps <= 0.999911390
+[X] EXPORT (not on the proof path): final-stage data written to lbbx_rect_n2_k3501_5000.txt (sha256 73f01b4a48e33a5bbc6ec4314284727e33c26a10b7c55cf7dd3cb3189eafabaf, 871.1 MB)  [27 s]
+RESULT: CERTIFIED   kappa <= kappa0 = 3501/5000 = 0.700200 ;   beta^2 >= (1-kappa0)/2 = 1499/10000 = 0.149900 ;   beta >= 0.387169 (rounded down)   [matrix weight]
+    wall time for this kappa0: 1767 s
+total wall time 1807 s ;  peak memory 15.9 GB (parent + worker processes, sum of proportional set sizes, sampled every 3 s)
+
+===== run_rect_n2/cert_rect_n2_export.out =====
+=== lbb_polygon_certify: data = rect_r002.npz (sha256 33e856c52df94c6f22839f67d6779225c10db4326a0fd6cd04fc320729cb1d1f)
+python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 6
+weight: MATRIX  C = kappa0 I - W_w on passive triangles (revision 4)
+[A] boundary: 1 simple closed polygon(s) (1 outer, 0 hole(s)), 4 sides, verified simple and disjoint; mesh: 1417 vertices, 2660 triangles tile the closure of Omega exactly (area*2^(2K+1) = 1125899906842624)
+[A] multiplier: w_T = 0 exactly on 2012 triangles; lossy passive: 288; active: 360 (split into 360 cells, max refinement level 0)
+[A] max |w_T| over lossy passive triangles <= 0.637643643854 ;  max |w_T| over active <= 7.778858
+[A] Taylor centres: 79 (each disk D(a,R_a) verified inside the polygon), degree p = 12, functionals N = 1027, theta_max = 0.368973
+[B] corrector space: continuous P2 on 42560 fine triangles (nref = 2), 85809 nodes (84433 interior); grid 2^-27
+[B] representer integrals: 121507 (triangle,disk) pairs inside (exact integers), 53210 rim candidates (ball arithmetic)  [14 s]
+[D1] moment tables: 388 overlapping centre pairs, 4032 (lossy triangle, pair) pieces  [20 s]
+[E0] cell forms S, G for 360 cells  [4 s]
+--- kappa0 = 3501/5000 = 0.7002000000
+[A] MATRIX WEIGHT C = kappa0 I - W_w on the 288 lossy passive triangles; smallest eigenvalue of C: kappa0 - max|w_T|(lossy) >= c_min = 6.255636e-02
+[D1] representer-representer blocks (conjugated, weight al; unconjugated, weight om)  [2 s]
+[C] oracle (floating point, NOT on the proof path): real-linear P2 correctors for the 2054 real functionals; float prediction lambda(eta) + eps(eta): 2^-4: 1.06655, 2^-6: 1.01652, 2^-8: 1.00401, 2^-10: 1.00089, 2^-12: 1.00011, 2^-14: 0.99992, 2^-16: 0.99991, 2^-18: 1.00002, 2^-20: 1.00052  [169 s]
+[C] eta = 2^-15 ;  eps (exact rational) <= 2.085059e-05 ;  float prediction of lambda_1: 0.999879805  -> predicted total 0.999900655
+[C] correctors chi_j = sum_v (Xr+i Xi)[v,j] 2^-sx[j] phi_v (P2 nodal basis), j = s*N + al: integer arrays (85809, 2054), sha256 = 65972dc07c331d675dc891a6d9744458b466e3902e58510c72c275bc6a52cc5a
+[D2] corrector-corrector Gram (exact integer arithmetic, matrix weights rounded UP in the Loewner order)  [773 s]
+[D3] representer-corrector cross terms; tiling identities (zeroth and first moments) verified for all 79 disks and degrees  [397 s]
+[D5] R_up assembled (real symmetric): 2N = 2054, diag in [3.352e-01, 1.998e+00], max entry radius 1.20e-86  [47 s]
+[E2] q = ||S||+||H|| <= 3.7654e-01 ; R_up <= F F^T + delta I, delta <= 3.6697e-13 ; ||F||_F <= 4.7060e+01 ; eig(R_mid) in [1.596e-05, 1.215e+01]  [31 s]
+[E3] lambda_1 >= lambda_max(M) certified by Gershgorin after congruence:  lambda_1 = 0.999879805   (float eig: 0.999879805)  [313 s]
+[F] sup Q <= Lambda_up = max(lambda_1, delta q) + sqrt(delta) q ||F|| <= 0.999890539 ;  eps <= 2.085e-05 ;  Lambda_up + eps <= 0.999911390
+[X] EXPORT (not on the proof path): final-stage data written to lbbx_rect_n2_k3501_5000.txt (sha256 73f01b4a48e33a5bbc6ec4314284727e33c26a10b7c55cf7dd3cb3189eafabaf, 871.1 MB)  [27 s]
+RESULT: CERTIFIED   kappa <= kappa0 = 3501/5000 = 0.700200 ;   beta^2 >= (1-kappa0)/2 = 1499/10000 = 0.149900 ;   beta >= 0.387169 (rounded down)   [matrix weight]
+    wall time for this kappa0: 1767 s
+total wall time 1807 s ;  peak memory 15.9 GB (parent + worker processes, sum of proportional set sizes, sampled every 3 s)
+	Command being timed: "taskset -c 0-7 $SERVER_A_ROOT/lbbcert/env/bin/python ../verifier/lbb_polygon_certify.py --data rect_r002.npz --weight matrix --kappa0 3501/5000 --nref 2 --procs 6 --log cert_rect_n2_export.log --export lbbx_rect_n2"
+	User time (seconds): 7709.58
+	System time (seconds): 430.57
+	Percent of CPU this job got: 450%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 30:07.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 12022184
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 138171103
+	Voluntary context switches: 135899
+	Involuntary context switches: 50549
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1701544
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+EXIT 0
+
+===== run_sqh3_n2/cert_sqh3_n2_export.log =====
+=== lbb_polygon_certify: data = sqh3_r08.npz (sha256 f83ca4ffa28fd2a3f6019e4fc6e5c2dad37cc05625d0d84be2cf2499438f8149)
+python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 4
+weight: MATRIX  C = kappa0 I - W_w on passive triangles (revision 4)
+[A] boundary: 2 simple closed polygon(s) (1 outer, 1 hole(s)), 8 sides, verified simple and disjoint; mesh: 1620 vertices, 2988 triangles tile the closure of Omega exactly (area*2^(2K+1) = 1688849860263936)
+[A] multiplier: w_T = 0 exactly on 1964 triangles; lossy passive: 576; active: 448 (split into 448 cells, max refinement level 0)
+[A] max |w_T| over lossy passive triangles <= 0.640728914429 ;  max |w_T| over active <= 18.962683
+[A] Taylor centres: 100 (each disk D(a,R_a) verified inside the polygon), degree p = 12, functionals N = 1300, theta_max = 0.398828
+[B] corrector space: continuous P2 on 47808 fine triangles (nref = 2), 96624 nodes (94608 interior); grid 2^-27
+[B] representer integrals: 163104 (triangle,disk) pairs inside (exact integers), 54921 rim candidates (ball arithmetic)  [21 s]
+[D1] moment tables: 596 overlapping centre pairs, 20735 (lossy triangle, pair) pieces  [149 s]
+[E0] cell forms S, G for 448 cells  [6 s]
+--- kappa0 = 4761/5000 = 0.9522000000
+[A] MATRIX WEIGHT C = kappa0 I - W_w on the 576 lossy passive triangles; smallest eigenvalue of C: kappa0 - max|w_T|(lossy) >= c_min = 3.114711e-01
+[D1] representer-representer blocks (conjugated, weight al; unconjugated, weight om)  [14 s]
+[C] oracle (floating point, NOT on the proof path): real-linear P2 correctors for the 2600 real functionals; float prediction lambda(eta) + eps(eta): 2^-4: 1.07108, 2^-6: 1.01768, 2^-8: 1.00435, 2^-10: 1.00102, 2^-12: 1.00019, 2^-14: 0.99999, 2^-16: 0.99998, 2^-18: 1.00015, 2^-20: 1.00087  [240 s]
+[C] eta = 2^-15 ;  eps (exact rational) <= 3.007129e-05 ;  float prediction of lambda_1: 0.999941602  -> predicted total 0.999971674
+[C] correctors chi_j = sum_v (Xr+i Xi)[v,j] 2^-sx[j] phi_v (P2 nodal basis), j = s*N + al: integer arrays (96624, 2600), sha256 = 193e81ebd1a33a387fb9c2c6202c101a54fca9ae8246e60010fd11f9d20413b0
+[D2] corrector-corrector Gram (exact integer arithmetic, matrix weights rounded UP in the Loewner order)  [1865 s]
+[D3] representer-corrector cross terms; tiling identities (zeroth and first moments) verified for all 100 disks and degrees  [1275 s]
+[D5] R_up assembled (real symmetric): 2N = 2600, diag in [4.415e-01, 1.997e+00], max entry radius 3.92e-80  [69 s]
+[E2] q = ||S||+||H|| <= 3.6868e-01 ; R_up <= F F^T + delta I, delta <= 5.1188e-13 ; ||F||_F <= 5.2378e+01 ; eig(R_mid) in [6.263e-06, 4.045e+01]  [48 s]
+[E3] lambda_1 >= lambda_max(M) certified by Gershgorin after congruence:  lambda_1 = 0.999941602   (float eig: 0.999941602)  [485 s]
+[F] sup Q <= Lambda_up = max(lambda_1, delta q) + sqrt(delta) q ||F|| <= 0.999955418 ;  eps <= 3.007e-05 ;  Lambda_up + eps <= 0.999985490
+[X] EXPORT (not on the proof path): final-stage data written to lbbx_sqh3_n2_k4761_5000.txt (sha256 1a00481fd5d620e0f684f2f784608ea2cf2b828a3b8f6665d9c047928df4f2f2, 1430.6 MB)  [56 s]
+RESULT: CERTIFIED   kappa <= kappa0 = 4761/5000 = 0.952200 ;   beta^2 >= (1-kappa0)/2 = 239/10000 = 0.023900 ;   beta >= 0.154596 (rounded down)   [matrix weight]
+    wall time for this kappa0: 4063 s
+total wall time 4242 s ;  peak memory 18.3 GB (parent + worker processes, sum of proportional set sizes, sampled every 3 s)
+
+===== run_sqh3_n2/cert_sqh3_n2_export.out =====
+=== lbb_polygon_certify: data = sqh3_r08.npz (sha256 f83ca4ffa28fd2a3f6019e4fc6e5c2dad37cc05625d0d84be2cf2499438f8149)
+python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 4
+weight: MATRIX  C = kappa0 I - W_w on passive triangles (revision 4)
+[A] boundary: 2 simple closed polygon(s) (1 outer, 1 hole(s)), 8 sides, verified simple and disjoint; mesh: 1620 vertices, 2988 triangles tile the closure of Omega exactly (area*2^(2K+1) = 1688849860263936)
+[A] multiplier: w_T = 0 exactly on 1964 triangles; lossy passive: 576; active: 448 (split into 448 cells, max refinement level 0)
+[A] max |w_T| over lossy passive triangles <= 0.640728914429 ;  max |w_T| over active <= 18.962683
+[A] Taylor centres: 100 (each disk D(a,R_a) verified inside the polygon), degree p = 12, functionals N = 1300, theta_max = 0.398828
+[B] corrector space: continuous P2 on 47808 fine triangles (nref = 2), 96624 nodes (94608 interior); grid 2^-27
+[B] representer integrals: 163104 (triangle,disk) pairs inside (exact integers), 54921 rim candidates (ball arithmetic)  [21 s]
+[D1] moment tables: 596 overlapping centre pairs, 20735 (lossy triangle, pair) pieces  [149 s]
+[E0] cell forms S, G for 448 cells  [6 s]
+--- kappa0 = 4761/5000 = 0.9522000000
+[A] MATRIX WEIGHT C = kappa0 I - W_w on the 576 lossy passive triangles; smallest eigenvalue of C: kappa0 - max|w_T|(lossy) >= c_min = 3.114711e-01
+[D1] representer-representer blocks (conjugated, weight al; unconjugated, weight om)  [14 s]
+[C] oracle (floating point, NOT on the proof path): real-linear P2 correctors for the 2600 real functionals; float prediction lambda(eta) + eps(eta): 2^-4: 1.07108, 2^-6: 1.01768, 2^-8: 1.00435, 2^-10: 1.00102, 2^-12: 1.00019, 2^-14: 0.99999, 2^-16: 0.99998, 2^-18: 1.00015, 2^-20: 1.00087  [240 s]
+[C] eta = 2^-15 ;  eps (exact rational) <= 3.007129e-05 ;  float prediction of lambda_1: 0.999941602  -> predicted total 0.999971674
+[C] correctors chi_j = sum_v (Xr+i Xi)[v,j] 2^-sx[j] phi_v (P2 nodal basis), j = s*N + al: integer arrays (96624, 2600), sha256 = 193e81ebd1a33a387fb9c2c6202c101a54fca9ae8246e60010fd11f9d20413b0
+[D2] corrector-corrector Gram (exact integer arithmetic, matrix weights rounded UP in the Loewner order)  [1865 s]
+[D3] representer-corrector cross terms; tiling identities (zeroth and first moments) verified for all 100 disks and degrees  [1275 s]
+[D5] R_up assembled (real symmetric): 2N = 2600, diag in [4.415e-01, 1.997e+00], max entry radius 3.92e-80  [69 s]
+[E2] q = ||S||+||H|| <= 3.6868e-01 ; R_up <= F F^T + delta I, delta <= 5.1188e-13 ; ||F||_F <= 5.2378e+01 ; eig(R_mid) in [6.263e-06, 4.045e+01]  [48 s]
+[E3] lambda_1 >= lambda_max(M) certified by Gershgorin after congruence:  lambda_1 = 0.999941602   (float eig: 0.999941602)  [485 s]
+[F] sup Q <= Lambda_up = max(lambda_1, delta q) + sqrt(delta) q ||F|| <= 0.999955418 ;  eps <= 3.007e-05 ;  Lambda_up + eps <= 0.999985490
+[X] EXPORT (not on the proof path): final-stage data written to lbbx_sqh3_n2_k4761_5000.txt (sha256 1a00481fd5d620e0f684f2f784608ea2cf2b828a3b8f6665d9c047928df4f2f2, 1430.6 MB)  [56 s]
+RESULT: CERTIFIED   kappa <= kappa0 = 4761/5000 = 0.952200 ;   beta^2 >= (1-kappa0)/2 = 239/10000 = 0.023900 ;   beta >= 0.154596 (rounded down)   [matrix weight]
+    wall time for this kappa0: 4063 s
+total wall time 4242 s ;  peak memory 18.3 GB (parent + worker processes, sum of proportional set sizes, sampled every 3 s)
+	Command being timed: "taskset -c 16-23 $SERVER_A_ROOT/lbbcert/env/bin/python ../verifier/lbb_polygon_certify.py --data sqh3_r08.npz --weight matrix --kappa0 4761/5000 --nref 2 --procs 4 --log cert_sqh3_n2_export.log --export lbbx_sqh3_n2"
+	User time (seconds): 14206.64
+	System time (seconds): 791.31
+	Percent of CPU this job got: 353%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:10:42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 19169936
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 251184154
+	Voluntary context switches: 259888
+	Involuntary context switches: 30467
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2794224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+EXIT 0
+
+===== run_lsh_n2/cert_lsh_n2_export.log =====
+=== lbb_polygon_certify: data = lsh_r002.npz (sha256 9eee99a95540cc79f47af756834d0f14607c52c07141e0892bd156472e43a908)
+python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 4
+weight: MATRIX  C = kappa0 I - W_w on passive triangles (revision 4)
+[A] boundary: 1 simple closed polygon(s) (1 outer, 0 hole(s)), 6 sides, verified simple and disjoint; mesh: 2439 vertices, 4642 triangles tile the closure of Omega exactly (area*2^(2K+1) = 1688849860263936)
+[A] multiplier: w_T = 0 exactly on 3558 triangles; lossy passive: 592; active: 492 (split into 492 cells, max refinement level 0)
+[A] max |w_T| over lossy passive triangles <= 0.637643635205 ;  max |w_T| over active <= 12.903884
+[A] Taylor centres: 116 (each disk D(a,R_a) verified inside the polygon), degree p = 12, functionals N = 1508, theta_max = 0.394148
+[B] corrector space: continuous P2 on 74272 fine triangles (nref = 2), 149481 nodes (147609 interior); grid 2^-27
+[B] representer integrals: 244311 (triangle,disk) pairs inside (exact integers), 91666 rim candidates (ball arithmetic)  [34 s]
+[D1] moment tables: 665 overlapping centre pairs, 11796 (lossy triangle, pair) pieces  [79 s]
+[E0] cell forms S, G for 492 cells  [6 s]
+--- kappa0 = 1019/1250 = 0.8152000000
+[A] MATRIX WEIGHT C = kappa0 I - W_w on the 592 lossy passive triangles; smallest eigenvalue of C: kappa0 - max|w_T|(lossy) >= c_min = 1.775564e-01
+[D1] representer-representer blocks (conjugated, weight al; unconjugated, weight om)  [9 s]
+[C] oracle (floating point, NOT on the proof path): real-linear P2 correctors for the 3016 real functionals; float prediction lambda(eta) + eps(eta): 2^-4: 1.06706, 2^-6: 1.01666, 2^-8: 1.00407, 2^-10: 1.00092, 2^-12: 1.00014, 2^-14: 0.99996, 2^-16: 0.99997, 2^-18: 1.00020, 2^-20: 1.00119  [475 s]
+[C] eta = 2^-15 ;  eps (exact rational) <= 4.135379e-05 ;  float prediction of lambda_1: 0.999902047  -> predicted total 0.999943401
+[C] correctors chi_j = sum_v (Xr+i Xi)[v,j] 2^-sx[j] phi_v (P2 nodal basis), j = s*N + al: integer arrays (149481, 3016), sha256 = 4151db51d2fb5d2cb21e9a873222c1e7b8e31a76abbbaa0985c87fa37351bf6d
+[D2] corrector-corrector Gram (exact integer arithmetic, matrix weights rounded UP in the Loewner order)  [3746 s]
+[D3] representer-corrector cross terms; tiling identities (zeroth and first moments) verified for all 116 disks and degrees  [1471 s]
+[D5] R_up assembled (real symmetric): 2N = 3016, diag in [2.754e-01, 1.997e+00], max entry radius 2.24e-72  [95 s]
+[E2] q = ||S||+||H|| <= 3.5996e-01 ; R_up <= F F^T + delta I, delta <= 1.0048e-12 ; ||F||_F <= 5.7301e+01 ; eig(R_mid) in [1.201e-05, 5.579e+01]  [78 s]
+[E3] lambda_1 >= lambda_max(M) certified by Gershgorin after congruence:  lambda_1 = 0.999902047   (float eig: 0.999902047)  [710 s]
+[F] sup Q <= Lambda_up = max(lambda_1, delta q) + sqrt(delta) q ||F|| <= 0.999922722 ;  eps <= 4.135e-05 ;  Lambda_up + eps <= 0.999964076
+[X] EXPORT (not on the proof path): final-stage data written to lbbx_lsh_n2_k1019_1250.txt (sha256 abaf172616a1feb87f50c62db4b35706d2f9f343c8e43ad43a572f12f03ec43e, 1903.6 MB)  [77 s]
+RESULT: CERTIFIED   kappa <= kappa0 = 1019/1250 = 0.815200 ;   beta^2 >= (1-kappa0)/2 = 231/2500 = 0.092400 ;   beta >= 0.303973 (rounded down)   [matrix weight]
+    wall time for this kappa0: 6681 s
+total wall time 6807 s ;  peak memory 25.7 GB (parent + worker processes, sum of proportional set sizes, sampled every 3 s)
+
+===== run_lsh_n2/cert_lsh_n2_export.out =====
+=== lbb_polygon_certify: data = lsh_r002.npz (sha256 9eee99a95540cc79f47af756834d0f14607c52c07141e0892bd156472e43a908)
+python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 4
+weight: MATRIX  C = kappa0 I - W_w on passive triangles (revision 4)
+[A] boundary: 1 simple closed polygon(s) (1 outer, 0 hole(s)), 6 sides, verified simple and disjoint; mesh: 2439 vertices, 4642 triangles tile the closure of Omega exactly (area*2^(2K+1) = 1688849860263936)
+[A] multiplier: w_T = 0 exactly on 3558 triangles; lossy passive: 592; active: 492 (split into 492 cells, max refinement level 0)
+[A] max |w_T| over lossy passive triangles <= 0.637643635205 ;  max |w_T| over active <= 12.903884
+[A] Taylor centres: 116 (each disk D(a,R_a) verified inside the polygon), degree p = 12, functionals N = 1508, theta_max = 0.394148
+[B] corrector space: continuous P2 on 74272 fine triangles (nref = 2), 149481 nodes (147609 interior); grid 2^-27
+[B] representer integrals: 244311 (triangle,disk) pairs inside (exact integers), 91666 rim candidates (ball arithmetic)  [34 s]
+[D1] moment tables: 665 overlapping centre pairs, 11796 (lossy triangle, pair) pieces  [79 s]
+[E0] cell forms S, G for 492 cells  [6 s]
+--- kappa0 = 1019/1250 = 0.8152000000
+[A] MATRIX WEIGHT C = kappa0 I - W_w on the 592 lossy passive triangles; smallest eigenvalue of C: kappa0 - max|w_T|(lossy) >= c_min = 1.775564e-01
+[D1] representer-representer blocks (conjugated, weight al; unconjugated, weight om)  [9 s]
+[C] oracle (floating point, NOT on the proof path): real-linear P2 correctors for the 3016 real functionals; float prediction lambda(eta) + eps(eta): 2^-4: 1.06706, 2^-6: 1.01666, 2^-8: 1.00407, 2^-10: 1.00092, 2^-12: 1.00014, 2^-14: 0.99996, 2^-16: 0.99997, 2^-18: 1.00020, 2^-20: 1.00119  [475 s]
+[C] eta = 2^-15 ;  eps (exact rational) <= 4.135379e-05 ;  float prediction of lambda_1: 0.999902047  -> predicted total 0.999943401
+[C] correctors chi_j = sum_v (Xr+i Xi)[v,j] 2^-sx[j] phi_v (P2 nodal basis), j = s*N + al: integer arrays (149481, 3016), sha256 = 4151db51d2fb5d2cb21e9a873222c1e7b8e31a76abbbaa0985c87fa37351bf6d
+[D2] corrector-corrector Gram (exact integer arithmetic, matrix weights rounded UP in the Loewner order)  [3746 s]
+[D3] representer-corrector cross terms; tiling identities (zeroth and first moments) verified for all 116 disks and degrees  [1471 s]
+[D5] R_up assembled (real symmetric): 2N = 3016, diag in [2.754e-01, 1.997e+00], max entry radius 2.24e-72  [95 s]
+[E2] q = ||S||+||H|| <= 3.5996e-01 ; R_up <= F F^T + delta I, delta <= 1.0048e-12 ; ||F||_F <= 5.7301e+01 ; eig(R_mid) in [1.201e-05, 5.579e+01]  [78 s]
+[E3] lambda_1 >= lambda_max(M) certified by Gershgorin after congruence:  lambda_1 = 0.999902047   (float eig: 0.999902047)  [710 s]
+[F] sup Q <= Lambda_up = max(lambda_1, delta q) + sqrt(delta) q ||F|| <= 0.999922722 ;  eps <= 4.135e-05 ;  Lambda_up + eps <= 0.999964076
+[X] EXPORT (not on the proof path): final-stage data written to lbbx_lsh_n2_k1019_1250.txt (sha256 abaf172616a1feb87f50c62db4b35706d2f9f343c8e43ad43a572f12f03ec43e, 1903.6 MB)  [77 s]
+RESULT: CERTIFIED   kappa <= kappa0 = 1019/1250 = 0.815200 ;   beta^2 >= (1-kappa0)/2 = 231/2500 = 0.092400 ;   beta >= 0.303973 (rounded down)   [matrix weight]
+    wall time for this kappa0: 6681 s
+total wall time 6807 s ;  peak memory 25.7 GB (parent + worker processes, sum of proportional set sizes, sampled every 3 s)
+	Command being timed: "taskset -c 0-7 $SERVER_A_ROOT/lbbcert/env/bin/python ../verifier/lbb_polygon_certify.py --data lsh_r002.npz --weight matrix --kappa0 1019/1250 --nref 2 --procs 4 --log cert_lsh_n2_export.log --export lbbx_lsh_n2"
+	User time (seconds): 22932.55
+	System time (seconds): 1462.10
+	Percent of CPU this job got: 358%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:53:27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 26901324
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 419979727
+	Voluntary context switches: 320027
+	Involuntary context switches: 66601
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3718160
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+EXIT 0
+
+===== run_rect_n2/sha_inputs.txt =====
+33e856c52df94c6f22839f67d6779225c10db4326a0fd6cd04fc320729cb1d1f  rect_r002.npz
+cbe4b5afd3ee3f21102b264de2648e495cf157e4c371f23c202800b17dc21b2f  ../verifier/lbb_polygon_certify.py
+
+===== run_sqh3_n2/sha_inputs.txt =====
+f83ca4ffa28fd2a3f6019e4fc6e5c2dad37cc05625d0d84be2cf2499438f8149  sqh3_r08.npz
+cbe4b5afd3ee3f21102b264de2648e495cf157e4c371f23c202800b17dc21b2f  ../verifier/lbb_polygon_certify.py
+
+===== run_lsh_n2/sha_inputs.txt =====
+9eee99a95540cc79f47af756834d0f14607c52c07141e0892bd156472e43a908  lsh_r002.npz
+cbe4b5afd3ee3f21102b264de2648e495cf157e4c371f23c202800b17dc21b2f  ../verifier/lbb_polygon_certify.py
+
+===== run_rect_n2/lbbx_rect_n2_k3501_5000.json =====
+{
+ "file": "lbbx_rect_n2_k3501_5000.txt",
+ "sha256": "73f01b4a48e33a5bbc6ec4314284727e33c26a10b7c55cf7dd3cb3189eafabaf",
+ "kappa0": "3501/5000",
+ "eta": "1/32768",
+ "eps": "4681452194342179626543276836461727745560849538639750358020235973355758179096000580499340888022346886625358165613361775231918256396001552648765191066596319234132809751038341041779445835465750176616523178784791165149205322278246330652539953952799190986174865971643332859312249218082515518457007354994599508964526379283110595860883236052622328656866314576610267353434363899383494755988069543158525278418753688012514185825130847663478700965777018928284678708869433798531195657535868873938957690109787337065411656102216510391497021631423788835352493002025802015379002072059641366455027718578390788269217019449845811367624272542636765754329878170269459338073987355547705521268113892082395479521/224523768691094890939010261823478212282494300479189053290527445517626055224833341029850531309485991299932077281955139692342271831160108368967066929298891778199487688931324512536199525633173308764609222416584684467822988482007599679971213585494684284902726551960752081548690820456113871196896830964803523669591375447309283001985106362345407927255769738663245453962544542048972825074628696308882341574051233436794383486882748926718794305257630984722419346406979637309616079915428650724424426506814870451229796289323989904663439083207262415818493297109822539569420235819120613406659566404564815865046185675540362402257962092983487635460971491891395994922864880908389842944000000000000000000000000",
+ "n": 2054,
+ "certified": true,
+ "delta_upper": 3.669707073512489e-13,
+ "lambda1_upper": 0.9998798048891913,
+ "q_upper": 0.3765408572330184,
+ "fnorm_upper": 47.05955913274499,
+ "Lambda_up_upper": 0.9998905392369455,
+ "total_upper": 0.9999113898231513,
+ "nref": 2,
+ "corrector_sha256": "65972dc07c331d675dc891a6d9744458b466e3902e58510c72c275bc6a52cc5a",
+ "format": "LBBX1: scalars \"int s\" (= int/2^s) or \"num den\"; matrices \"name s\" + n*n row-major ints (= int/2^s)"
+}
+===== run_sqh3_n2/lbbx_sqh3_n2_k4761_5000.json =====
+{
+ "file": "lbbx_sqh3_n2_k4761_5000.txt",
+ "sha256": "1a00481fd5d620e0f684f2f784608ea2cf2b828a3b8f6665d9c047928df4f2f2",
+ "kappa0": "4761/5000",
+ "eta": "1/32768",
+ "eps": "6449387714556946208884984871493270559185806560922773382676258592360961733751294733425947472775244336349573628524742567724943102446511858207927846595802544926455062563412398290636393264608268212053696626108246765587134944868785377309367719864549227290349101363280248919531591722507703648953913936013874711637599776681324307592553969026739828647518381292245798460451888372080753372080077851260141372484326446132193084468167530572145339662339030751258112491138452193000639435314843711173566172256979414796887126275164983702153289173516510252086845645909354156557026862141026792163212617343176426906908542661089763891428164300857968888700928978771013768832917969119281322790472306558043628858142938886988422602479063866635709227847804453553835194324085907947158094091798330287510894809144904442495924744901250586564028088328489796659698528037919755061768076584160643188899266940057533337964983290708773767161107768684896800208253847407396567769162663757403400950294360124949829979108449931759134295397878363827788102333777772778982089709623693281287842267497531557707920906315105658202903597434444134127145970949125087880231481066587762636714085138714930654178712677920886897016977899904235050098352454581465550267571142609133929755390229301076890884978306891112193426974075557815364364516026354992282689891603062308370967300729274082932133923572292324206111884658173587327282043481354939157474933222513483444053468451859894846853165619768092222194128910929170131124653607329382255615944340343956887466261292608349305897894901191123270901416392212203362646369007605012786344390604731953016671446221980647350667878202971807771941177403075174969563999397156571525533555265465418656036847340377091280217371481732155232123082010034884495825734970992780392770778305915227409740214039764197955804638756925557334449317785299387588731197450289968968956340739126187034669433194215053663284692891155120990941322518715280833906473/214469912381440076957114203864774515871124828730218419091244331743738373599479345003711292408681513097246788621304623257691984689918369316296016389834048558153658339654015286798103965576303287439977957645679136434686833972603392942940190203612569963293591820538951775333494473110163876716222084603153379472038424936375691871662586485667646515456595961613981294235095978822603292346635274582829543796860760559435082162276573156180554992376585973140899604846113292876729222688205733814759710745740982573541397840357086814924982072053471015500621130079059899239285626943657414760151940606236966501261150987730651175250210860038187497284586912736563304291342756622650227573390280468856173782027498005491648844737459423833815970940484739449385174128146805910687259073023881121144115138347365015961697696842330507982799859913696479238296711717006376400511093785718021235420993709429184000455555303911118738669896270395960895462929168575701040701541717210870281071408777771905132403138468086668184281188115366482865860660318462088706842758667805278745463832099583381737883705195076858185748749624017345466560229060459284386175109126503656780730826956055360002692622059711808406203420469715911255890179403862193257574728363754376536313052408205099934772347891080081515114783677074742817027957027271011627643423962663266382561647363011120604933180148158748779169714416680635143646595657056344535408982361293589459268837434746356849328206338964213490573645100951998456497110590366650028815649285722200816259498902970554838345101717536247899797138102466961462307807320012120208846064652933583102629323472239554267792690582809721630652801076572939367397016991123222448413457971709051205752554952769951017138112612097882996029293224033470030180532029325995747536850784575210801404531168109623993617376935527255246808589956814410410852356945464768223580743694571431586460624613233103767962977822466580929105100800000000000000000000000",
+ "n": 2600,
+ "certified": true,
+ "delta_upper": 5.118815812704969e-13,
+ "lambda1_upper": 0.9999416022503523,
+ "q_upper": 0.3686756169274152,
+ "fnorm_upper": 52.378491063449545,
+ "Lambda_up_upper": 0.999955418244801,
+ "total_upper": 0.9999854895384522,
+ "nref": 2,
+ "corrector_sha256": "193e81ebd1a33a387fb9c2c6202c101a54fca9ae8246e60010fd11f9d20413b0",
+ "format": "LBBX1: scalars \"int s\" (= int/2^s) or \"num den\"; matrices \"name s\" + n*n row-major ints (= int/2^s)"
+}
+===== run_lsh_n2/lbbx_lsh_n2_k1019_1250.json =====
+{
+ "file": "lbbx_lsh_n2_k1019_1250.txt",
+ "sha256": "abaf172616a1feb87f50c62db4b35706d2f9f343c8e43ad43a572f12f03ec43e",
+ "kappa0": "1019/1250",
+ "eta": "1/32768",
+ "eps": "104736541432731276992913547908788956691031239126602706497112202004324239835908071193646143904869834295653358427334351850036594986812704778822981910160664955419472801871227567443649321850015087019857518859602393372201328509368548964481657398354285931792844474131342956190165123126706991684011748036744807883747058899763426496071030770522798394726336260067546903702665222679030325478280647522558774519212310049550955895926420316383148322804846245905534253183166366016504444852441534607435231595527987263795257738647499478228365404469518562686740754013556557268212475334365258237833305437677687680033322643496750064029655855208867566196402245130461321702194595070290807126097229593458570567112729866794663731662536010212772113360086549960724357866700154382218628362184347984584533349933107169848487571378986522262043125568123635865625349733057495563346267903084965386224827502312185542302662581450310475202021861995041781199499763142783459841309616983688711970941223486906140012167888998681470004082151718532609101925448419155898803216855811418146733397910777513004227328788800989022195828630383144303256449587955754349835262865435243921799200551489677976529098309831137702261490891606377007340000920288842783026037551889428443226175550442875469386293208285013949299347527129937000201725818192351156135075690748027666794946111123094875065467628501771834834099224115112512714497768140128144062969774286330073163947197344909890686565410758660479593249844578938631822996286106499870555822117705026096980382046513238068842282515876495553114572246585384218589181966262874848996819383641812144089783501096870372431409219421750287841339925229182922474038072758639424569587171500637839241293960276644550417543449871283442419341708446701058602469576042902377031135453011470664916638176175683556632309967319100874119056837477923268666370679369960771206596816226730994565675347163826494032795412217557065378069964202680364135038742362626172211086591210204207099529607846758686180992375047450636817944952964430102848935243915236568953624379147894232489103776194015379969059673598354663166031969154759178504560739091339077790211061654025663767/2532695369643896235051772766833426991800168730262645271704128784910568452008620404800763042851954684993256481904448841905006125295107834822275872814527627728449941486963411873242739711787952434432431550223744756832431801088308827061235789094586891785340126183914120524157394276955787122638881298716098888269675167402263160189279283073686369057423781084788629295371872317966413342781121008483253549695571833737448925942818595089082698088092772696982333819819047484669166264693480356550635281888942525977197099164307040401730711174167184663492964010147952631300520500588096133829480760633277441392524603436613767574493546604383686829721739881327279025543485153337886423078647456608328503498347300997846493002269085336572372705550258543976250291740369777379339709059571012692508320073776582230471240156371674736976479823548735537294339964845197155919710777979382301992446924700822962931020101562209850033328511456188289556660079987418999048378325114757199008038873419241701418821660042732673888770201800571169776437804125401724712784947460012216480502829459291201707334915668780803606456220449891807718666020027594498061858605272018404534237028254642076199262276472436277079225523789724598953603713671495096814145640750438675084838301323930346274004366220779324586785241459310481363802045234005756019199433694349854656897993778207678620985819003875594219282871928944477453035506376143991917290255386815157643477735652617490763509448091395449762588657073658603905274627113389631418402910329674248714730974893898803145129634073347145560625165296883085817971808995080032273321822663382360324594963028473392394241761699959065130318016554342740582557312332627685736659868548945244806236979659338709579214511087202535549578139067441142679138107336410768618690585547381583770829915512584236372589336089684567053096137389710337735755390268153934064154413997209001578068130735110916920297436670785063482121085031782224153251937266392559921427296953343361224430835256776840453729013459073684489079223727567581178345023937353530088568292933357932781207255894542541812389983536402149508508549120000000000000000000000000000000000000000000000000000",
+ "n": 3016,
+ "certified": true,
+ "delta_upper": 1.0047706844436443e-12,
+ "lambda1_upper": 0.9999020470497414,
+ "q_upper": 0.3599630668102297,
+ "fnorm_upper": 57.30060955049448,
+ "Lambda_up_upper": 0.9999227222946597,
+ "total_upper": 0.9999640760803097,
+ "nref": 2,
+ "corrector_sha256": "4151db51d2fb5d2cb21e9a873222c1e7b8e31a76abbbaa0985c87fa37351bf6d",
+ "format": "LBBX1: scalars \"int s\" (= int/2^s) or \"num den\"; matrices \"name s\" + n*n row-major ints (= int/2^s)"
+}

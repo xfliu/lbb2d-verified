@@ -1,0 +1,15 @@
+=== lbb_polygon_certify: data = p1/sqf_n512.npz (sha256 0bda2463df528526bc0007aa344185e1bb7037015f533be3cb6fbd589176f482)
+python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 8
+SCAN MODE: floating-point predictions only -- nothing below is certified
+weight: MATRIX  C = kappa0 I - W_w on passive triangles (revision 4)
+[A] boundary: 1 simple closed polygon(s) (1 outer, 0 hole(s)), 4 sides, verified simple and disjoint; mesh: 12317 vertices, 24584 triangles tile the closure of Omega exactly (area*2^(2K+1) = 2251799813685248)
+[A] multiplier: w_T = 0 exactly on 10200 triangles; lossy passive: 14288; active: 96 (split into 96 cells, max refinement level 0)
+[A] max |w_T| over lossy passive triangles <= 0.636620860811 ;  max |w_T| over active <= 164.680489
+[A] Taylor centres: 22 (each disk D(a,R_a) verified inside the polygon), degree p = 12, functionals N = 286, theta_max = 0.394600
+[B] corrector space: continuous P2 on 1573376 fine triangles (nref = 3), 3147137 nodes (3146369 interior); grid 2^-28
+[B] representer integrals: 4439161 (triangle,disk) pairs inside (exact integers), 874958 rim candidates (ball arithmetic)  [521 s]
+[D1] moment tables: 97 overlapping centre pairs, 222496 (lossy triangle, pair) pieces  [988 s]
+[E0] cell forms S, G for 96 cells  [7 s]
+--- kappa0 = 318313/500000 = 0.6366260000
+[A] MATRIX WEIGHT C = kappa0 I - W_w on the 14288 lossy passive triangles; smallest eigenvalue of C: kappa0 - max|w_T|(lossy) >= c_min = 5.139189e-06
+[D1] representer-representer blocks (conjugated, weight al; unconjugated, weight om)  [92 s]

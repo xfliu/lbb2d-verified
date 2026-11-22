@@ -1,0 +1,82 @@
+info: Lbbcheck/CertSqf64Eval.lean:24:0: 'sqf64Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf64Ok_true._native.native_decide.ax_1_1]
+ℹ [8968/8988] Replayed Lbbcheck.CertSqf256Eval
+info: Lbbcheck/CertSqf256Eval.lean:24:0: 'sqf256Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256Ok_true._native.native_decide.ax_1_1]
+⚠ [8977/8988] Replayed LbbReliab.Bergman.Disk
+
+
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+
+⚠ [8981/8988] Replayed LbbReliab.Bergman.IBPGeneral
+
+
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+
+
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+⚠ [8982/8988] Replayed LbbReliab.Bergman.Assemble
+
+
+
+
+
+
+
+
+
+
+ℹ [8983/8988] Replayed Lbbcheck.CertSqf64
+info: Lbbcheck/CertSqf64.lean:31:0: 'Lbb.final_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/CertSqf64.lean:32:0: 'LbbCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/CertSqf64.lean:33:0: 'sqf64Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf64Ok_true._native.native_decide.ax_1_1]
+info: Lbbcheck/CertSqf64.lean:34:0: 'sqf64_final' depends on axioms: [propext, Classical.choice, Quot.sound, sqf64Ok_true._native.native_decide.ax_1_1]
+ℹ [8984/8988] Replayed Lbbcheck.CertSqf256
+info: Lbbcheck/CertSqf256.lean:31:0: 'Lbb.final_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/CertSqf256.lean:32:0: 'LbbCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/CertSqf256.lean:33:0: 'sqf256Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256Ok_true._native.native_decide.ax_1_1]
+info: Lbbcheck/CertSqf256.lean:34:0: 'sqf256_final' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256Ok_true._native.native_decide.ax_1_1]
+✔ [8985/8988] Built LbbFull.Bridge (6.4s)
+✔ [8986/8988] Built LbbFull.Square (5.1s)
+✔ [8987/8988] Built LbbFull (4.3s)
+Build completed successfully (8988 jobs).
+BUILD_EXIT 0
+== lake env lean AxiomsCheck.lean ==
+'Lbb.final_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sqf64Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf64Ok_true._native.native_decide.ax_1_1]
+'sqf256Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256Ok_true._native.native_decide.ax_1_1]
+'sqf64_final' depends on axioms: [propext, Classical.choice, Quot.sound, sqf64Ok_true._native.native_decide.ax_1_1]
+'sqf256_final' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256Ok_true._native.native_decide.ax_1_1]
+'sqf64EpsOk' depends on axioms: [propext, Classical.choice, Quot.sound, sqf64EpsOk._native.native_decide.ax_1_1]
+'sqf256EpsOk' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256EpsOk._native.native_decide.ax_1_1]
+'LbbReliab.reliability_bergman' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbReliab.kappa_le_bergman' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbFull.kappa_le_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LbbFull.square_sqf256_kappa_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf256EpsOk._native.native_decide.ax_1_1,
+ sqf256Ok_true._native.native_decide.ax_1_1]
+'LbbFull.square_sqf64_kappa_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf64EpsOk._native.native_decide.ax_1_1,
+ sqf64Ok_true._native.native_decide.ax_1_1]
+'LbbFull.square_sqf256_beta_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf256EpsOk._native.native_decide.ax_1_1,
+ sqf256Ok_true._native.native_decide.ax_1_1]
+'LbbFull.square_sqf64_beta_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ sqf64EpsOk._native.native_decide.ax_1_1,
+ sqf64Ok_true._native.native_decide.ax_1_1]
+def Crit : {m : ℕ} → Matrix (Fin m) (Fin m) ℝ → Matrix (Fin m) (Fin m) ℝ → ℝ → Prop :=
+fun {m} Rup MQ eps => ∀ (α : Fin m → ℝ), Rup.mulVec α ⬝ᵥ MQ.mulVec (Rup.mulVec α) ≤ (1 - eps) * α ⬝ᵥ Rup.mulVec α
+LbbCheck.check_sound : ∀ (c : LbbExec.Cert),
+  LbbExec.check c = true →
+    (LbbCheck.rRup c).PosDef ∧
+      (∀ (R : Matrix (Fin c.n) (Fin c.n) ℝ),
+          (∀ (i j : Fin c.n), |R i j - LbbCheck.rRm c i j| ≤ LbbCheck.rRr c i j) →
+            ∀ (x : Fin c.n → ℝ), x ⬝ᵥ R.mulVec x ≤ x ⬝ᵥ (LbbCheck.rRup c).mulVec x) ∧
+__DONE__

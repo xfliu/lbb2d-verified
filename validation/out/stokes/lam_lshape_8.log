@@ -1,0 +1,2 @@
+LAMBDA1 lshape s=8 nt=384 ne=608 : lambda1 >= 9.3620071023  (interval [9.36201, 9.36201]_com, Ch=[0.0334638, 0.0334638]_com) [23.5 s]
+exit 0

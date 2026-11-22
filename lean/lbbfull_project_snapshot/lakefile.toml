@@ -1,0 +1,35 @@
+name = "lbbfull"
+version = "0.1.0"
+defaultTargets = ["LbbFull"]
+packagesDir = "../mathproofs/.lake/packages"
+
+[leanOptions]
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0-rc3"
+
+[[lean_lib]]
+name = "LbbCommon"
+
+# executable core of the checker (copied from lbbcheck): compiled to native code
+[[lean_lib]]
+name = "LbbExec"
+precompileModules = true
+
+# executable mesh checks (core only): native code
+[[lean_lib]]
+name = "LbbMeshExec"
+precompileModules = true
+
+[[lean_lib]]
+name = "Lbbcheck"
+
+[[lean_lib]]
+name = "LbbReliab"
+
+[[lean_lib]]
+name = "LbbFull"

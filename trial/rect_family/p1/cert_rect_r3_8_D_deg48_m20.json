@@ -1,0 +1,62 @@
+{
+ "domain": "rect_r3_8",
+ "description": "rectangle [0,2]x[0,3/4] (R_r with r = 3/8, scaled by 2)",
+ "deg": 48,
+ "L": 0,
+ "M": 20,
+ "n_list": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  8,
+  10,
+  12,
+  14,
+  16,
+  18
+ ],
+ "ncoef": 92,
+ "prec_bits": 256,
+ "tol_bits": 90,
+ "kappa_low": 0.804867674457,
+ "kappa_low_exact": "804867674457/1000000000000",
+ "beta2_up": 0.0975661627715,
+ "beta_up": 0.312355827178,
+ "beta_up_exact": "156177913589/500000000000",
+ "quotient_mid": 0.8048676744602691,
+ "quotient_rad": 1.3261124694858035e-27,
+ "kappa_float_trial": 0.8048676744602694,
+ "I1": [
+  0.003523820553838899,
+  -0.0007671157345542411
+ ],
+ "I2": [
+  0.804875560356775,
+  -3.6042375880648943e-06
+ ],
+ "N": 1.000008670518575,
+ "rad_I1": 1.2572491052266267e-71,
+ "rad_I2": 1.2145200831755758e-27,
+ "rad_N": 8.21052950630597e-28,
+ "n_eval": 11336,
+ "runtime_s": 3.4468469619750977,
+ "log": [
+  "CERTIFY rect_r3_8 (rectangle [0,2]x[0,3/4] (R_r with r = 3/8, scaled by 2)); precision 256 bits; polynomial degree 48; Laurent terms 0; corner exponents -1 + n/20, n in [1, 2, 3, 4, 6, 8, 10, 12, 14, 16, 18]; 92 coefficients",
+  "  branch cuts: certified outside the closed domain (except for the corner itself) for all corners",
+  "  corner 0: two half edges integrated, 2843 integrand evaluations, 1.0 s; radii 9.34e-28",
+  "  corner 1: two half edges integrated, 2843 integrand evaluations, 0.8 s; radii 9.34e-28",
+  "  corner 2: two half edges integrated, 2825 integrand evaluations, 0.8 s; radii 1.17e-27",
+  "  corner 3: two half edges integrated, 2825 integrand evaluations, 0.8 s; radii 1.17e-27",
+  "  area                  1.500000000000000000000000000000000000000000000000000000000000000000000000000",
+  "  I1 = int g dA         [0.0035238205538388990700135589204696430691046623953150955166416642636694 +/- 5.57e-71] + [-0.0007671157345542410298003875351381282016244994146937431805122106745155 +/- 5.20e-71]j",
+  "     (integrated)       [0.00352382055383889907001356 +/- 2.88e-27] + [-0.00076711573455424102980039 +/- 4.26e-27]j",
+  "  I2 = int g^2 dA       [0.80487556035677501898604444 +/- 3.17e-27] + [-3.60423758806489446747e-6 +/- 3.28e-27]j",
+  "  N  = int |g|^2 dA     [1.000008670518574987245586485 +/- 6.58e-28]   (imaginary part encloses 0, radius 5.8e-28)",
+  "  floating-point values of the same integrals (quadrature, not part of the proof): I1 [0.003523820553838889, -0.000767115734554256], I2 [0.8048755603567743, -3.60423758810044e-06], N 1.000008670518574",
+  "  quotient enclosure    [0.80486767446026912841363703 +/- 2.49e-27]",
+  "  CERTIFIED  kappa >= 0.804867674457   (exact rational 804867674457/1000000000000);   beta^2 <= 0.097566162772;   beta <= 0.312355827178",
+  "  total time 3.4 s, 11336 integrand evaluations"
+ ]
+}

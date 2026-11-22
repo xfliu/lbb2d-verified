@@ -1,0 +1,205 @@
+{
+ "note": "Enclosed (Arb ball arithmetic) lower bounds for kappa and upper bounds for beta = sqrt((1-kappa)/2) from explicit trial functions; kappa_lower is rounded down and beta_upper is rounded up to 12 decimals. beta^2 = (1-kappa)/2 is taken from Costabel-Dauge.",
+ "best_per_domain": {
+  "lshape": {
+   "trial_label": "lshape_m20_deg32",
+   "n_coefficients": 98,
+   "kappa_lower": "0.815074344196",
+   "beta_upper": "0.304077009822"
+  },
+  "rect2x1": {
+   "trial_label": "rect2x1_m20_deg32",
+   "n_coefficients": 76,
+   "kappa_lower": "0.700056156290",
+   "beta_upper": "0.387262084195"
+  },
+  "square": {
+   "trial_label": "square_m80_deg16",
+   "n_coefficients": 76,
+   "kappa_lower": "0.636586422227",
+   "beta_upper": "0.426270792909"
+  },
+  "triangle": {
+   "trial_label": "triangle_m80_deg16",
+   "n_coefficients": 61,
+   "kappa_lower": "0.826974445484",
+   "beta_upper": "0.294130544586"
+  },
+  "square_hole": {
+   "trial_label": "squarehole_d32_L32_m40_n14",
+   "n_coefficients": 176,
+   "kappa_lower": "0.952086244272",
+   "beta_upper": "0.154780095181"
+  }
+ },
+ "bounds": [
+  {
+   "domain": "lshape",
+   "description": "L-shape [-1,1]^2 minus [0,1]^2",
+   "round": 2,
+   "trial_label": "lshape_m20_deg24",
+   "n_coefficients": 90,
+   "kappa_lower": "0.815074330373",
+   "beta_upper": "0.304077021187",
+   "kappa_lower_float": 0.815074330373,
+   "beta_upper_float": 0.304077021187,
+   "kappa_lower_exact": "815074330373/1000000000000"
+  },
+  {
+   "domain": "lshape",
+   "description": "L-shape [-1,1]^2 minus [0,1]^2",
+   "round": 2,
+   "trial_label": "lshape_m20_deg32",
+   "n_coefficients": 98,
+   "kappa_lower": "0.815074344196",
+   "beta_upper": "0.304077009822",
+   "kappa_lower_float": 0.815074344196,
+   "beta_upper_float": 0.304077009822,
+   "kappa_lower_exact": "203768586049/250000000000"
+  },
+  {
+   "domain": "rect2x1",
+   "description": "rectangle [0,2]x[0,1]",
+   "round": 2,
+   "trial_label": "rect2x1_m20_deg24",
+   "n_coefficients": 68,
+   "kappa_lower": "0.700056156285",
+   "beta_upper": "0.387262084199",
+   "kappa_lower_float": 0.700056156285,
+   "beta_upper_float": 0.387262084199,
+   "kappa_lower_exact": "140011231257/200000000000"
+  },
+  {
+   "domain": "rect2x1",
+   "description": "rectangle [0,2]x[0,1]",
+   "round": 2,
+   "trial_label": "rect2x1_m20_deg32",
+   "n_coefficients": 76,
+   "kappa_lower": "0.700056156290",
+   "beta_upper": "0.387262084195",
+   "kappa_lower_float": 0.70005615629,
+   "beta_upper_float": 0.387262084195,
+   "kappa_lower_exact": "70005615629/100000000000"
+  },
+  {
+   "domain": "square",
+   "description": "square [-1,1]^2",
+   "round": 2,
+   "trial_label": "square_m20_deg16",
+   "n_coefficients": 60,
+   "kappa_lower": "0.636410320616",
+   "beta_upper": "0.426374060764",
+   "kappa_lower_float": 0.636410320616,
+   "beta_upper_float": 0.426374060764,
+   "kappa_lower_exact": "79551290077/125000000000"
+  },
+  {
+   "domain": "square",
+   "description": "square [-1,1]^2",
+   "round": 2,
+   "trial_label": "square_m40_deg16",
+   "n_coefficients": 68,
+   "kappa_lower": "0.636562658100",
+   "beta_upper": "0.426284729905",
+   "kappa_lower_float": 0.6365626581,
+   "beta_upper_float": 0.426284729905,
+   "kappa_lower_exact": "6365626581/10000000000"
+  },
+  {
+   "domain": "square",
+   "description": "square [-1,1]^2",
+   "round": 2,
+   "trial_label": "square_m80_deg16",
+   "n_coefficients": 76,
+   "kappa_lower": "0.636586422227",
+   "beta_upper": "0.426270792909",
+   "kappa_lower_float": 0.636586422227,
+   "beta_upper_float": 0.426270792909,
+   "kappa_lower_exact": "636586422227/1000000000000"
+  },
+  {
+   "domain": "triangle",
+   "description": "equilateral triangle with vertices -1, 1, i*sqrt(3)",
+   "round": 2,
+   "trial_label": "triangle_m20_deg16",
+   "n_coefficients": 49,
+   "kappa_lower": "0.826873019724",
+   "beta_upper": "0.294216740071",
+   "kappa_lower_float": 0.826873019724,
+   "beta_upper_float": 0.294216740071,
+   "kappa_lower_exact": "206718254931/250000000000"
+  },
+  {
+   "domain": "triangle",
+   "description": "equilateral triangle with vertices -1, 1, i*sqrt(3)",
+   "round": 2,
+   "trial_label": "triangle_m40_deg16",
+   "n_coefficients": 55,
+   "kappa_lower": "0.826960455955",
+   "beta_upper": "0.294142434924",
+   "kappa_lower_float": 0.826960455955,
+   "beta_upper_float": 0.294142434924,
+   "kappa_lower_exact": "165392091191/200000000000"
+  },
+  {
+   "domain": "triangle",
+   "description": "equilateral triangle with vertices -1, 1, i*sqrt(3)",
+   "round": 2,
+   "trial_label": "triangle_m80_deg16",
+   "n_coefficients": 61,
+   "kappa_lower": "0.826974445484",
+   "beta_upper": "0.294130544586",
+   "kappa_lower_float": 0.826974445484,
+   "beta_upper_float": 0.294130544586,
+   "kappa_lower_exact": "206743611371/250000000000"
+  },
+  {
+   "domain": "square_hole",
+   "description": "square (-1,1)^2 minus the closed square [-1/2,1/2]^2",
+   "round": 3,
+   "trial_label": "squarehole_d6_L6_m20_n3",
+   "n_coefficients": 36,
+   "kappa_lower": "0.951895821127",
+   "beta_upper": "0.155087360661",
+   "kappa_lower_float": 0.951895821127,
+   "beta_upper_float": 0.155087360661,
+   "kappa_lower_exact": "951895821127/1000000000000"
+  },
+  {
+   "domain": "square_hole",
+   "description": "square (-1,1)^2 minus the closed square [-1/2,1/2]^2",
+   "round": 3,
+   "trial_label": "squarehole_d12_L12_m20_n7",
+   "n_coefficients": 80,
+   "kappa_lower": "0.952082699627",
+   "beta_upper": "0.154785820367",
+   "kappa_lower_float": 0.952082699627,
+   "beta_upper_float": 0.154785820367,
+   "kappa_lower_exact": "952082699627/1000000000000"
+  },
+  {
+   "domain": "square_hole",
+   "description": "square (-1,1)^2 minus the closed square [-1/2,1/2]^2",
+   "round": 3,
+   "trial_label": "squarehole_d24_L24_m20_n11",
+   "n_coefficients": 136,
+   "kappa_lower": "0.952086242840",
+   "beta_upper": "0.154780097494",
+   "kappa_lower_float": 0.95208624284,
+   "beta_upper_float": 0.154780097494,
+   "kappa_lower_exact": "23802156071/25000000000"
+  },
+  {
+   "domain": "square_hole",
+   "description": "square (-1,1)^2 minus the closed square [-1/2,1/2]^2",
+   "round": 3,
+   "trial_label": "squarehole_d32_L32_m40_n14",
+   "n_coefficients": 176,
+   "kappa_lower": "0.952086244272",
+   "beta_upper": "0.154780095181",
+   "kappa_lower_float": 0.952086244272,
+   "beta_upper_float": 0.154780095181,
+   "kappa_lower_exact": "59505390267/62500000000"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "run_id": "R2.v2_rect",
+ "host": "server-A",
+ "verifier": "verifier/revisions/lbb_polygon_certify_rev2.py",
+ "verifier_sha256": "ca4e775aca7cbbef74e4d70ac0b2f678ef1e32a6894f1452f0b361ba514ed9bf",
+ "data_file": "data/rect_r002.npz",
+ "data_sha256": "33e856c52df94c6f22839f67d6779225c10db4326a0fd6cd04fc320729cb1d1f",
+ "software_line_from_log": "python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 12",
+ "original_command": [
+  "$PY lbb_polygon_certify.py --data rect_r002.npz --kappa0 1401/2000,701/1000 --nref 1 --procs 12 --log v2_rect.log --dump dump_v2_rect.npz > v2_rect.out 2>&1 &"
+ ],
+ "original_command_files": [
+  "v2a.sh"
+ ],
+ "rerun_command_from_supplement_root": "OPENBLAS_NUM_THREADS=8 OMP_NUM_THREADS=8 MKL_NUM_THREADS=8 python verifier/revisions/lbb_polygon_certify_rev2.py --data data/rect_r002.npz --kappa0 1401/2000,701/1000 --nref 1 --procs 12 --log rerun_v2_rect.log --dump rerun_dump_v2_rect.npz",
+ "per_kappa0_from_log": [
+  {
+   "kappa0": "1401/2000",
+   "corrector_sha256": "2613efae9a8909e1c55f5615e200acb5243a20dd97e5ccbfdec4b586a604c126",
+   "Lambda_up_plus_eps": "1.000402220",
+   "result": "RESULT: NOT CERTIFIED at kappa0 = 1401/2000 (Lambda_up + eps is not certified < 1); no statement about kappa is made."
+  },
+  {
+   "kappa0": "701/1000",
+   "corrector_sha256": "f3e75712a287e5773fd795c826f1e29258bc590f9ccc1a60700c5f5a0a02ee47",
+   "Lambda_up_plus_eps": "0.999683485",
+   "result": "RESULT: CERTIFIED   kappa <= kappa0 = 701/1000 = 0.701000 ;   beta^2 >= (1-kappa0)/2 = 299/2000 = 0.149500 ;   beta >= 0.386652"
+  }
+ ],
+ "total_wall_s": null,
+ "peak_memory_GB": null,
+ "certified_entries": [
+  {
+   "round": 2,
+   "domain": "rectangle (0,2)x(0,1)",
+   "boundary_polygons": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "three-ring",
+   "design": "three-ring corner zones (16 sectors per right angle, rmin 0.002, nfree 2, npass 3); theta_max 0.4",
+   "kappa0": "701/1000",
+   "kappa0_float": 0.701,
+   "corrector_space": "continuous P2, nref = 1",
+   "parameters": {
+    "mesh_vertices": 1417,
+    "mesh_triangles": 2660,
+    "triangles_w_zero": 2012,
+    "lossy_passive_triangles": 288,
+    "active_triangles": 360,
+    "cells": 360,
+    "taylor_centres": 79,
+    "p": 12,
+    "N": 1027,
+    "theta_max": 0.368973,
+    "nref": 1,
+    "fine_triangles": 10640,
+    "corrector_interior_nodes": 20937,
+    "eta": "2^-15",
+    "passive_constant_max_w_lossy": 0.637643643854,
+    "c_min": 0.06335636
+   },
+   "lambda_1": 0.999656046,
+   "eps": 2.059e-05,
+   "Lambda_up_plus_eps": 0.999683485,
+   "log": "v2_rect.log",
+   "script": "lbb_polygon_certify.py rev2",
+   "data_file": "rect_r002.npz",
+   "data_sha256": "33e856c52df94c6f22839f67d6779225c10db4326a0fd6cd04fc320729cb1d1f",
+   "compute_target": "ssh:server-A",
+   "processes": 12,
+   "beta_sq_lower": "299/2000",
+   "beta_lower_rounded_down": 0.386652,
+   "margin": 0.000316515,
+   "wall_time_s": 430,
+   "wall_time_note": "this kappa0 only (the kappa0-independent geometry stage is shared with the other kappa0 of the same run; total wall time of the run 867 s)",
+   "peak_memory_GB": 9.0,
+   "rerun": {
+    "log": "rr_rect_n1.log",
+    "script": "lbb_polygon_certify.py rev3.1",
+    "wall_time_s": 414,
+    "processes": 8,
+    "lambda_1": 0.999656046,
+    "Lambda_up_plus_eps": 0.999683434,
+    "note": "rerun of the same statement with the final script revision (also CERTIFIED); lambda_1 identical to 9 decimals; Lambda_up + eps may differ in the 8th decimal because the floating-point proposal F depends on the BLAS thread count; wall time and memory of this rerun"
+   },
+   "also_certified_by": [
+    {
+     "log": "cert_rect.log",
+     "script": "lbb_polygon_certify.py rev1",
+     "lambda_1": 0.999656046,
+     "Lambda_up_plus_eps": 0.999683485
+    }
+   ],
+   "id": "R2:rect_r002:nref1:701/1000",
+   "weight": "scalar"
+  }
+ ]
+}

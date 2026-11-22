@@ -1,0 +1,5 @@
+#!/bin/bash
+cd $SERVER_A_ROOT/lean-projects/lbbfull
+export PATH=$HOME/.elan/bin:$PATH
+( ( /usr/bin/time -v taskset -c 0-7 nice -n 10 lake build LbbFull.MeshGeneral 2>&1 | grep -v '^trace' | grep -v 'Note:\|Hint:\|linter\|deprecated\|̵'  | tail -300 ) 2>&1 | grep -v 'Page\|Swap\|Socket\|Signal\|File sys\|context\|Average\|Exit\|Minor\|Major\|Percent\|User time\|System time\|Command' ) > g3.out 2>&1
+echo __DONE__ >> g3.out

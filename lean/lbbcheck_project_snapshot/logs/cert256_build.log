@@ -1,0 +1,47 @@
+⚠ [8964/8966] Replayed Lbbcheck.Checker
+warning: Lbbcheck/Checker.lean:294:30: This simp argument is unused:
+  hlamdef
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hδdef, rDelta, htdef, hqQdef, hqEdef, hf2def, rEps]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Lbbcheck/Checker.lean:294:62: This simp argument is unused:
+  hf2def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hδdef, rDelta, hlamdef, htdef, hqQdef, hqEdef, rEps]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [8965/8966] Built Lbbcheck.CertSqf256Eval (171s)
+info: Lbbcheck/CertSqf256Eval.lean:24:0: 'sqf256Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256Ok_true._native.native_decide.ax_1_1]
+ℹ [8966/8966] Built Lbbcheck.CertSqf256 (3.6s)
+info: Lbbcheck/CertSqf256.lean:31:0: 'Lbb.final_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/CertSqf256.lean:32:0: 'LbbCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lbbcheck/CertSqf256.lean:33:0: 'sqf256Ok_true' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256Ok_true._native.native_decide.ax_1_1]
+info: Lbbcheck/CertSqf256.lean:34:0: 'sqf256_final' depends on axioms: [propext, Classical.choice, Quot.sound, sqf256Ok_true._native.native_decide.ax_1_1]
+Build completed successfully (8966 jobs).
+	Command being timed: "taskset -c 0-15 lake build Lbbcheck.CertSqf256"
+	User time (seconds): 2186.18
+	System time (seconds): 6.98
+	Percent of CPU this job got: 1199%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:02.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7043392
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 468321
+	Voluntary context switches: 82355
+	Involuntary context switches: 713482
+	Swaps: 0
+	File system inputs: 192
+	File system outputs: 284856
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+EXIT 0

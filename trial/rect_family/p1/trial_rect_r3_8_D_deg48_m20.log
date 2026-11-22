@@ -1,0 +1,24 @@
+TRIAL rect_r3_8: deg 48, Laurent terms 0, corner exponents -1 + n/20, n in [1, 2, 3, 4, 6, 8, 10, 12, 14, 16, 18]; dimension 92 (numerical rank 91); kappa (float, orthonormal basis) 0.8048676745; from the stored raw coefficients 0.8048676745; max |coefficient| 4.135e+03
+	Command being timed: "$SERVER_B_ROOT/lbbrect/env/bin/python lbb2d_certify_lower.py trial --domain rect_r3_8 --deg 48 --M 20 --n 1,2,3,4,6,8,10,12,14,16,18 --out p1/trial_rect_r3_8_D_deg48_m20.json"
+	User time (seconds): 54.16
+	System time (seconds): 7.40
+	Percent of CPU this job got: 168%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:36.52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3977984
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1443277
+	Voluntary context switches: 1125
+	Involuntary context switches: 98
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

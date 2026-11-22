@@ -1,0 +1,1 @@
+TRIAL square_hole: deg 24, Laurent terms 24, corner exponents -1 + n/20, n in [1, 2, 3, 4, 6, 8, 10, 12, 14, 16, 18]; dimension 136 (numerical rank 136); kappa (float, orthonormal basis) 0.9520862428; from the stored raw coefficients 0.9520862428; max |coefficient| 4.369e+02

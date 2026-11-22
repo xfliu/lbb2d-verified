@@ -1,0 +1,2 @@
+991f6b15c46bffae15fe49facdbbd4de6c144cae0d95583ab7f80d9db938f3e9  sqf_n256.npz
+2cefdc3a9c39214cdbaa5312525bbe4796695566974966b49beb338d0c1fb925  ../verifier/lbb_polygon_certify.py

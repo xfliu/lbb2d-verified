@@ -1,0 +1,19 @@
+CERTIFY square_hole (square (-1,1)^2 minus the closed square [-1/2,1/2]^2); precision 256 bits; polynomial degree 12; Laurent terms 12; corner exponents -1 + n/20, n in [1, 2, 4, 6, 10, 14, 18]; 80 coefficients
+  geometry: outer loop convex and counter-clockwise, hole convex, clockwise and strictly inside (certified)
+  branch cuts: certified outside the closed domain (except for the corner itself) for all corners; centre of the Laurent terms certified strictly inside the hole
+  corner 0: two half edges integrated, 4122 integrand evaluations, 2.7 s; radii 2.07e-31
+  corner 1: two half edges integrated, 4122 integrand evaluations, 2.5 s; radii 2.50e-31
+  corner 2: two half edges integrated, 4122 integrand evaluations, 2.5 s; radii 2.49e-31
+  corner 3: two half edges integrated, 4122 integrand evaluations, 2.7 s; radii 2.51e-31
+  corner 4: two half edges integrated, 3470 integrand evaluations, 2.1 s; radii 6.78e-28
+  corner 5: two half edges integrated, 3470 integrand evaluations, 2.4 s; radii 6.70e-28
+  corner 6: two half edges integrated, 3470 integrand evaluations, 2.3 s; radii 6.78e-28
+  corner 7: two half edges integrated, 3470 integrand evaluations, 2.2 s; radii 6.70e-28
+  area                  3.000000000000000000000000000000000000000000000000000000000000000000000000000
+  I1 = int g dA         [2.8076426858936107e-10 +/- 5.12e-27] + [-8.2030793016799675e-10 +/- 3.77e-27]j   (integrated; no closed form with holes)
+  I2 = int g^2 dA       [0.9520826996309783257998933442 +/- 5.70e-29] + [4.0471101872184e-15 +/- 6.60e-29]j
+  N  = int |g|^2 dA     [0.999999999999993507325614850782 +/- 1.07e-31]   (imaginary part encloses 0, radius 6.2e-32)
+  floating-point values of the same integrals (quadrature, not part of the proof): I1 [2.807643604924762e-10, -8.20307886047846e-10], I2 [0.9520826996309756, 4.050868154640858e-15], N 0.9999999999999907
+  quotient enclosure    [0.9520826996309845077994461661 +/- 7.55e-29]
+  CERTIFIED  kappa >= 0.952082699627   (exact rational 952082699627/1000000000000);   beta^2 <= 0.023958650187;   beta <= 0.154785820367
+  total time 19.4 s, 30368 integrand evaluations

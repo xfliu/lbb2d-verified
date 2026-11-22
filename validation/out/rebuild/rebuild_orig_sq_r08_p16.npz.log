@@ -1,0 +1,3 @@
+  multiplier: 1184 triangles, 153 free nodes, kb=0.637644, per-corner [0.637644 0.637644 0.637644 0.637644], active 256, max|w| active 9.000, PZ(w!=0) area 2.268e-02
+written ../validation/out/rebuild/rebuild_orig_sq_r08_p16.npz {'domain': 'square', 'n_tri': 1184, 'n_active': 256, 'n_cells': 568, 'n_centres': 97, 'N': 1649, 'theta_max': 0.49814910201390356, 'kb_float': 0.6376436571251571, 'nsplit': 2}
+exit 0

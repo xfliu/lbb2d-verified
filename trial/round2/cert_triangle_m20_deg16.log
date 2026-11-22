@@ -1,0 +1,14 @@
+CERTIFY triangle (equilateral triangle with vertices -1, 1, i*sqrt(3)); precision 256 bits; polynomial degree 16; corner exponents -1 + n/20, n in [1, 2, 3, 4, 6, 8, 10, 12, 14, 16, 18]; 49 coefficients
+  branch cuts: certified outside the closed polygon for all corners
+  corner 0: two half edges integrated, 2120 integrand evaluations, 0.6 s; radii 5.84e-22
+  corner 1: two half edges integrated, 2120 integrand evaluations, 0.6 s; radii 5.84e-22
+  corner 2: two half edges integrated, 2446 integrand evaluations, 0.8 s; radii 2.32e-22
+  area                  [1.732050807568877293527446341505872366942805253810380628055806979451933016909 +/- 2.20e-76]
+  I1 = int g dA         [-0.0001641117745337299403055899135614949054558767504599720695167395148 +/- 4.97e-68] + [-18.8092527349278384173870785934494133903132255007386269185574941777546 +/- 3.54e-68]j
+     (integrated)       [-0.000164111774533729940305590 +/- 6.65e-28] + [-18.80925273492783841738707859 +/- 4.03e-27]j
+  I2 = int g^2 dA       [-203.432717330276278037809556548 +/- 5.77e-28] + [0.003564352542893280722432871 +/- 3.36e-28]j
+  N  = int |g|^2 dA     [205.259590381161609862989 +/- 8.42e-22]   (imaginary part encloses 0, radius 6.2e-22)
+  floating-point values of the same integrals (quadrature, not part of the proof): I1 [-0.0001641117767726534, -18.80925273492787], I2 [-203.43271733029366, 0.0035643525915224072], N 205.2595903811425
+  quotient enclosure    [0.826873019727089073244 +/- 6.36e-22]
+  CERTIFIED  kappa >= 0.826873019724   (exact rational 206718254931/250000000000);   beta^2 <= 0.086563490138;   beta <= 0.294216740071
+  total time 2.0 s, 6686 integrand evaluations

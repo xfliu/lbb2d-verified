@@ -1,0 +1,5 @@
+trial space: 140 functions (25 numerically independent)
+(i)   max over trial f of  l(f)^* R_up^-1 l(f) / ||f||_c^2 = 0.999809   (must be <= 1)
+(ii)  lower bound for sup sum_active Re(w ∫ f^2)/||f||_c^2 = 0.859948   (certified upper bound Lambda_up = 0.998322)
+(iii) lower bound for kappa from the trial space          = 0.559072   (kappa0 = 0.656500)
+-> CONSISTENT

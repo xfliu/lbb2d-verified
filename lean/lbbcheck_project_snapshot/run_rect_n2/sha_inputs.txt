@@ -1,0 +1,2 @@
+33e856c52df94c6f22839f67d6779225c10db4326a0fd6cd04fc320729cb1d1f  rect_r002.npz
+cbe4b5afd3ee3f21102b264de2648e495cf157e4c371f23c202800b17dc21b2f  ../verifier/lbb_polygon_certify.py

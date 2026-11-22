@@ -1,0 +1,24 @@
+LAMBDA1 hole s=16 nt=1536 ne=2400 : lambda1 >= 34.7431775624  (interval [34.7432, 34.7432]_com, Ch=[0.0167319, 0.0167319]_com) [31.9 s]
+	Command being timed: "julia --project=$HOME/Workspace/Julia_LIB/Lib/VFEM.jl -t 4 ../vfem_lambda1.jl hole 16"
+	User time (seconds): 63.31
+	System time (seconds): 3.83
+	Percent of CPU this job got: 185%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:36.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1802156
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2351083
+	Voluntary context switches: 950
+	Involuntary context switches: 274
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 120
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

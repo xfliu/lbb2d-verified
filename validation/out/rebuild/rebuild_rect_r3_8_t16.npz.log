@@ -1,0 +1,3 @@
+  multiplier: 2790 triangles, 205 free nodes, kb=0.637644, per-corner [0.637644 0.637644 0.637644 0.637644], active 376, max|w| active 8.813, PZ(w!=0) area 4.409e-06
+written ../validation/out/rebuild/rebuild_rect_r3_8_t16.npz {'domain': 'rect_r3_8', 'n_tri': 2790, 'n_active': 376, 'n_cells': 376, 'n_centres': 83, 'N': 1079, 'theta_max': 0.39523734928630705, 'kb_float': 0.6376436454452467, 'nsplit': 0, 'max_w_active': 8.81348486844953}
+exit 0

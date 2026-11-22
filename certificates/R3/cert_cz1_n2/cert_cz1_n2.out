@@ -1,0 +1,39 @@
+=== lbb_polygon_certify: data = cz1.npz (sha256 6b886f124eefe53bc3be5a4ac1095063a68f4211faf1544ade000088b8d5314b)
+python-flint 0.9.0, numpy 2.4.6, python 3.11.18; ball precision: 384 bits;  processes: 8
+[A] boundary: 1 simple closed polygon(s) (1 outer, 0 hole(s)), 4 sides, verified simple and disjoint; mesh: 229 vertices, 396 triangles tile the closure of Omega exactly (area*2^(2K+1) = 2251799813685248)
+[A] multiplier: w_T = 0 exactly on 116 triangles; lossy passive: 16; active: 264 (split into 648 cells, max refinement level 2)
+[A] max |w_T| over lossy passive triangles <= 0.865722498245 ;  max |w_T| over active <= 2.780384
+[A] Taylor centres: 179 (each disk D(a,R_a) verified inside the polygon), degree p = 12, functionals N = 2327, theta_max = 0.589160
+[B] corrector space: continuous P2 on 6336 fine triangles (nref = 2), 12913 nodes (12433 interior); grid 2^-27
+[B] representer integrals: 26672 (triangle,disk) pairs inside (exact integers), 29482 rim candidates (ball arithmetic)  [8 s]
+[D1] moment tables: 1581 overlapping centre pairs, 1935 (lossy triangle, pair) pieces  [4 s]
+[E0] cell forms S, G for 648 cells  [7 s]
+--- kappa0 = 433/500 = 0.8660000000
+[A] c_min = kappa0 - max|w_T|(lossy) = 2.775018e-04
+[D1] representer-representer blocks  [3 s]
+[C] oracle (floating point, NOT on the proof path): P2 correctors computed; float prediction lambda(eta) + eps(eta): 2^-4: 1.09301, 2^-6: 2.17968, 2^-8: 6.66423, 2^-10: 24.63648, 2^-12: 96.53398, 2^-14: 384.12609, 2^-16: 1534.49508, 2^-18: 6135.97117, 2^-20: 24541.87555  [106 s]
+[C] eta = 2^-4 ;  eps (exact rational) <= 3.978734e-01 ;  float prediction of lambda_1: 0.695134761  -> predicted total 1.093008162
+[C] correctors chi_alpha = sum_j (Xr+i Xi)[j,alpha] 2^-sx[alpha] phi_j (P2 nodal basis): integer arrays (12913, 2327), sha256 = 0ebc96063dfdd5fe3fd6c5ca8b16483a3eb0f0e1e60bae28bd659b2d9bf6d9e0
+[D2] corrector-corrector Gram (exact integer arithmetic, weights rounded UP)  [320 s]
+[D3] representer-corrector cross terms; tiling identities (zeroth and first moments) verified for all 179 disks and degrees  [125 s]
+[D5] R_up assembled: N = 2327, diag in [5.000e-01, 1.998e+00], max entry radius 2.85e-85, hermitian defect of midpoints 1.44e-108  [64 s]
+[E2] q = ||S||+||H|| <= 1.6267e+00 ; R_up <= F F^* + delta I, delta <= 6.4450e-13 ; ||F||_F <= 5.0413e+01 ; eig(R_mid) in [5.848e-05, 2.681e+01]  [152 s]
+[E3] lambda_1 >= lambda_max(M) certified by Gershgorin after congruence:  lambda_1 = 0.695134761   (float eig: 0.695134761)  [2238 s]
+[F] sup Q <= Lambda_up = max(lambda_1, delta q) + sqrt(delta) q ||F|| <= 0.695200595 ;  eps <= 3.979e-01 ;  Lambda_up + eps <= 1.093073996
+RESULT: NOT CERTIFIED at kappa0 = 433/500 (Lambda_up + eps is not certified < 1); no statement about kappa is made.
+    wall time for this kappa0: 3009 s
+--- kappa0 = 1733/2000 = 0.8665000000
+[A] c_min = kappa0 - max|w_T|(lossy) = 7.775018e-04
+[D1] representer-representer blocks  [5 s]
+[C] oracle (floating point, NOT on the proof path): P2 correctors computed; float prediction lambda(eta) + eps(eta): 2^-4: 0.79509, 2^-6: 1.16387, 2^-8: 2.75967, 2^-10: 9.17303, 2^-12: 34.83400, 2^-14: 137.47976, 2^-16: 548.06327, 2^-18: 2190.39742, 2^-20: 8759.73407  [63 s]
+[C] eta = 2^-4 ;  eps (exact rational) <= 1.420068e-01 ;  float prediction of lambda_1: 0.653083425  -> predicted total 0.795090264
+[C] correctors chi_alpha = sum_j (Xr+i Xi)[j,alpha] 2^-sx[alpha] phi_j (P2 nodal basis): integer arrays (12913, 2327), sha256 = 9130769b429f6d22654ba6efc9707a9adb7f1e70e0e2f2a8610709f31684a0ac
+[D2] corrector-corrector Gram (exact integer arithmetic, weights rounded UP)  [256 s]
+[D3] representer-corrector cross terms; tiling identities (zeroth and first moments) verified for all 179 disks and degrees  [120 s]
+[D5] R_up assembled: N = 2327, diag in [5.001e-01, 1.999e+00], max entry radius 2.03e-85, hermitian defect of midpoints 1.50e-108  [55 s]
+[E2] q = ||S||+||H|| <= 4.7320e-01 ; R_up <= F F^* + delta I, delta <= 5.0331e-13 ; ||F||_F <= 5.0147e+01 ; eig(R_mid) in [5.844e-05, 2.681e+01]  [136 s]
+[E3] lambda_1 >= lambda_max(M) certified by Gershgorin after congruence:  lambda_1 = 0.653083425   (float eig: 0.653083425)  [2912 s]
+[F] sup Q <= Lambda_up = max(lambda_1, delta q) + sqrt(delta) q ||F|| <= 0.653100260 ;  eps <= 1.420e-01 ;  Lambda_up + eps <= 0.795107099
+RESULT: CERTIFIED   kappa <= kappa0 = 1733/2000 = 0.866500 ;   beta^2 >= (1-kappa0)/2 = 267/4000 = 0.066750 ;   beta >= 0.258360
+    wall time for this kappa0: 3548 s
+total wall time 6653 s ;  peak memory 58.1 GB (parent + worker processes, sum of proportional set sizes, sampled every 3 s)

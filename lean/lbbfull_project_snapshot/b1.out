@@ -1,0 +1,59 @@
+✔ [8959/8974] Built LbbCommon.Crit (1.8s)
+✔ [8960/8974] Built LbbReliab.Crit (1.7s)
+✔ [8961/8974] Built LbbReliab.Pointwise (7.1s)
+⚠ [8962/8974] Built LbbReliab.Bergman.Disk (7.5s)
+
+
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+
+✔ [8963/8974] Built LbbReliab.FinDim (5.2s)
+✔ [8964/8974] Built LbbReliab.Realify (5.6s)
+✔ [8965/8974] Built LbbReliab.Bergman.IBP (8.8s)
+✔ [8966/8974] Built LbbReliab.L2 (4.4s)
+✔ [8967/8974] Built LbbReliab.Abstract (3.9s)
+✔ [8968/8974] Built LbbReliab.Bergman.Taylor (4.7s)
+⚠ [8969/8974] Built LbbReliab.Bergman.IBPGeneral (5.7s)
+
+
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+
+
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+✔ [8970/8974] Built LbbReliab.Cells (4.3s)
+✔ [8971/8974] Built LbbReliab.Bergman.DiskRep (5.1s)
+✔ [8972/8974] Built LbbReliab.Main (5.2s)
+⚠ [8973/8974] Built LbbReliab.Bergman.Assemble (7.1s)
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+✔ [8974/8974] Built LbbFull.Bridge (4.6s)
+Build completed successfully (8974 jobs).
+BUILD_EXIT 0
+__DONE__

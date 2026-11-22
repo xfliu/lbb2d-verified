@@ -1,0 +1,2999 @@
+{
+ "description": "Rectangle family R_r = (0,1)x(0,r) (computed on similar copies (0,2)x(0,2r) or (-1,1)x(-r,r); kappa and beta are similarity invariant) and the square (-1,1)^2 = R_1 with 512 fan sectors. kappa = sup |int f^2|/int|f|^2 over A^2_0, beta^2 = (1-kappa)/2. Upper bounds kappa <= kappa0 from lbb_polygon_certify.py rev4 --weight matrix (every entry of 'certified' ended with RESULT: CERTIFIED); lower bounds from Arb-enclosed Rayleigh quotients of explicit trial functions (lbb2d_certify_lower.py certify), or kappa >= 2/pi (essential spectrum).",
+ "assumptions": "As certified_results.json: pen-and-paper steps of the method, beta^2 = (1-kappa)/2 (Costabel-Dauge) and the matrix-weight derivation (M1)-(M7) are taken as given; software stack (CPython 3.11.18, FLINT/Arb via python-flint 0.9.0, numpy 2.4.6) trusted. Lower bound kappa >= kappa_ess = 2/pi for polygons with a right angle (essential spectrum, Costabel-Crouzeix-Dauge-Lafranche 2015) taken from the literature. Isolation: kappa > kappa_ess implies that beta^2 = (1-kappa)/2 lies strictly below the essential spectrum, hence is an isolated eigenvalue of finite multiplicity of the Cosserat operator.",
+ "conventions": {
+  "kappa0": "exact rational",
+  "beta_lower_rounded_down": "floor(10^6 sqrt((1-kappa0)/2))/10^6 in integer arithmetic",
+  "kappa_lower": "trial bound rounded down to 12 decimals (exact rational in kappa_lower_trial_exact), or floor(10^12*2/pi)/10^12 = 0.636619772367 using pi < 3.14159265358980",
+  "beta_upper_rounded_up": "smallest b/10^12 with b^2/10^24 >= (1-kappa_lower)/2 (integer arithmetic)",
+  "isolation_test": "kappa_lower_trial > 2/3.14159265358979 > 2/pi (exact rational comparison)",
+  "wall_time_s": "wall-clock seconds on ssh:server-B (224-core host shared with other users, load 20-170; several of my jobs ran concurrently), indicative",
+  "peak_memory_GB": "certifier MemWatch: sum of proportional set sizes of parent + workers, sampled every 3 s",
+  "decimal_renderings": "lambda_1, eps, Lambda_up_plus_eps, c_min, theta_max, passive constant: decimal renderings printed by the verifier; the decision Lambda_up + eps < 1 is made on the ball"
+ },
+ "summary_by_r": [
+  {
+   "r": "1/4",
+   "kappa_lower": "0.904564387222",
+   "kappa_lower_source": "enclosed trial function",
+   "kappa_lower_trial": "0.904564387222",
+   "kappa_upper": "9047/10000",
+   "kappa_upper_float": 0.9047,
+   "kappa_upper_nref": 2,
+   "kappa_upper_id": "R5:rect_r1_4_t16:nref2:9047/10000:matrix",
+   "kappa_upper_nref2": "9047/10000",
+   "kappa_upper_nref2_id": "R5:rect_r1_4_t16:nref2:9047/10000:matrix",
+   "beta_lower_rounded_down": 0.218288,
+   "beta_lower_nref2_rounded_down": 0.218288,
+   "beta_upper_rounded_up": "0.218444057802",
+   "isolated_eigenvalue_below_essential_spectrum_proven": true,
+   "wall_time_s": 4515,
+   "peak_memory_GB": 15.1,
+   "host": "ssh:server-B",
+   "gap_kappa": 0.000135612778
+  },
+  {
+   "r": "3/8",
+   "kappa_lower": "0.804867674457",
+   "kappa_lower_source": "enclosed trial function",
+   "kappa_lower_trial": "0.804867674457",
+   "kappa_upper": "161/200",
+   "kappa_upper_float": 0.805,
+   "kappa_upper_nref": 2,
+   "kappa_upper_id": "R5:rect_r3_8_t16:nref2:161/200:matrix",
+   "kappa_upper_nref2": "161/200",
+   "kappa_upper_nref2_id": "R5:rect_r3_8_t16:nref2:161/200:matrix",
+   "beta_lower_rounded_down": 0.312249,
+   "beta_lower_nref2_rounded_down": 0.312249,
+   "beta_upper_rounded_up": "0.312355827178",
+   "isolated_eigenvalue_below_essential_spectrum_proven": true,
+   "wall_time_s": 3460,
+   "peak_memory_GB": 16.6,
+   "host": "ssh:server-B",
+   "gap_kappa": 0.000132325543
+  },
+  {
+   "r": "1/2",
+   "kappa_lower": "0.700056156290",
+   "kappa_lower_source": "enclosed trial function",
+   "kappa_lower_trial": "0.700056156290",
+   "kappa_upper": "17503/25000",
+   "kappa_upper_float": 0.70012,
+   "kappa_upper_nref": 3,
+   "kappa_upper_id": "R5:rectc_r1_2_t16:nref3:17503/25000:matrix",
+   "kappa_upper_nref2": "3501/5000",
+   "kappa_upper_nref2_id": "R5:rect_r1_2_t16:nref2:3501/5000:matrix",
+   "beta_lower_rounded_down": 0.38722,
+   "beta_lower_nref2_rounded_down": 0.387169,
+   "beta_upper_rounded_up": "0.387262084195",
+   "isolated_eigenvalue_below_essential_spectrum_proven": true,
+   "wall_time_s": 5034,
+   "peak_memory_GB": 36.9,
+   "host": "ssh:server-B",
+   "gap_kappa": 6.384371e-05
+  },
+  {
+   "r": "9/16",
+   "kappa_lower": "0.657887461604",
+   "kappa_lower_source": "enclosed trial function",
+   "kappa_lower_trial": "0.657887461604",
+   "kappa_upper": "6581/10000",
+   "kappa_upper_float": 0.6581,
+   "kappa_upper_nref": 3,
+   "kappa_upper_id": "R5:rectc_r9_16_t16:nref3:6581/10000:matrix",
+   "kappa_upper_nref2": "6583/10000",
+   "kappa_upper_nref2_id": "R5:rect_r9_16_t16:nref2:6583/10000:matrix",
+   "beta_lower_rounded_down": 0.413461,
+   "beta_lower_nref2_rounded_down": 0.41334,
+   "beta_upper_rounded_up": "0.413589493578",
+   "isolated_eigenvalue_below_essential_spectrum_proven": true,
+   "wall_time_s": 5034,
+   "peak_memory_GB": 36.3,
+   "host": "ssh:server-B",
+   "gap_kappa": 0.000212538396
+  },
+  {
+   "r": "5/8",
+   "kappa_lower": "0.636712977439",
+   "kappa_lower_source": "enclosed trial function",
+   "kappa_lower_trial": "0.636712977439",
+   "kappa_upper": "3191/5000",
+   "kappa_upper_float": 0.6382,
+   "kappa_upper_nref": 2,
+   "kappa_upper_id": "R5:rect_r5_8_t64:nref2:3191/5000:matrix",
+   "kappa_upper_nref2": "3191/5000",
+   "kappa_upper_nref2_id": "R5:rect_r5_8_t64:nref2:3191/5000:matrix",
+   "beta_lower_rounded_down": 0.425323,
+   "beta_lower_nref2_rounded_down": 0.425323,
+   "beta_upper_rounded_up": "0.426196564136",
+   "isolated_eigenvalue_below_essential_spectrum_proven": true,
+   "wall_time_s": 5587,
+   "peak_memory_GB": 36.0,
+   "host": "ssh:server-B",
+   "gap_kappa": 0.001487022561
+  },
+  {
+   "r": "3/4",
+   "kappa_lower": "0.636619772367",
+   "kappa_lower_source": "essential spectrum, kappa >= kappa_ess = 2/pi (CCDL; literature), rounded down",
+   "kappa_lower_trial": "0.636618607375",
+   "kappa_upper": "3979/6250",
+   "kappa_upper_float": 0.63664,
+   "kappa_upper_nref": 2,
+   "kappa_upper_id": "R5:rect_r3_4_n512:nref2:3979/6250:matrix",
+   "kappa_upper_nref2": "3979/6250",
+   "kappa_upper_nref2_id": "R5:rect_r3_4_n512:nref2:3979/6250:matrix",
+   "beta_lower_rounded_down": 0.426239,
+   "beta_lower_nref2_rounded_down": 0.426239,
+   "beta_upper_rounded_up": "0.426251233215",
+   "isolated_eigenvalue_below_essential_spectrum_proven": false,
+   "wall_time_s": 4482,
+   "peak_memory_GB": 42.0,
+   "host": "ssh:server-B",
+   "gap_kappa": 2.0227633e-05
+  },
+  {
+   "r": "7/8",
+   "kappa_lower": "0.636619772367",
+   "kappa_lower_source": "essential spectrum, kappa >= kappa_ess = 2/pi (CCDL; literature), rounded down",
+   "kappa_lower_trial": "0.636618609706",
+   "kappa_upper": "127327/200000",
+   "kappa_upper_float": 0.636635,
+   "kappa_upper_nref": 2,
+   "kappa_upper_id": "R5:rect_r7_8_n512:nref2:127327/200000:matrix",
+   "kappa_upper_nref2": "127327/200000",
+   "kappa_upper_nref2_id": "R5:rect_r7_8_n512:nref2:127327/200000:matrix",
+   "beta_lower_rounded_down": 0.426242,
+   "beta_lower_nref2_rounded_down": 0.426242,
+   "beta_upper_rounded_up": "0.426251233215",
+   "isolated_eigenvalue_below_essential_spectrum_proven": false,
+   "wall_time_s": 4817,
+   "peak_memory_GB": 43.1,
+   "host": "ssh:server-B",
+   "gap_kappa": 1.5227633e-05
+  },
+  {
+   "r": "1",
+   "kappa_lower": "0.636619772367",
+   "kappa_lower_source": "essential spectrum, kappa >= kappa_ess = 2/pi (CCDL; literature), rounded down",
+   "kappa_lower_trial": "0.636618609939",
+   "kappa_upper": "63663/100000",
+   "kappa_upper_float": 0.63663,
+   "kappa_upper_nref": 2,
+   "kappa_upper_id": "R5:sqf_n512:nref2:63663/100000:matrix",
+   "kappa_upper_nref2": "63663/100000",
+   "kappa_upper_nref2_id": "R5:sqf_n512:nref2:63663/100000:matrix",
+   "beta_lower_rounded_down": 0.426245,
+   "beta_lower_nref2_rounded_down": 0.426245,
+   "beta_upper_rounded_up": "0.426251233215",
+   "isolated_eigenvalue_below_essential_spectrum_proven": false,
+   "wall_time_s": 7520,
+   "peak_memory_GB": 40.0,
+   "host": "ssh:server-B",
+   "gap_kappa": 1.0227633e-05
+  }
+ ],
+ "square_512": {
+  "statement": "kappa((-1,1)^2) <= 63663/100000 = 0.63663, beta >= 0.426245 (rounded down); kappa >= 2/pi (essential spectrum), so 0.426245 <= beta <= 0.426251233215 (sqrt(1/2-1/pi) rounded up)",
+  "id": "R5:sqf_n512:nref2:63663/100000:matrix",
+  "certified_fan_floor_passive_constant": 0.636620860811,
+  "fan_floor_minus_2_over_pi": 1.0884434186175795e-06,
+  "nref3": "not feasible with the unchanged certifier: the floating-point oracle (scipy SuperLU) aborted with \"Not enough memory to perform factorization\" (32-bit fill index limit) on 3147137 P2 nodes after 38 min (peak RSS 85.6 GB); no statement"
+ },
+ "certified": [
+  {
+   "round": 5,
+   "weight": "matrix",
+   "domain": "rectangle R_r, r = 1/4: (0,2) x (0,1/2)",
+   "r": "1/4",
+   "boundary_polygons": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      "1/2"
+     ],
+     [
+      0,
+      "1/2"
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "fine-fan (three free rings, four passive rings)",
+   "design": "corner fans with 64 sectors per right angle, rmin 0.2, nfree 3, npass 4, hc_rel 0.3 (builder version 2); theta_max 0.4",
+   "kappa0": "1131/1250",
+   "kappa0_float": 0.9048,
+   "corrector_space": "continuous P2, nref = 2, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 1703,
+    "mesh_triangles": 3316,
+    "triangles_w_zero": 1396,
+    "lossy_passive_triangles": 1744,
+    "active_triangles": 176,
+    "cells": 176,
+    "taylor_centres": 42,
+    "p": 12,
+    "N": 546,
+    "theta_max": 0.3946,
+    "fine_triangles": 53056,
+    "nref": 2,
+    "corrector_interior_nodes": 105761,
+    "passive_constant_max_w_lossy": 0.636683759387,
+    "real_functionals_2N": 1092,
+    "eta": "2^-14",
+    "c_min": 0.2681162
+   },
+   "lambda_1": 0.999836833,
+   "eps": 3.734523e-05,
+   "Lambda_up_plus_eps": 0.999878132,
+   "log": "cert_rect_r1_4_n64_nref2.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix), unchanged (sha256 f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b)",
+   "data_file": "rect_r1_4_n64.npz",
+   "data_sha256": "1dbe8979c33bad6033dc481b3bb49b1d31aa21c8e83c698f192805fa6538268b",
+   "data_builder_options": "--domain rect_r1_4 --nsec 64 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12",
+   "data_builder_sha256": "4bb25b86ee3af465054b9b46e43d8aca44056d6618f2e31370e7df1de6bf0684",
+   "compute_target": "ssh:server-B",
+   "processes": 6,
+   "beta_sq_lower": "119/2500",
+   "beta_lower_rounded_down": 0.218174,
+   "margin": 0.000121868,
+   "wall_time_s": 3554,
+   "wall_time_note": "this kappa0 only (kappa0-independent stages shared; total wall time of the run 6407 s)",
+   "peak_memory_GB": 11.3,
+   "id": "R5:rect_r1_4_n64:nref2:1131/1250:matrix",
+   "data_path_on_host": "~/App/lbbrect/work/p1/rect_r1_4_n64.npz",
+   "data_sha256_matches_file": true,
+   "max_rss_single_process_GB_time_v": 10.2
+  },
+  {
+   "round": 5,
+   "weight": "matrix",
+   "domain": "rectangle R_r, r = 1/4: (0,2) x (0,1/2)",
+   "r": "1/4",
+   "boundary_polygons": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      "1/2"
+     ],
+     [
+      0,
+      "1/2"
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "fine-fan (three free rings, four passive rings)",
+   "design": "corner fans with 64 sectors per right angle, rmin 0.2, nfree 3, npass 4, hc_rel 0.3 (builder version 2); theta_max 0.4",
+   "kappa0": "181/200",
+   "kappa0_float": 0.905,
+   "corrector_space": "continuous P2, nref = 2, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 1703,
+    "mesh_triangles": 3316,
+    "triangles_w_zero": 1396,
+    "lossy_passive_triangles": 1744,
+    "active_triangles": 176,
+    "cells": 176,
+    "taylor_centres": 42,
+    "p": 12,
+    "N": 546,
+    "theta_max": 0.3946,
+    "fine_triangles": 53056,
+    "nref": 2,
+    "corrector_interior_nodes": 105761,
+    "passive_constant_max_w_lossy": 0.636683759387,
+    "real_functionals_2N": 1092,
+    "eta": "2^-14",
+    "c_min": 0.2683162
+   },
+   "lambda_1": 0.99961042,
+   "eps": 3.731739e-05,
+   "Lambda_up_plus_eps": 0.999651744,
+   "log": "cert_rect_r1_4_n64_nref2.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix), unchanged (sha256 f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b)",
+   "data_file": "rect_r1_4_n64.npz",
+   "data_sha256": "1dbe8979c33bad6033dc481b3bb49b1d31aa21c8e83c698f192805fa6538268b",
+   "data_builder_options": "--domain rect_r1_4 --nsec 64 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12",
+   "data_builder_sha256": "4bb25b86ee3af465054b9b46e43d8aca44056d6618f2e31370e7df1de6bf0684",
+   "compute_target": "ssh:server-B",
+   "processes": 6,
+   "beta_sq_lower": "19/400",
+   "beta_lower_rounded_down": 0.217944,
+   "margin": 0.000348256,
+   "wall_time_s": 2640,
+   "wall_time_note": "this kappa0 only (kappa0-independent stages shared; total wall time of the run 6407 s)",
+   "peak_memory_GB": 11.3,
+   "id": "R5:rect_r1_4_n64:nref2:181/200:matrix",
+   "data_path_on_host": "~/App/lbbrect/work/p1/rect_r1_4_n64.npz",
+   "data_sha256_matches_file": true,
+   "max_rss_single_process_GB_time_v": 10.2
+  },
+  {
+   "round": 5,
+   "weight": "matrix",
+   "domain": "rectangle R_r, r = 3/8: (0,2) x (0,3/4)",
+   "r": "3/8",
+   "boundary_polygons": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      "3/4"
+     ],
+     [
+      0,
+      "3/4"
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "fine-fan (three free rings, four passive rings)",
+   "design": "corner fans with 64 sectors per right angle, rmin 0.2, nfree 3, npass 4, hc_rel 0.3 (builder version 2); theta_max 0.4",
+   "kappa0": "8051/10000",
+   "kappa0_float": 0.8051,
+   "corrector_space": "continuous P2, nref = 2, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 1645,
+    "mesh_triangles": 3218,
+    "triangles_w_zero": 1334,
+    "lossy_passive_triangles": 1744,
+    "active_triangles": 140,
+    "cells": 140,
+    "taylor_centres": 34,
+    "p": 12,
+    "N": 442,
+    "theta_max": 0.378161,
+    "fine_triangles": 51488,
+    "nref": 2,
+    "corrector_interior_nodes": 102697,
+    "passive_constant_max_w_lossy": 0.63668376242,
+    "real_functionals_2N": 884,
+    "eta": "2^-15",
+    "c_min": 0.1684162
+   },
+   "lambda_1": 0.99981322,
+   "eps": 3.774176e-05,
+   "Lambda_up_plus_eps": 0.999854617,
+   "log": "cert_rect_r3_8_n64_nref2.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix), unchanged (sha256 f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b)",
+   "data_file": "rect_r3_8_n64.npz",
+   "data_sha256": "ae289c3de29c97ebe9fa176331beeee74931a124af42220e9d3481f419f4f277",
+   "data_builder_options": "--domain rect_r3_8 --nsec 64 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12",
+   "data_builder_sha256": "4bb25b86ee3af465054b9b46e43d8aca44056d6618f2e31370e7df1de6bf0684",
+   "compute_target": "ssh:server-B",
+   "processes": 6,
+   "beta_sq_lower": "1949/20000",
+   "beta_lower_rounded_down": 0.312169,
+   "margin": 0.000145383,
+   "wall_time_s": 2449,
+   "wall_time_note": "this kappa0 only (kappa0-independent stages shared; total wall time of the run 4962 s)",
+   "peak_memory_GB": 8.9,
+   "id": "R5:rect_r3_8_n64:nref2:8051/10000:matrix",
+   "data_path_on_host": "~/App/lbbrect/work/p1/rect_r3_8_n64.npz",
+   "data_sha256_matches_file": true,
+   "max_rss_single_process_GB_time_v": 8.5
+  },
+  {
+   "round": 5,
+   "weight": "matrix",
+   "domain": "rectangle R_r, r = 3/8: (0,2) x (0,3/4)",
+   "r": "3/8",
+   "boundary_polygons": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      "3/4"
+     ],
+     [
+      0,
+      "3/4"
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "fine-fan (three free rings, four passive rings)",
+   "design": "corner fans with 64 sectors per right angle, rmin 0.2, nfree 3, npass 4, hc_rel 0.3 (builder version 2); theta_max 0.4",
+   "kappa0": "8053/10000",
+   "kappa0_float": 0.8053,
+   "corrector_space": "continuous P2, nref = 2, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 1645,
+    "mesh_triangles": 3218,
+    "triangles_w_zero": 1334,
+    "lossy_passive_triangles": 1744,
+    "active_triangles": 140,
+    "cells": 140,
+    "taylor_centres": 34,
+    "p": 12,
+    "N": 442,
+    "theta_max": 0.378161,
+    "fine_triangles": 51488,
+    "nref": 2,
+    "corrector_interior_nodes": 102697,
+    "passive_constant_max_w_lossy": 0.63668376242,
+    "real_functionals_2N": 884,
+    "eta": "2^-15",
+    "c_min": 0.1686162
+   },
+   "lambda_1": 0.99954967,
+   "eps": 3.7697e-05,
+   "Lambda_up_plus_eps": 0.999590999,
+   "log": "cert_rect_r3_8_n64_nref2.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix), unchanged (sha256 f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b)",
+   "data_file": "rect_r3_8_n64.npz",
+   "data_sha256": "ae289c3de29c97ebe9fa176331beeee74931a124af42220e9d3481f419f4f277",
+   "data_builder_options": "--domain rect_r3_8 --nsec 64 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12",
+   "data_builder_sha256": "4bb25b86ee3af465054b9b46e43d8aca44056d6618f2e31370e7df1de6bf0684",
+   "compute_target": "ssh:server-B",
+   "processes": 6,
+   "beta_sq_lower": "1947/20000",
+   "beta_lower_rounded_down": 0.312009,
+   "margin": 0.000409001,
+   "wall_time_s": 2292,
+   "wall_time_note": "this kappa0 only (kappa0-independent stages shared; total wall time of the run 4962 s)",
+   "peak_memory_GB": 8.9,
+   "id": "R5:rect_r3_8_n64:nref2:8053/10000:matrix",
+   "data_path_on_host": "~/App/lbbrect/work/p1/rect_r3_8_n64.npz",
+   "data_sha256_matches_file": true,
+   "max_rss_single_process_GB_time_v": 8.5
+  },
+  {
+   "round": 5,
+   "weight": "matrix",
+   "domain": "square (-1,1)^2 (= R_1 up to similarity)",
+   "r": "1",
+   "boundary_polygons": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      -1,
+      1
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "fine-fan (three free rings, four passive rings)",
+   "design": "corner fans with 512 sectors per right angle, rmin 0.2, nfree 3, npass 4, hc_rel 0.3 (builder version 2); theta_max 0.4",
+   "kappa0": "63663/100000",
+   "kappa0_float": 0.63663,
+   "corrector_space": "continuous P2, nref = 2, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 12317,
+    "mesh_triangles": 24584,
+    "triangles_w_zero": 10200,
+    "lossy_passive_triangles": 14288,
+    "active_triangles": 96,
+    "cells": 96,
+    "taylor_centres": 22,
+    "p": 12,
+    "N": 286,
+    "theta_max": 0.3946,
+    "fine_triangles": 393344,
+    "nref": 2,
+    "corrector_interior_nodes": 786497,
+    "passive_constant_max_w_lossy": 0.636620860811,
+    "real_functionals_2N": 572,
+    "eta": "2^-6",
+    "c_min": 9.139189e-06
+   },
+   "lambda_1": 0.966060935,
+   "eps": 0.01181731,
+   "Lambda_up_plus_eps": 0.977900284,
+   "log": "cert_sqf_n512_nref2.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix), unchanged (sha256 f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b)",
+   "data_file": "sqf_n512.npz",
+   "data_sha256": "0bda2463df528526bc0007aa344185e1bb7037015f533be3cb6fbd589176f482",
+   "data_builder_options": "--domain square --nsec 512 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12",
+   "data_builder_sha256": "4bb25b86ee3af465054b9b46e43d8aca44056d6618f2e31370e7df1de6bf0684",
+   "compute_target": "ssh:server-B",
+   "processes": 6,
+   "beta_sq_lower": "36337/200000",
+   "beta_lower_rounded_down": 0.426245,
+   "margin": 0.022099716,
+   "wall_time_s": 7520,
+   "wall_time_note": "whole run",
+   "peak_memory_GB": 40.0,
+   "id": "R5:sqf_n512:nref2:63663/100000:matrix",
+   "data_path_on_host": "~/App/lbbrect/work/p1/sqf_n512.npz",
+   "data_sha256_matches_file": true,
+   "max_rss_single_process_GB_time_v": 40.0
+  },
+  {
+   "round": 5,
+   "weight": "matrix",
+   "domain": "rectangle R_r, r = 1/2: (0,2) x (0,1)",
+   "r": "1/2",
+   "boundary_polygons": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      "1"
+     ],
+     [
+      0,
+      "1"
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "three-ring",
+   "design": "three-ring corner zones (16 sectors per right angle, rmin 0.002, nfree 2, npass 3, hc_rel 0.2; builder version 2); theta_max 0.4",
+   "kappa0": "3501/5000",
+   "kappa0_float": 0.7002,
+   "corrector_space": "continuous P2, nref = 2, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 1417,
+    "mesh_triangles": 2660,
+    "triangles_w_zero": 2012,
+    "lossy_passive_triangles": 288,
+    "active_triangles": 360,
+    "cells": 360,
+    "taylor_centres": 79,
+    "p": 12,
+    "N": 1027,
+    "theta_max": 0.368973,
+    "fine_triangles": 42560,
+    "nref": 2,
+    "corrector_interior_nodes": 84433,
+    "passive_constant_max_w_lossy": 0.637643643854,
+    "real_functionals_2N": 2054,
+    "eta": "2^-15",
+    "c_min": 0.06255636
+   },
+   "lambda_1": 0.999879826,
+   "eps": 2.085059e-05,
+   "Lambda_up_plus_eps": 0.999911608,
+   "log": "cert_rect_r1_2_t16_nref2.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix), unchanged (sha256 f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b)",
+   "data_file": "rect_r1_2_t16.npz",
+   "data_sha256": "015f8d6f90de6e675d479d0ed4cde1f72ea3e330635ec84e0bf56866990e74b1",
+   "data_builder_options": "--domain rect_r1_2 --nsec 16 --rmin 0.002 --nfree 2 --npass 3 --theta_max 0.4 --p 12",
+   "data_builder_sha256": "4bb25b86ee3af465054b9b46e43d8aca44056d6618f2e31370e7df1de6bf0684",
+   "compute_target": "ssh:server-B",
+   "processes": 5,
+   "beta_sq_lower": "1499/10000",
+   "beta_lower_rounded_down": 0.387169,
+   "margin": 8.8392e-05,
+   "wall_time_s": 3779,
+   "wall_time_note": "whole run",
+   "peak_memory_GB": 13.8,
+   "id": "R5:rect_r1_2_t16:nref2:3501/5000:matrix",
+   "data_path_on_host": "~/App/lbbrect/work/p4/rect_r1_2_t16.npz",
+   "data_sha256_matches_file": true,
+   "max_rss_single_process_GB_time_v": 9.3
+  },
+  {
+   "round": 5,
+   "weight": "matrix",
+   "domain": "rectangle R_r, r = 1/4: (0,2) x (0,1/2)",
+   "r": "1/4",
+   "boundary_polygons": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      "1/2"
+     ],
+     [
+      0,
+      "1/2"
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "three-ring",
+   "design": "three-ring corner zones (16 sectors per right angle, rmin 0.002, nfree 2, npass 3, hc_rel 0.2; builder version 2); theta_max 0.4",
+   "kappa0": "9047/10000",
+   "kappa0_float": 0.9047,
+   "corrector_space": "continuous P2, nref = 2, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 1637,
+    "mesh_triangles": 3060,
+    "triangles_w_zero": 2332,
+    "lossy_passive_triangles": 288,
+    "active_triangles": 440,
+    "cells": 440,
+    "taylor_centres": 87,
+    "p": 12,
+    "N": 1131,
+    "theta_max": 0.36903,
+    "fine_triangles": 48960,
+    "nref": 2,
+    "corrector_interior_nodes": 97073,
+    "passive_constant_max_w_lossy": 0.637643645177,
+    "real_functionals_2N": 2262,
+    "eta": "2^-16",
+    "c_min": 0.2670564
+   },
+   "lambda_1": 0.999879858,
+   "eps": 9.802635e-06,
+   "Lambda_up_plus_eps": 0.999899204,
+   "log": "cert_rect_r1_4_t16_nref2.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix), unchanged (sha256 f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b)",
+   "data_file": "rect_r1_4_t16.npz",
+   "data_sha256": "2449cadb2ae4181e335b5e8267408d15607a4b70aff0a1eb98c374288295e87e",
+   "data_builder_options": "--domain rect_r1_4 --nsec 16 --rmin 0.002 --nfree 2 --npass 3 --theta_max 0.4 --p 12",
+   "data_builder_sha256": "4e42ba3275fb3771617a332c3657974c4f867c94426052731b84cef6b1b772fc",
+   "compute_target": "ssh:server-B",
+   "processes": 5,
+   "beta_sq_lower": "953/20000",
+   "beta_lower_rounded_down": 0.218288,
+   "margin": 0.000100796,
+   "wall_time_s": 4515,
+   "wall_time_note": "whole run",
+   "peak_memory_GB": 15.1,
+   "id": "R5:rect_r1_4_t16:nref2:9047/10000:matrix",
+   "data_path_on_host": "~/App/lbbrect/work/p6/rect_r1_4_t16.npz",
+   "data_sha256_matches_file": true,
+   "max_rss_single_process_GB_time_v": 11.6
+  },
+  {
+   "round": 5,
+   "weight": "matrix",
+   "domain": "rectangle R_r, r = 3/8: (0,2) x (0,3/4)",
+   "r": "3/8",
+   "boundary_polygons": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      "3/4"
+     ],
+     [
+      0,
+      "3/4"
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "three-ring",
+   "design": "three-ring corner zones (16 sectors per right angle, rmin 0.002, nfree 2, npass 3, hc_rel 0.2; builder version 2); theta_max 0.4",
+   "kappa0": "161/200",
+   "kappa0_float": 0.805,
+   "corrector_space": "continuous P2, nref = 2, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 1489,
+    "mesh_triangles": 2790,
+    "triangles_w_zero": 2126,
+    "lossy_passive_triangles": 288,
+    "active_triangles": 376,
+    "cells": 376,
+    "taylor_centres": 83,
+    "p": 12,
+    "N": 1079,
+    "theta_max": 0.395237,
+    "fine_triangles": 44640,
+    "nref": 2,
+    "corrector_interior_nodes": 88537,
+    "passive_constant_max_w_lossy": 0.637643645737,
+    "real_functionals_2N": 2158,
+    "eta": "2^-16",
+    "c_min": 0.1673564
+   },
+   "lambda_1": 0.999875871,
+   "eps": 1.561316e-05,
+   "Lambda_up_plus_eps": 0.999899404,
+   "log": "cert_rect_r3_8_t16_nref2.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix), unchanged (sha256 f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b)",
+   "data_file": "rect_r3_8_t16.npz",
+   "data_sha256": "032f5c030c5fc4df24289861e9940cc3921eb2bc8fbc572883d883600b95bfcc",
+   "data_builder_options": "--domain rect_r3_8 --nsec 16 --rmin 0.002 --nfree 2 --npass 3 --theta_max 0.4 --p 12",
+   "data_builder_sha256": "4e42ba3275fb3771617a332c3657974c4f867c94426052731b84cef6b1b772fc",
+   "compute_target": "ssh:server-B",
+   "processes": 5,
+   "beta_sq_lower": "39/400",
+   "beta_lower_rounded_down": 0.312249,
+   "margin": 0.000100596,
+   "wall_time_s": 3460,
+   "wall_time_note": "whole run",
+   "peak_memory_GB": 16.6,
+   "id": "R5:rect_r3_8_t16:nref2:161/200:matrix",
+   "data_path_on_host": "~/App/lbbrect/work/p6/rect_r3_8_t16.npz",
+   "data_sha256_matches_file": true,
+   "max_rss_single_process_GB_time_v": 10.2
+  },
+  {
+   "round": 5,
+   "weight": "matrix",
+   "domain": "rectangle R_r, r = 9/16: (0,2) x (0,9/8)",
+   "r": "9/16",
+   "boundary_polygons": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      "9/8"
+     ],
+     [
+      0,
+      "9/8"
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "three-ring",
+   "design": "three-ring corner zones (16 sectors per right angle, rmin 0.002, nfree 2, npass 3, hc_rel 0.2; builder version 2); theta_max 0.4",
+   "kappa0": "6583/10000",
+   "kappa0_float": 0.6583,
+   "corrector_space": "continuous P2, nref = 2, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 1391,
+    "mesh_triangles": 2612,
+    "triangles_w_zero": 1984,
+    "lossy_passive_triangles": 288,
+    "active_triangles": 340,
+    "cells": 340,
+    "taylor_centres": 79,
+    "p": 12,
+    "N": 1027,
+    "theta_max": 0.368972,
+    "fine_triangles": 41792,
+    "nref": 2,
+    "corrector_interior_nodes": 82913,
+    "passive_constant_max_w_lossy": 0.637643642795,
+    "real_functionals_2N": 2054,
+    "eta": "2^-15",
+    "c_min": 0.02065636
+   },
+   "lambda_1": 0.999701464,
+   "eps": 6.323684e-05,
+   "Lambda_up_plus_eps": 0.999772709,
+   "log": "cert_rect_r9_16_t16_nref2.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix), unchanged (sha256 f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b)",
+   "data_file": "rect_r9_16_t16.npz",
+   "data_sha256": "0a8fcc4d97a4cb4dfa1d8e82483a71b2c87a5d19142dbfe4aaa31ed868cfcc03",
+   "data_builder_options": "--domain rect_r9_16 --nsec 16 --rmin 0.002 --nfree 2 --npass 3 --theta_max 0.4 --p 12",
+   "data_builder_sha256": "4e42ba3275fb3771617a332c3657974c4f867c94426052731b84cef6b1b772fc",
+   "compute_target": "ssh:server-B",
+   "processes": 5,
+   "beta_sq_lower": "3417/20000",
+   "beta_lower_rounded_down": 0.41334,
+   "margin": 0.000227291,
+   "wall_time_s": 3233,
+   "wall_time_note": "whole run",
+   "peak_memory_GB": 13.8,
+   "id": "R5:rect_r9_16_t16:nref2:6583/10000:matrix",
+   "data_path_on_host": "~/App/lbbrect/work/p6/rect_r9_16_t16.npz",
+   "data_sha256_matches_file": true,
+   "max_rss_single_process_GB_time_v": 9.2
+  },
+  {
+   "round": 5,
+   "weight": "matrix",
+   "domain": "rectangle R_r, r = 3/4: (0,2) x (0,3/2)",
+   "r": "3/4",
+   "boundary_polygons": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      "3/2"
+     ],
+     [
+      0,
+      "3/2"
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "fine-fan (three free rings, four passive rings)",
+   "design": "corner fans with 256 sectors per right angle, rmin 0.2, nfree 3, npass 4, hc_rel 0.3 (builder version 2); theta_max 0.4",
+   "kappa0": "12733/20000",
+   "kappa0_float": 0.63665,
+   "corrector_space": "continuous P2, nref = 2, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 6189,
+    "mesh_triangles": 12324,
+    "triangles_w_zero": 5092,
+    "lossy_passive_triangles": 7120,
+    "active_triangles": 112,
+    "cells": 112,
+    "taylor_centres": 24,
+    "p": 12,
+    "N": 312,
+    "theta_max": 0.392702,
+    "fine_triangles": 197184,
+    "nref": 2,
+    "corrector_interior_nodes": 394161,
+    "passive_constant_max_w_lossy": 0.636623833113,
+    "real_functionals_2N": 624,
+    "eta": "2^-7",
+    "c_min": 2.616689e-05
+   },
+   "lambda_1": 0.949095388,
+   "eps": 0.007817968,
+   "Lambda_up_plus_eps": 0.956921696,
+   "log": "cert_rect_r3_4_n256_nref2.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix), unchanged (sha256 f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b)",
+   "data_file": "rect_r3_4_n256.npz",
+   "data_sha256": "70ff91c9b622999a441bd8561be34530479d6cf79f7ce60328c78e5006b4c6a2",
+   "data_builder_options": "--domain rect_r3_4 --nsec 256 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12",
+   "data_builder_sha256": "4bb25b86ee3af465054b9b46e43d8aca44056d6618f2e31370e7df1de6bf0684",
+   "compute_target": "ssh:server-B",
+   "processes": 5,
+   "beta_sq_lower": "7267/40000",
+   "beta_lower_rounded_down": 0.426233,
+   "margin": 0.043078304,
+   "wall_time_s": 3196,
+   "wall_time_note": "whole run",
+   "peak_memory_GB": 21.0,
+   "id": "R5:rect_r3_4_n256:nref2:12733/20000:matrix",
+   "data_path_on_host": "~/App/lbbrect/work/p2/rect_r3_4_n256.npz",
+   "data_sha256_matches_file": true,
+   "max_rss_single_process_GB_time_v": 21.0
+  },
+  {
+   "round": 5,
+   "weight": "matrix",
+   "domain": "rectangle R_r, r = 7/8: (0,2) x (0,7/4)",
+   "r": "7/8",
+   "boundary_polygons": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      "7/4"
+     ],
+     [
+      0,
+      "7/4"
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "fine-fan (three free rings, four passive rings)",
+   "design": "corner fans with 256 sectors per right angle, rmin 0.2, nfree 3, npass 4, hc_rel 0.3 (builder version 2); theta_max 0.4",
+   "kappa0": "3979/6250",
+   "kappa0_float": 0.63664,
+   "corrector_space": "continuous P2, nref = 2, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 6183,
+    "mesh_triangles": 12314,
+    "triangles_w_zero": 5074,
+    "lossy_passive_triangles": 7120,
+    "active_triangles": 120,
+    "cells": 120,
+    "taylor_centres": 24,
+    "p": 12,
+    "N": 312,
+    "theta_max": 0.385597,
+    "fine_triangles": 197024,
+    "nref": 2,
+    "corrector_interior_nodes": 393849,
+    "passive_constant_max_w_lossy": 0.63662383235,
+    "real_functionals_2N": 624,
+    "eta": "2^-7",
+    "c_min": 1.616765e-05
+   },
+   "lambda_1": 0.940399571,
+   "eps": 0.01173633,
+   "Lambda_up_plus_eps": 0.952144831,
+   "log": "cert_rect_r7_8_n256_nref2.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix), unchanged (sha256 f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b)",
+   "data_file": "rect_r7_8_n256.npz",
+   "data_sha256": "2d4e0cf9b07248cb465ba43ab1303da6b058325557bb511e3dc2b95468b139c2",
+   "data_builder_options": "--domain rect_r7_8 --nsec 256 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12",
+   "data_builder_sha256": "4bb25b86ee3af465054b9b46e43d8aca44056d6618f2e31370e7df1de6bf0684",
+   "compute_target": "ssh:server-B",
+   "processes": 5,
+   "beta_sq_lower": "2271/12500",
+   "beta_lower_rounded_down": 0.426239,
+   "margin": 0.047855169,
+   "wall_time_s": 3211,
+   "wall_time_note": "whole run",
+   "peak_memory_GB": 21.4,
+   "id": "R5:rect_r7_8_n256:nref2:3979/6250:matrix",
+   "data_path_on_host": "~/App/lbbrect/work/p2/rect_r7_8_n256.npz",
+   "data_sha256_matches_file": true,
+   "max_rss_single_process_GB_time_v": 21.4
+  },
+  {
+   "round": 5,
+   "weight": "matrix",
+   "domain": "rectangle R_r, r = 5/8: (0,2) x (0,5/4)",
+   "r": "5/8",
+   "boundary_polygons": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      "5/4"
+     ],
+     [
+      0,
+      "5/4"
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "three-ring",
+   "design": "three-ring corner zones (64 sectors per right angle, rmin 0.002, nfree 2, npass 3, hc_rel 0.2; builder version 2); theta_max 0.4",
+   "kappa0": "3191/5000",
+   "kappa0_float": 0.6382,
+   "corrector_space": "continuous P2, nref = 2, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 5021,
+    "mesh_triangles": 9876,
+    "triangles_w_zero": 8260,
+    "lossy_passive_triangles": 1248,
+    "active_triangles": 368,
+    "cells": 368,
+    "taylor_centres": 81,
+    "p": 12,
+    "N": 1053,
+    "theta_max": 0.394766,
+    "fine_triangles": 158016,
+    "nref": 2,
+    "corrector_interior_nodes": 315377,
+    "passive_constant_max_w_lossy": 0.637602616764,
+    "real_functionals_2N": 2106,
+    "eta": "2^-11",
+    "c_min": 0.0005973832
+   },
+   "lambda_1": 0.998207757,
+   "eps": 0.0007114465,
+   "Lambda_up_plus_eps": 0.998930264,
+   "log": "cert_rect_r5_8_t64_nref2.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix), unchanged (sha256 f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b)",
+   "data_file": "rect_r5_8_t64.npz",
+   "data_sha256": "84d03342ca503a6af5f4ed053000432b3e395db9b7bd3ec6c0a0ba10938d36e6",
+   "data_builder_options": "--domain rect_r5_8 --nsec 64 --rmin 0.002 --nfree 2 --npass 3 --theta_max 0.4 --p 12",
+   "data_builder_sha256": "4bb25b86ee3af465054b9b46e43d8aca44056d6618f2e31370e7df1de6bf0684",
+   "compute_target": "ssh:server-B",
+   "processes": 5,
+   "beta_sq_lower": "1809/10000",
+   "beta_lower_rounded_down": 0.425323,
+   "margin": 0.001069736,
+   "wall_time_s": 5587,
+   "wall_time_note": "whole run",
+   "peak_memory_GB": 36.0,
+   "id": "R5:rect_r5_8_t64:nref2:3191/5000:matrix",
+   "data_path_on_host": "~/App/lbbrect/work/p4/rect_r5_8_t64.npz",
+   "data_sha256_matches_file": true,
+   "max_rss_single_process_GB_time_v": 36.0
+  },
+  {
+   "round": 5,
+   "weight": "matrix",
+   "domain": "rectangle R_r, r = 3/4: (0,2) x (0,3/2)",
+   "r": "3/4",
+   "boundary_polygons": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      "3/2"
+     ],
+     [
+      0,
+      "3/2"
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "fine-fan (three free rings, four passive rings)",
+   "design": "corner fans with 512 sectors per right angle, rmin 0.2, nfree 3, npass 4, hc_rel 0.3 (builder version 2); theta_max 0.4",
+   "kappa0": "3979/6250",
+   "kappa0_float": 0.63664,
+   "corrector_space": "continuous P2, nref = 2, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 12333,
+    "mesh_triangles": 24612,
+    "triangles_w_zero": 10200,
+    "lossy_passive_triangles": 14288,
+    "active_triangles": 124,
+    "cells": 124,
+    "taylor_centres": 24,
+    "p": 12,
+    "N": 312,
+    "theta_max": 0.392702,
+    "fine_triangles": 393792,
+    "nref": 2,
+    "corrector_interior_nodes": 787377,
+    "passive_constant_max_w_lossy": 0.636620849077,
+    "real_functionals_2N": 624,
+    "eta": "2^-6",
+    "c_min": 1.915092e-05
+   },
+   "lambda_1": 0.954546773,
+   "eps": 0.01045744,
+   "Lambda_up_plus_eps": 0.965020445,
+   "log": "cert_rect_r3_4_n512_nref2.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix), unchanged (sha256 f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b)",
+   "data_file": "rect_r3_4_n512.npz",
+   "data_sha256": "c67246320cbf23d54aef3a9724f38fc0e20b3a91d0493421f4405c6a3ff80b89",
+   "data_builder_options": "--domain rect_r3_4 --nsec 512 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12",
+   "data_builder_sha256": "4e42ba3275fb3771617a332c3657974c4f867c94426052731b84cef6b1b772fc",
+   "compute_target": "ssh:server-B",
+   "processes": 6,
+   "beta_sq_lower": "2271/12500",
+   "beta_lower_rounded_down": 0.426239,
+   "margin": 0.034979555,
+   "wall_time_s": 4482,
+   "wall_time_note": "whole run",
+   "peak_memory_GB": 42.0,
+   "id": "R5:rect_r3_4_n512:nref2:3979/6250:matrix",
+   "data_path_on_host": "~/App/lbbrect/work/c5/rect_r3_4_n512.npz",
+   "data_sha256_matches_file": true,
+   "max_rss_single_process_GB_time_v": 42.1
+  },
+  {
+   "round": 5,
+   "weight": "matrix",
+   "domain": "rectangle R_r, r = 7/8: (0,2) x (0,7/4)",
+   "r": "7/8",
+   "boundary_polygons": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      "7/4"
+     ],
+     [
+      0,
+      "7/4"
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "fine-fan (three free rings, four passive rings)",
+   "design": "corner fans with 512 sectors per right angle, rmin 0.2, nfree 3, npass 4, hc_rel 0.3 (builder version 2); theta_max 0.4",
+   "kappa0": "127327/200000",
+   "kappa0_float": 0.636635,
+   "corrector_space": "continuous P2, nref = 2, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 12327,
+    "mesh_triangles": 24602,
+    "triangles_w_zero": 10170,
+    "lossy_passive_triangles": 14288,
+    "active_triangles": 144,
+    "cells": 144,
+    "taylor_centres": 24,
+    "p": 12,
+    "N": 312,
+    "theta_max": 0.384284,
+    "fine_triangles": 393632,
+    "nref": 2,
+    "corrector_interior_nodes": 787065,
+    "passive_constant_max_w_lossy": 0.636620854726,
+    "real_functionals_2N": 624,
+    "eta": "2^-6",
+    "c_min": 1.414527e-05
+   },
+   "lambda_1": 0.898878655,
+   "eps": 0.01173385,
+   "Lambda_up_plus_eps": 0.910619048,
+   "log": "cert_rect_r7_8_n512_nref2.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix), unchanged (sha256 f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b)",
+   "data_file": "rect_r7_8_n512.npz",
+   "data_sha256": "164038f833ed1857b29c201a35f833e346a8124cc5813dc3aa027cbd1af959c4",
+   "data_builder_options": "--domain rect_r7_8 --nsec 512 --rmin 0.2 --nfree 3 --npass 4 --hc_rel 0.3 --theta_max 0.4 --p 12",
+   "data_builder_sha256": "4e42ba3275fb3771617a332c3657974c4f867c94426052731b84cef6b1b772fc",
+   "compute_target": "ssh:server-B",
+   "processes": 6,
+   "beta_sq_lower": "72673/400000",
+   "beta_lower_rounded_down": 0.426242,
+   "margin": 0.089380952,
+   "wall_time_s": 4817,
+   "wall_time_note": "whole run",
+   "peak_memory_GB": 43.1,
+   "id": "R5:rect_r7_8_n512:nref2:127327/200000:matrix",
+   "data_path_on_host": "~/App/lbbrect/work/c5/rect_r7_8_n512.npz",
+   "data_sha256_matches_file": true,
+   "max_rss_single_process_GB_time_v": 43.1
+  },
+  {
+   "round": 5,
+   "weight": "matrix",
+   "domain": "rectangle R_r, r = 1/2: (-1,1) x (-1/2,1/2)",
+   "r": "1/2",
+   "boundary_polygons": [
+    [
+     [
+      -1,
+      "-1/2"
+     ],
+     [
+      1,
+      "-1/2"
+     ],
+     [
+      1,
+      "1/2"
+     ],
+     [
+      -1,
+      "1/2"
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "three-ring",
+   "design": "three-ring corner zones (16 sectors per right angle, rmin 0.002, nfree 2, npass 3, hc_rel 0.2; builder version 2); theta_max 0.4",
+   "kappa0": "17503/25000",
+   "kappa0_float": 0.70012,
+   "corrector_space": "continuous P2, nref = 3, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 1417,
+    "mesh_triangles": 2660,
+    "triangles_w_zero": 2012,
+    "lossy_passive_triangles": 288,
+    "active_triangles": 360,
+    "cells": 360,
+    "taylor_centres": 79,
+    "p": 12,
+    "N": 1027,
+    "theta_max": 0.368973,
+    "fine_triangles": 170240,
+    "nref": 3,
+    "corrector_interior_nodes": 339105,
+    "passive_constant_max_w_lossy": 0.637643643837,
+    "real_functionals_2N": 2054,
+    "eta": "2^-15",
+    "c_min": 0.06247636
+   },
+   "lambda_1": 0.999950737,
+   "eps": 2.087723e-05,
+   "Lambda_up_plus_eps": 0.999982386,
+   "log": "cert_rectc_r1_2_t16_nref3.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix), unchanged (sha256 f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b)",
+   "data_file": "rectc_r1_2_t16.npz",
+   "data_sha256": "c834be6bfd2966395d80437011bef33edf542be10b5451ee5dc394c790c3c17d",
+   "data_builder_options": "--domain rectc_r1_2 --nsec 16 --rmin 0.002 --nfree 2 --npass 3 --theta_max 0.4 --p 12",
+   "data_builder_sha256": "e69c5c3188f183d0c8f7fe3ed15cf3b397a4247303843cc3ad846ca1d082b0b5",
+   "compute_target": "ssh:server-B",
+   "processes": 5,
+   "beta_sq_lower": "7497/50000",
+   "beta_lower_rounded_down": 0.38722,
+   "margin": 1.7614e-05,
+   "wall_time_s": 5034,
+   "wall_time_note": "whole run",
+   "peak_memory_GB": 36.9,
+   "id": "R5:rectc_r1_2_t16:nref3:17503/25000:matrix",
+   "data_path_on_host": "~/App/lbbrect/work/c7/rectc_r1_2_t16.npz",
+   "data_sha256_matches_file": true,
+   "max_rss_single_process_GB_time_v": 36.9
+  },
+  {
+   "round": 5,
+   "weight": "matrix",
+   "domain": "rectangle R_r, r = 9/16: (-1,1) x (-9/16,9/16)",
+   "r": "9/16",
+   "boundary_polygons": [
+    [
+     [
+      -1,
+      "-9/16"
+     ],
+     [
+      1,
+      "-9/16"
+     ],
+     [
+      1,
+      "9/16"
+     ],
+     [
+      -1,
+      "9/16"
+     ]
+    ]
+   ],
+   "connectivity": "simply connected",
+   "multiplier_design": "three-ring",
+   "design": "three-ring corner zones (16 sectors per right angle, rmin 0.002, nfree 2, npass 3, hc_rel 0.2; builder version 2); theta_max 0.4",
+   "kappa0": "6581/10000",
+   "kappa0_float": 0.6581,
+   "corrector_space": "continuous P2, nref = 3, one corrector per real functional",
+   "parameters": {
+    "mesh_vertices": 1391,
+    "mesh_triangles": 2612,
+    "triangles_w_zero": 1987,
+    "lossy_passive_triangles": 288,
+    "active_triangles": 337,
+    "cells": 337,
+    "taylor_centres": 79,
+    "p": 12,
+    "N": 1027,
+    "theta_max": 0.368972,
+    "fine_triangles": 167168,
+    "nref": 3,
+    "corrector_interior_nodes": 332993,
+    "passive_constant_max_w_lossy": 0.637643646435,
+    "real_functionals_2N": 2054,
+    "eta": "2^-14",
+    "c_min": 0.02045635
+   },
+   "lambda_1": 0.999900461,
+   "eps": 3.192671e-05,
+   "Lambda_up_plus_eps": 0.9999416,
+   "log": "cert_rectc_r9_16_t16_nref3.log",
+   "script": "lbb_polygon_certify.py rev4 (--weight matrix), unchanged (sha256 f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b)",
+   "data_file": "rectc_r9_16_t16.npz",
+   "data_sha256": "83d5efe58466b03aaed87534b1eb272ba6c0f70fc0c2ec49a207c1d40799b0b6",
+   "data_builder_options": "--domain rectc_r9_16 --nsec 16 --rmin 0.002 --nfree 2 --npass 3 --theta_max 0.4 --p 12",
+   "data_builder_sha256": "e69c5c3188f183d0c8f7fe3ed15cf3b397a4247303843cc3ad846ca1d082b0b5",
+   "compute_target": "ssh:server-B",
+   "processes": 5,
+   "beta_sq_lower": "3419/20000",
+   "beta_lower_rounded_down": 0.413461,
+   "margin": 5.84e-05,
+   "wall_time_s": 5034,
+   "wall_time_note": "whole run",
+   "peak_memory_GB": 36.3,
+   "id": "R5:rectc_r9_16_t16:nref3:6581/10000:matrix",
+   "data_path_on_host": "~/App/lbbrect/work/c7/rectc_r9_16_t16.npz",
+   "data_sha256_matches_file": true,
+   "max_rss_single_process_GB_time_v": 36.3
+  }
+ ],
+ "trial_lower_bounds": {
+  "1/4": {
+   "r": "1/4",
+   "best_trial": "p1/cert_rect_r1_4_C_deg40_m40.json",
+   "trial_deg": 40,
+   "trial_M": 40,
+   "trial_n_list": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36
+   ],
+   "n_coefficients": 92,
+   "kappa_lower_trial_exact": "452282193611/500000000000",
+   "kappa_lower_trial": "0.904564387222",
+   "kappa_lower_trial_minus_2_over_pi": 0.2679446148544187,
+   "isolated_proven": true,
+   "kappa_lower_used": "0.904564387222",
+   "kappa_lower_used_source": "enclosed trial function",
+   "beta_upper": "0.218444057802",
+   "all_trials": [
+    {
+     "file": "p1/cert_rect_r1_4_A_deg32_m20.json",
+     "deg": 32,
+     "M": 20,
+     "ncoef": 76,
+     "kappa_lower": "0.904564387221",
+     "runtime_s": 3.0
+    },
+    {
+     "file": "p1/cert_rect_r1_4_B_deg24_m80.json",
+     "deg": 24,
+     "M": 80,
+     "ncoef": 84,
+     "kappa_lower": "0.904564387214",
+     "runtime_s": 3.7
+    },
+    {
+     "file": "p1/cert_rect_r1_4_C_deg40_m40.json",
+     "deg": 40,
+     "M": 40,
+     "ncoef": 92,
+     "kappa_lower": "0.904564387222",
+     "runtime_s": 3.5
+    },
+    {
+     "file": "p1/cert_rect_r1_4_D_deg48_m20.json",
+     "deg": 48,
+     "M": 20,
+     "ncoef": 92,
+     "kappa_lower": "0.904564387222",
+     "runtime_s": 3.2
+    }
+   ]
+  },
+  "3/8": {
+   "r": "3/8",
+   "best_trial": "p1/cert_rect_r3_8_A_deg32_m20.json",
+   "trial_deg": 32,
+   "trial_M": 20,
+   "trial_n_list": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18
+   ],
+   "n_coefficients": 76,
+   "kappa_lower_trial_exact": "804867674457/1000000000000",
+   "kappa_lower_trial": "0.804867674457",
+   "kappa_lower_trial_minus_2_over_pi": 0.16824790208941864,
+   "isolated_proven": true,
+   "kappa_lower_used": "0.804867674457",
+   "kappa_lower_used_source": "enclosed trial function",
+   "beta_upper": "0.312355827178",
+   "all_trials": [
+    {
+     "file": "p1/cert_rect_r3_8_A_deg32_m20.json",
+     "deg": 32,
+     "M": 20,
+     "ncoef": 76,
+     "kappa_lower": "0.804867674457",
+     "runtime_s": 2.3
+    },
+    {
+     "file": "p1/cert_rect_r3_8_B_deg24_m80.json",
+     "deg": 24,
+     "M": 80,
+     "ncoef": 84,
+     "kappa_lower": "0.804867674438",
+     "runtime_s": 4.0
+    },
+    {
+     "file": "p1/cert_rect_r3_8_C_deg40_m40.json",
+     "deg": 40,
+     "M": 40,
+     "ncoef": 92,
+     "kappa_lower": "0.804867674457",
+     "runtime_s": 3.5
+    },
+    {
+     "file": "p1/cert_rect_r3_8_D_deg48_m20.json",
+     "deg": 48,
+     "M": 20,
+     "ncoef": 92,
+     "kappa_lower": "0.804867674457",
+     "runtime_s": 3.4
+    }
+   ]
+  },
+  "1/2": {
+   "r": "1/2",
+   "best_trial": "p1/cert_rect_r1_2_A_deg32_m20.json",
+   "trial_deg": 32,
+   "trial_M": 20,
+   "trial_n_list": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18
+   ],
+   "n_coefficients": 76,
+   "kappa_lower_trial_exact": "70005615629/100000000000",
+   "kappa_lower_trial": "0.700056156290",
+   "kappa_lower_trial_minus_2_over_pi": 0.06343638392241857,
+   "isolated_proven": true,
+   "kappa_lower_used": "0.700056156290",
+   "kappa_lower_used_source": "enclosed trial function",
+   "beta_upper": "0.387262084195",
+   "all_trials": [
+    {
+     "file": "p1/cert_rect_r1_2_A_deg32_m20.json",
+     "deg": 32,
+     "M": 20,
+     "ncoef": 76,
+     "kappa_lower": "0.700056156290",
+     "runtime_s": 5.0
+    },
+    {
+     "file": "p1/cert_rect_r1_2_B_deg24_m80.json",
+     "deg": 24,
+     "M": 80,
+     "ncoef": 84,
+     "kappa_lower": "0.700056156285",
+     "runtime_s": 6.0
+    },
+    {
+     "file": "p1/cert_rect_r1_2_C_deg40_m40.json",
+     "deg": 40,
+     "M": 40,
+     "ncoef": 92,
+     "kappa_lower": "0.700056156290",
+     "runtime_s": 3.7
+    },
+    {
+     "file": "p1/cert_rect_r1_2_D_deg48_m20.json",
+     "deg": 48,
+     "M": 20,
+     "ncoef": 92,
+     "kappa_lower": "0.700056156290",
+     "runtime_s": 3.1
+    }
+   ]
+  },
+  "9/16": {
+   "r": "9/16",
+   "best_trial": "p1/cert_rect_r9_16_C_deg40_m40.json",
+   "trial_deg": 40,
+   "trial_M": 40,
+   "trial_n_list": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36
+   ],
+   "n_coefficients": 92,
+   "kappa_lower_trial_exact": "164471865401/250000000000",
+   "kappa_lower_trial": "0.657887461604",
+   "kappa_lower_trial_minus_2_over_pi": 0.02126768923641864,
+   "isolated_proven": true,
+   "kappa_lower_used": "0.657887461604",
+   "kappa_lower_used_source": "enclosed trial function",
+   "beta_upper": "0.413589493578",
+   "all_trials": [
+    {
+     "file": "p1/cert_rect_r9_16_A_deg32_m20.json",
+     "deg": 32,
+     "M": 20,
+     "ncoef": 76,
+     "kappa_lower": "0.657887461603",
+     "runtime_s": 2.3
+    },
+    {
+     "file": "p1/cert_rect_r9_16_B_deg24_m80.json",
+     "deg": 24,
+     "M": 80,
+     "ncoef": 84,
+     "kappa_lower": "0.657887461599",
+     "runtime_s": 6.9
+    },
+    {
+     "file": "p1/cert_rect_r9_16_C_deg40_m40.json",
+     "deg": 40,
+     "M": 40,
+     "ncoef": 92,
+     "kappa_lower": "0.657887461604",
+     "runtime_s": 3.6
+    },
+    {
+     "file": "p1/cert_rect_r9_16_D_deg48_m20.json",
+     "deg": 48,
+     "M": 20,
+     "ncoef": 92,
+     "kappa_lower": "0.657887461604",
+     "runtime_s": 4.0
+    }
+   ]
+  },
+  "5/8": {
+   "r": "5/8",
+   "best_trial": "p3/cert_rect_r5_8_G_deg32_m80.json",
+   "trial_deg": 32,
+   "trial_M": 80,
+   "trial_n_list": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    72
+   ],
+   "n_coefficients": 92,
+   "kappa_lower_trial_exact": "636712977439/1000000000000",
+   "kappa_lower_trial": "0.636712977439",
+   "kappa_lower_trial_minus_2_over_pi": 9.320507141863388e-05,
+   "isolated_proven": true,
+   "kappa_lower_used": "0.636712977439",
+   "kappa_lower_used_source": "enclosed trial function",
+   "beta_upper": "0.426196564136",
+   "all_trials": [
+    {
+     "file": "p1/cert_rect_r5_8_A_deg32_m20.json",
+     "deg": 32,
+     "M": 20,
+     "ncoef": 76,
+     "kappa_lower": "0.636708314699",
+     "runtime_s": 4.7
+    },
+    {
+     "file": "p1/cert_rect_r5_8_B_deg24_m80.json",
+     "deg": 24,
+     "M": 80,
+     "ncoef": 84,
+     "kappa_lower": "0.636712977363",
+     "runtime_s": 3.6
+    },
+    {
+     "file": "p1/cert_rect_r5_8_C_deg40_m40.json",
+     "deg": 40,
+     "M": 40,
+     "ncoef": 92,
+     "kappa_lower": "0.636712960252",
+     "runtime_s": 3.8
+    },
+    {
+     "file": "p1/cert_rect_r5_8_D_deg48_m20.json",
+     "deg": 48,
+     "M": 20,
+     "ncoef": 92,
+     "kappa_lower": "0.636708435206",
+     "runtime_s": 3.7
+    },
+    {
+     "file": "p3/cert_rect_r5_8_E_deg24_m160.json",
+     "deg": 24,
+     "M": 160,
+     "ncoef": 84,
+     "kappa_lower": "0.636712963537",
+     "runtime_s": 8.1
+    },
+    {
+     "file": "p3/cert_rect_r5_8_F_deg24_m320.json",
+     "deg": 24,
+     "M": 320,
+     "ncoef": 72,
+     "kappa_lower": "0.636712969897",
+     "runtime_s": 7.9
+    },
+    {
+     "file": "p3/cert_rect_r5_8_G_deg32_m80.json",
+     "deg": 32,
+     "M": 80,
+     "ncoef": 92,
+     "kappa_lower": "0.636712977439",
+     "runtime_s": 8.4
+    },
+    {
+     "file": "p3/cert_rect_r5_8_H_deg24_m640.json",
+     "deg": 24,
+     "M": 640,
+     "ncoef": 72,
+     "kappa_lower": "0.636706500462",
+     "runtime_s": 8.3
+    }
+   ]
+  },
+  "3/4": {
+   "r": "3/4",
+   "best_trial": "p3/cert_rect_r3_4_H_deg24_m640.json",
+   "trial_deg": 24,
+   "trial_M": 640,
+   "trial_n_list": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    384,
+    512,
+    576
+   ],
+   "n_coefficients": 72,
+   "kappa_lower_trial_exact": "5092948859/8000000000",
+   "kappa_lower_trial": "0.636618607375",
+   "kappa_lower_trial_minus_2_over_pi": -1.1649925814039008e-06,
+   "isolated_proven": false,
+   "kappa_lower_used": "0.636619772367",
+   "kappa_lower_used_source": "essential spectrum, kappa >= kappa_ess = 2/pi (CCDL; literature), rounded down",
+   "beta_upper": "0.426251233215",
+   "all_trials": [
+    {
+     "file": "p1/cert_rect_r3_4_A_deg32_m20.json",
+     "deg": 32,
+     "M": 20,
+     "ncoef": 76,
+     "kappa_lower": "0.636417630047",
+     "runtime_s": 2.3
+    },
+    {
+     "file": "p1/cert_rect_r3_4_B_deg24_m80.json",
+     "deg": 24,
+     "M": 80,
+     "ncoef": 84,
+     "kappa_lower": "0.636580182794",
+     "runtime_s": 7.5
+    },
+    {
+     "file": "p1/cert_rect_r3_4_C_deg40_m40.json",
+     "deg": 40,
+     "M": 40,
+     "ncoef": 92,
+     "kappa_lower": "0.636563881564",
+     "runtime_s": 4.7
+    },
+    {
+     "file": "p1/cert_rect_r3_4_D_deg48_m20.json",
+     "deg": 48,
+     "M": 20,
+     "ncoef": 92,
+     "kappa_lower": "0.636419640858",
+     "runtime_s": 5.0
+    },
+    {
+     "file": "p3/cert_rect_r3_4_E_deg24_m160.json",
+     "deg": 24,
+     "M": 160,
+     "ncoef": 84,
+     "kappa_lower": "0.636597897636",
+     "runtime_s": 8.1
+    },
+    {
+     "file": "p3/cert_rect_r3_4_F_deg24_m320.json",
+     "deg": 24,
+     "M": 320,
+     "ncoef": 72,
+     "kappa_lower": "0.636609514798",
+     "runtime_s": 7.5
+    },
+    {
+     "file": "p3/cert_rect_r3_4_G_deg32_m80.json",
+     "deg": 32,
+     "M": 80,
+     "ncoef": 92,
+     "kappa_lower": "0.636580276789",
+     "runtime_s": 8.5
+    },
+    {
+     "file": "p3/cert_rect_r3_4_H_deg24_m640.json",
+     "deg": 24,
+     "M": 640,
+     "ncoef": 72,
+     "kappa_lower": "0.636618607375",
+     "runtime_s": 8.3
+    }
+   ]
+  },
+  "7/8": {
+   "r": "7/8",
+   "best_trial": "p3/cert_rect_r7_8_H_deg24_m640.json",
+   "trial_deg": 24,
+   "trial_M": 640,
+   "trial_n_list": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    384,
+    512,
+    576
+   ],
+   "n_coefficients": 72,
+   "kappa_lower_trial_exact": "318309304853/500000000000",
+   "kappa_lower_trial": "0.636618609706",
+   "kappa_lower_trial_minus_2_over_pi": -1.1626615813442598e-06,
+   "isolated_proven": false,
+   "kappa_lower_used": "0.636619772367",
+   "kappa_lower_used_source": "essential spectrum, kappa >= kappa_ess = 2/pi (CCDL; literature), rounded down",
+   "beta_upper": "0.426251233215",
+   "all_trials": [
+    {
+     "file": "p1/cert_rect_r7_8_A_deg32_m20.json",
+     "deg": 32,
+     "M": 20,
+     "ncoef": 76,
+     "kappa_lower": "0.636414325530",
+     "runtime_s": 4.6
+    },
+    {
+     "file": "p1/cert_rect_r7_8_B_deg24_m80.json",
+     "deg": 24,
+     "M": 80,
+     "ncoef": 84,
+     "kappa_lower": "0.636579910328",
+     "runtime_s": 4.5
+    },
+    {
+     "file": "p1/cert_rect_r7_8_C_deg40_m40.json",
+     "deg": 40,
+     "M": 40,
+     "ncoef": 92,
+     "kappa_lower": "0.636563419201",
+     "runtime_s": 7.4
+    },
+    {
+     "file": "p1/cert_rect_r7_8_D_deg48_m20.json",
+     "deg": 48,
+     "M": 20,
+     "ncoef": 92,
+     "kappa_lower": "0.636416714741",
+     "runtime_s": 3.2
+    },
+    {
+     "file": "p3/cert_rect_r7_8_E_deg24_m160.json",
+     "deg": 24,
+     "M": 160,
+     "ncoef": 84,
+     "kappa_lower": "0.636597836160",
+     "runtime_s": 7.9
+    },
+    {
+     "file": "p3/cert_rect_r7_8_F_deg24_m320.json",
+     "deg": 24,
+     "M": 320,
+     "ncoef": 72,
+     "kappa_lower": "0.636609518699",
+     "runtime_s": 7.9
+    },
+    {
+     "file": "p3/cert_rect_r7_8_G_deg32_m80.json",
+     "deg": 32,
+     "M": 80,
+     "ncoef": 92,
+     "kappa_lower": "0.636580002036",
+     "runtime_s": 8.3
+    },
+    {
+     "file": "p3/cert_rect_r7_8_H_deg24_m640.json",
+     "deg": 24,
+     "M": 640,
+     "ncoef": 72,
+     "kappa_lower": "0.636618609706",
+     "runtime_s": 8.0
+    }
+   ]
+  },
+  "1": {
+   "r": "1",
+   "best_trial": "p3/cert_rect_r1_1_H_deg24_m640.json",
+   "trial_deg": 24,
+   "trial_M": 640,
+   "trial_n_list": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    384,
+    512,
+    576
+   ],
+   "n_coefficients": 72,
+   "kappa_lower_trial_exact": "636618609939/1000000000000",
+   "kappa_lower_trial": "0.636618609939",
+   "kappa_lower_trial_minus_2_over_pi": -1.1624285813915947e-06,
+   "isolated_proven": false,
+   "kappa_lower_used": "0.636619772367",
+   "kappa_lower_used_source": "essential spectrum, kappa >= kappa_ess = 2/pi (CCDL; literature), rounded down",
+   "beta_upper": "0.426251233215",
+   "all_trials": [
+    {
+     "file": "p1/cert_rect_r1_1_A_deg32_m20.json",
+     "deg": 32,
+     "M": 20,
+     "ncoef": 76,
+     "kappa_lower": "0.636414051633",
+     "runtime_s": 4.1
+    },
+    {
+     "file": "p1/cert_rect_r1_1_B_deg24_m80.json",
+     "deg": 24,
+     "M": 80,
+     "ncoef": 84,
+     "kappa_lower": "0.636579880260",
+     "runtime_s": 6.0
+    },
+    {
+     "file": "p1/cert_rect_r1_1_C_deg40_m40.json",
+     "deg": 40,
+     "M": 40,
+     "ncoef": 92,
+     "kappa_lower": "0.636563369181",
+     "runtime_s": 4.9
+    },
+    {
+     "file": "p1/cert_rect_r1_1_D_deg48_m20.json",
+     "deg": 48,
+     "M": 20,
+     "ncoef": 92,
+     "kappa_lower": "0.636416311497",
+     "runtime_s": 4.9
+    },
+    {
+     "file": "p3/cert_rect_r1_1_E_deg24_m160.json",
+     "deg": 24,
+     "M": 160,
+     "ncoef": 84,
+     "kappa_lower": "0.636597830438",
+     "runtime_s": 8.1
+    },
+    {
+     "file": "p3/cert_rect_r1_1_F_deg24_m320.json",
+     "deg": 24,
+     "M": 320,
+     "ncoef": 72,
+     "kappa_lower": "0.636609526107",
+     "runtime_s": 6.3
+    },
+    {
+     "file": "p3/cert_rect_r1_1_G_deg32_m80.json",
+     "deg": 32,
+     "M": 80,
+     "ncoef": 92,
+     "kappa_lower": "0.636579968164",
+     "runtime_s": 8.9
+    },
+    {
+     "file": "p3/cert_rect_r1_1_H_deg24_m640.json",
+     "deg": 24,
+     "M": 640,
+     "ncoef": 72,
+     "kappa_lower": "0.636618609939",
+     "runtime_s": 8.6
+    }
+   ]
+  }
+ },
+ "not_certified_or_aborted": [
+  {
+   "log": "scan_sqf_n512_nref3.out",
+   "data_file": "sqf_n512.npz",
+   "nref": 3,
+   "outcome": "aborted in the floating-point oracle: scipy SuperLU \"Not enough memory to perform factorization\" (int32 fill limit), not a statement"
+  },
+  {
+   "log": "scan_rect_r1_2_t16_nref3.log / scan_rect_r9_16_t16_nref3.log",
+   "nref": 3,
+   "outcome": "aborted: CheckFailed coordinate range (int64 safety) for (0,2)x(0,2r) at grid 2^-28; rerun on centred copies (-1,1)x(-r,r)"
+  },
+  {
+   "data_file": "rect_r5_8_n256_ff01.npz",
+   "outcome": "builder design with --fan_frac 0.1 has passive constant 1.038 > 1; unusable"
+  },
+  {
+   "note": "Every kappa0 listed in float_scan_predictions with predicted value >= 1 was not attempted in certify mode; such predictions are not proofs that kappa > kappa0."
+  }
+ ],
+ "float_scan_predictions": [
+  {
+   "log": "c2/scan_rect_r3_4_n256_nref2.log",
+   "data_file": "rect_r3_4_n256.npz",
+   "nref": 2,
+   "kappa0": "3979/6250",
+   "predicted_Lambda_plus_eps_float": 1.013684647,
+   "eta": "2^-7",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c2/scan_rect_r3_4_n256_nref2.log",
+   "data_file": "rect_r3_4_n256.npz",
+   "nref": 2,
+   "kappa0": "12733/20000",
+   "predicted_Lambda_plus_eps_float": 0.956913354,
+   "eta": "2^-7",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c2/scan_rect_r3_4_n256_nref2.log",
+   "data_file": "rect_r3_4_n256.npz",
+   "nref": 2,
+   "kappa0": "6367/10000",
+   "predicted_Lambda_plus_eps_float": 0.902766426,
+   "eta": "2^-8",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c2/scan_rect_r5_8_t64_nref2.log",
+   "data_file": "rect_r5_8_t64.npz",
+   "nref": 2,
+   "kappa0": "319/500",
+   "predicted_Lambda_plus_eps_float": 1.000149821,
+   "eta": "2^-10",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c2/scan_rect_r5_8_t64_nref2.log",
+   "data_file": "rect_r5_8_t64.npz",
+   "nref": 2,
+   "kappa0": "1277/2000",
+   "predicted_Lambda_plus_eps_float": 0.997691952,
+   "eta": "2^-11",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c2/scan_rect_r5_8_t64_nref2.log",
+   "data_file": "rect_r5_8_t64.npz",
+   "nref": 2,
+   "kappa0": "639/1000",
+   "predicted_Lambda_plus_eps_float": 0.996163464,
+   "eta": "2^-11",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c2/scan_rect_r5_8_t64_nref2.log",
+   "data_file": "rect_r5_8_t64.npz",
+   "nref": 2,
+   "kappa0": "16/25",
+   "predicted_Lambda_plus_eps_float": 0.993563577,
+   "eta": "2^-12",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c2/scan_rect_r7_8_n256_nref2.log",
+   "data_file": "rect_r7_8_n256.npz",
+   "nref": 2,
+   "kappa0": "3979/6250",
+   "predicted_Lambda_plus_eps_float": 0.952135901,
+   "eta": "2^-7",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c2/scan_rect_r7_8_n256_nref2.log",
+   "data_file": "rect_r7_8_n256.npz",
+   "nref": 2,
+   "kappa0": "12733/20000",
+   "predicted_Lambda_plus_eps_float": 0.880627642,
+   "eta": "2^-7",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c2/scan_rect_r7_8_n256_nref2.log",
+   "data_file": "rect_r7_8_n256.npz",
+   "nref": 2,
+   "kappa0": "6367/10000",
+   "predicted_Lambda_plus_eps_float": 0.811980979,
+   "eta": "2^-8",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c5/scan_rect_r3_4_n512_nref2.log",
+   "data_file": "rect_r3_4_n512.npz",
+   "nref": 2,
+   "kappa0": "63663/100000",
+   "predicted_Lambda_plus_eps_float": 1.091108101,
+   "eta": "2^-6",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c5/scan_rect_r3_4_n512_nref2.log",
+   "data_file": "rect_r3_4_n512.npz",
+   "nref": 2,
+   "kappa0": "127327/200000",
+   "predicted_Lambda_plus_eps_float": 1.002209887,
+   "eta": "2^-6",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c5/scan_rect_r3_4_n512_nref2.log",
+   "data_file": "rect_r3_4_n512.npz",
+   "nref": 2,
+   "kappa0": "3979/6250",
+   "predicted_Lambda_plus_eps_float": 0.965004198,
+   "eta": "2^-6",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c5/scan_rect_r5_8_t16_nref2.log",
+   "data_file": "rect_r5_8_t16.npz",
+   "nref": 2,
+   "kappa0": "319/500",
+   "predicted_Lambda_plus_eps_float": 1.001115316,
+   "eta": "2^-12",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c5/scan_rect_r5_8_t16_nref2.log",
+   "data_file": "rect_r5_8_t16.npz",
+   "nref": 2,
+   "kappa0": "1277/2000",
+   "predicted_Lambda_plus_eps_float": 0.998247457,
+   "eta": "2^-12",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c5/scan_rect_r5_8_t16_nref2.log",
+   "data_file": "rect_r5_8_t16.npz",
+   "nref": 2,
+   "kappa0": "639/1000",
+   "predicted_Lambda_plus_eps_float": 0.996620653,
+   "eta": "2^-13",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c5/scan_rect_r7_8_n512_nref2.log",
+   "data_file": "rect_r7_8_n512.npz",
+   "nref": 2,
+   "kappa0": "63663/100000",
+   "predicted_Lambda_plus_eps_float": 1.002915915,
+   "eta": "2^-6",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c5/scan_rect_r7_8_n512_nref2.log",
+   "data_file": "rect_r7_8_n512.npz",
+   "nref": 2,
+   "kappa0": "127327/200000",
+   "predicted_Lambda_plus_eps_float": 0.910612496,
+   "eta": "2^-6",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c5/scan_rect_r7_8_n512_nref2.log",
+   "data_file": "rect_r7_8_n512.npz",
+   "nref": 2,
+   "kappa0": "3979/6250",
+   "predicted_Lambda_plus_eps_float": 0.870185924,
+   "eta": "2^-6",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c7/scan_rectc_r1_2_t16_nref3.log",
+   "data_file": "rectc_r1_2_t16.npz",
+   "nref": 3,
+   "kappa0": "8751/12500",
+   "predicted_Lambda_plus_eps_float": 1.000028874,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c7/scan_rectc_r1_2_t16_nref3.log",
+   "data_file": "rectc_r1_2_t16.npz",
+   "nref": 3,
+   "kappa0": "17503/25000",
+   "predicted_Lambda_plus_eps_float": 0.999971615,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c7/scan_rectc_r1_2_t16_nref3.log",
+   "data_file": "rectc_r1_2_t16.npz",
+   "nref": 3,
+   "kappa0": "14003/20000",
+   "predicted_Lambda_plus_eps_float": 0.999928674,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c7/scan_rectc_r5_8_t64_nref3.log",
+   "data_file": "rectc_r5_8_t64.npz",
+   "nref": 3,
+   "kappa0": "3187/5000",
+   "predicted_Lambda_plus_eps_float": null,
+   "eta": null,
+   "note": "kappa0 below the passive constant (C not positive definite)"
+  },
+  {
+   "log": "c7/scan_rectc_r5_8_t64_nref3.log",
+   "data_file": "rectc_r5_8_t64.npz",
+   "nref": 3,
+   "kappa0": "797/1250",
+   "predicted_Lambda_plus_eps_float": null,
+   "eta": null,
+   "note": "kappa0 below the passive constant (C not positive definite)"
+  },
+  {
+   "log": "c7/scan_rectc_r5_8_t64_nref3.log",
+   "data_file": "rectc_r5_8_t64.npz",
+   "nref": 3,
+   "kappa0": "3189/5000",
+   "predicted_Lambda_plus_eps_float": 1.000025672,
+   "eta": "2^-10",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c7/scan_rectc_r9_16_t16_nref3.log",
+   "data_file": "rectc_r9_16_t16.npz",
+   "nref": 3,
+   "kappa0": "13159/20000",
+   "predicted_Lambda_plus_eps_float": 1.00016794,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c7/scan_rectc_r9_16_t16_nref3.log",
+   "data_file": "rectc_r9_16_t16.npz",
+   "nref": 3,
+   "kappa0": "329/500",
+   "predicted_Lambda_plus_eps_float": 1.000089404,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "c7/scan_rectc_r9_16_t16_nref3.log",
+   "data_file": "rectc_r9_16_t16.npz",
+   "nref": 3,
+   "kappa0": "6581/10000",
+   "predicted_Lambda_plus_eps_float": 0.999932388,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r1_2_n64_nref1.log",
+   "data_file": "rect_r1_2_n64.npz",
+   "nref": 1,
+   "kappa0": "7001/10000",
+   "predicted_Lambda_plus_eps_float": 1.002218262,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r1_2_n64_nref1.log",
+   "data_file": "rect_r1_2_n64.npz",
+   "nref": 1,
+   "kappa0": "3501/5000",
+   "predicted_Lambda_plus_eps_float": 1.002041178,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r1_2_n64_nref1.log",
+   "data_file": "rect_r1_2_n64.npz",
+   "nref": 1,
+   "kappa0": "1401/2000",
+   "predicted_Lambda_plus_eps_float": 1.001510556,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r1_2_n64_nref1.log",
+   "data_file": "rect_r1_2_n64.npz",
+   "nref": 1,
+   "kappa0": "701/1000",
+   "predicted_Lambda_plus_eps_float": 1.00062827,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r1_2_n64_nref2.log",
+   "data_file": "rect_r1_2_n64.npz",
+   "nref": 2,
+   "kappa0": "7001/10000",
+   "predicted_Lambda_plus_eps_float": 1.000873769,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r1_2_n64_nref2.log",
+   "data_file": "rect_r1_2_n64.npz",
+   "nref": 2,
+   "kappa0": "3501/5000",
+   "predicted_Lambda_plus_eps_float": 1.000698763,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r1_2_n64_nref2.log",
+   "data_file": "rect_r1_2_n64.npz",
+   "nref": 2,
+   "kappa0": "1401/2000",
+   "predicted_Lambda_plus_eps_float": 1.000174345,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r1_2_n64_nref2.log",
+   "data_file": "rect_r1_2_n64.npz",
+   "nref": 2,
+   "kappa0": "701/1000",
+   "predicted_Lambda_plus_eps_float": 0.999302298,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r1_4_n64_nref1.log",
+   "data_file": "rect_r1_4_n64.npz",
+   "nref": 1,
+   "kappa0": "4523/5000",
+   "predicted_Lambda_plus_eps_float": 1.000321389,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r1_4_n64_nref1.log",
+   "data_file": "rect_r1_4_n64.npz",
+   "nref": 1,
+   "kappa0": "9047/10000",
+   "predicted_Lambda_plus_eps_float": 1.000208054,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r1_4_n64_nref1.log",
+   "data_file": "rect_r1_4_n64.npz",
+   "nref": 1,
+   "kappa0": "181/200",
+   "predicted_Lambda_plus_eps_float": 0.999868204,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r1_4_n64_nref1.log",
+   "data_file": "rect_r1_4_n64.npz",
+   "nref": 1,
+   "kappa0": "453/500",
+   "predicted_Lambda_plus_eps_float": 0.998737079,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r1_4_n64_nref2.log",
+   "data_file": "rect_r1_4_n64.npz",
+   "nref": 2,
+   "kappa0": "4523/5000",
+   "predicted_Lambda_plus_eps_float": 1.000100723,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r1_4_n64_nref2.log",
+   "data_file": "rect_r1_4_n64.npz",
+   "nref": 2,
+   "kappa0": "9047/10000",
+   "predicted_Lambda_plus_eps_float": 0.999987437,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r1_4_n64_nref2.log",
+   "data_file": "rect_r1_4_n64.npz",
+   "nref": 2,
+   "kappa0": "181/200",
+   "predicted_Lambda_plus_eps_float": 0.999647737,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r1_4_n64_nref2.log",
+   "data_file": "rect_r1_4_n64.npz",
+   "nref": 2,
+   "kappa0": "453/500",
+   "predicted_Lambda_plus_eps_float": 0.998517106,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r3_8_n64_nref1.log",
+   "data_file": "rect_r3_8_n64.npz",
+   "nref": 1,
+   "kappa0": "8049/10000",
+   "predicted_Lambda_plus_eps_float": 1.000513589,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r3_8_n64_nref1.log",
+   "data_file": "rect_r3_8_n64.npz",
+   "nref": 1,
+   "kappa0": "161/200",
+   "predicted_Lambda_plus_eps_float": 1.000381503,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r3_8_n64_nref1.log",
+   "data_file": "rect_r3_8_n64.npz",
+   "nref": 1,
+   "kappa0": "8053/10000",
+   "predicted_Lambda_plus_eps_float": 0.999985472,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r3_8_n64_nref1.log",
+   "data_file": "rect_r3_8_n64.npz",
+   "nref": 1,
+   "kappa0": "403/500",
+   "predicted_Lambda_plus_eps_float": 0.999062727,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r3_8_n64_nref2.log",
+   "data_file": "rect_r3_8_n64.npz",
+   "nref": 2,
+   "kappa0": "8049/10000",
+   "predicted_Lambda_plus_eps_float": 1.000114708,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r3_8_n64_nref2.log",
+   "data_file": "rect_r3_8_n64.npz",
+   "nref": 2,
+   "kappa0": "161/200",
+   "predicted_Lambda_plus_eps_float": 0.999982816,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r3_8_n64_nref2.log",
+   "data_file": "rect_r3_8_n64.npz",
+   "nref": 2,
+   "kappa0": "8053/10000",
+   "predicted_Lambda_plus_eps_float": 0.999587367,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r3_8_n64_nref2.log",
+   "data_file": "rect_r3_8_n64.npz",
+   "nref": 2,
+   "kappa0": "403/500",
+   "predicted_Lambda_plus_eps_float": 0.998665969,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r5_8_n64_nref1.log",
+   "data_file": "rect_r5_8_n64.npz",
+   "nref": 1,
+   "kappa0": "7959/12500",
+   "predicted_Lambda_plus_eps_float": 1.675814147,
+   "eta": "2^-8",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r5_8_n64_nref1.log",
+   "data_file": "rect_r5_8_n64.npz",
+   "nref": 1,
+   "kappa0": "2547/4000",
+   "predicted_Lambda_plus_eps_float": 1.147647619,
+   "eta": "2^-9",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r5_8_n64_nref1.log",
+   "data_file": "rect_r5_8_n64.npz",
+   "nref": 1,
+   "kappa0": "398/625",
+   "predicted_Lambda_plus_eps_float": 1.067871172,
+   "eta": "2^-9",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r5_8_n64_nref1.log",
+   "data_file": "rect_r5_8_n64.npz",
+   "nref": 1,
+   "kappa0": "637/1000",
+   "predicted_Lambda_plus_eps_float": 1.026565847,
+   "eta": "2^-10",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r9_16_n64_nref1.log",
+   "data_file": "rect_r9_16_n64.npz",
+   "nref": 1,
+   "kappa0": "2056/3125",
+   "predicted_Lambda_plus_eps_float": 1.008407937,
+   "eta": "2^-12",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r9_16_n64_nref1.log",
+   "data_file": "rect_r9_16_n64.npz",
+   "nref": 1,
+   "kappa0": "329/500",
+   "predicted_Lambda_plus_eps_float": 1.008196119,
+   "eta": "2^-12",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r9_16_n64_nref1.log",
+   "data_file": "rect_r9_16_n64.npz",
+   "nref": 1,
+   "kappa0": "6583/10000",
+   "predicted_Lambda_plus_eps_float": 1.007404511,
+   "eta": "2^-12",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r9_16_n64_nref1.log",
+   "data_file": "rect_r9_16_n64.npz",
+   "nref": 1,
+   "kappa0": "659/1000",
+   "predicted_Lambda_plus_eps_float": 1.00557009,
+   "eta": "2^-13",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r9_16_n64_nref2.log",
+   "data_file": "rect_r9_16_n64.npz",
+   "nref": 2,
+   "kappa0": "2056/3125",
+   "predicted_Lambda_plus_eps_float": 1.00517983,
+   "eta": "2^-12",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r9_16_n64_nref2.log",
+   "data_file": "rect_r9_16_n64.npz",
+   "nref": 2,
+   "kappa0": "329/500",
+   "predicted_Lambda_plus_eps_float": 1.00497225,
+   "eta": "2^-12",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r9_16_n64_nref2.log",
+   "data_file": "rect_r9_16_n64.npz",
+   "nref": 2,
+   "kappa0": "6583/10000",
+   "predicted_Lambda_plus_eps_float": 1.004196573,
+   "eta": "2^-12",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_rect_r9_16_n64_nref2.log",
+   "data_file": "rect_r9_16_n64.npz",
+   "nref": 2,
+   "kappa0": "659/1000",
+   "predicted_Lambda_plus_eps_float": 1.002399896,
+   "eta": "2^-13",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_sqf_n512_nref2.log",
+   "data_file": "sqf_n512.npz",
+   "nref": 2,
+   "kappa0": "63663/100000",
+   "predicted_Lambda_plus_eps_float": 0.977878229,
+   "eta": "2^-6",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_sqf_n512_nref2.log",
+   "data_file": "sqf_n512.npz",
+   "nref": 2,
+   "kappa0": "127327/200000",
+   "predicted_Lambda_plus_eps_float": 0.876128014,
+   "eta": "2^-6",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p2/scan_sqf_n512_nref2.log",
+   "data_file": "sqf_n512.npz",
+   "nref": 2,
+   "kappa0": "3979/6250",
+   "predicted_Lambda_plus_eps_float": null,
+   "eta": null,
+   "note": "kappa0 below the passive constant (C not positive definite)"
+  },
+  {
+   "log": "p5/scan_rect_r1_2_t16_nref1.log",
+   "data_file": "rect_r1_2_t16.npz",
+   "nref": 1,
+   "kappa0": "7001/10000",
+   "predicted_Lambda_plus_eps_float": 1.000264163,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r1_2_t16_nref1.log",
+   "data_file": "rect_r1_2_t16.npz",
+   "nref": 1,
+   "kappa0": "3501/5000",
+   "predicted_Lambda_plus_eps_float": 1.00012096,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r1_2_t16_nref1.log",
+   "data_file": "rect_r1_2_t16.npz",
+   "nref": 1,
+   "kappa0": "1401/2000",
+   "predicted_Lambda_plus_eps_float": 0.9996916,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r1_2_t64_nref1.log",
+   "data_file": "rect_r1_2_t64.npz",
+   "nref": 1,
+   "kappa0": "7001/10000",
+   "predicted_Lambda_plus_eps_float": 1.000456436,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r1_2_t64_nref1.log",
+   "data_file": "rect_r1_2_t64.npz",
+   "nref": 1,
+   "kappa0": "3501/5000",
+   "predicted_Lambda_plus_eps_float": 1.000313147,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r1_2_t64_nref1.log",
+   "data_file": "rect_r1_2_t64.npz",
+   "nref": 1,
+   "kappa0": "1401/2000",
+   "predicted_Lambda_plus_eps_float": 0.999883528,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r1_4_t64_nref1.log",
+   "data_file": "rect_r1_4_t64.npz",
+   "nref": 1,
+   "kappa0": "4523/5000",
+   "predicted_Lambda_plus_eps_float": 1.000134007,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r1_4_t64_nref1.log",
+   "data_file": "rect_r1_4_t64.npz",
+   "nref": 1,
+   "kappa0": "9047/10000",
+   "predicted_Lambda_plus_eps_float": 1.000023451,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r1_4_t64_nref1.log",
+   "data_file": "rect_r1_4_t64.npz",
+   "nref": 1,
+   "kappa0": "181/200",
+   "predicted_Lambda_plus_eps_float": 0.99969193,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r3_8_t64_nref1.log",
+   "data_file": "rect_r3_8_t64.npz",
+   "nref": 1,
+   "kappa0": "8049/10000",
+   "predicted_Lambda_plus_eps_float": 1.000247384,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r3_8_t64_nref1.log",
+   "data_file": "rect_r3_8_t64.npz",
+   "nref": 1,
+   "kappa0": "161/200",
+   "predicted_Lambda_plus_eps_float": 1.000123104,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r3_8_t64_nref1.log",
+   "data_file": "rect_r3_8_t64.npz",
+   "nref": 1,
+   "kappa0": "8053/10000",
+   "predicted_Lambda_plus_eps_float": 0.999750447,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r5_8_n256_ff01_nref1.log",
+   "data_file": "rect_r5_8_n256_ff01.npz",
+   "nref": 1,
+   "kappa0": "2547/4000",
+   "predicted_Lambda_plus_eps_float": null,
+   "eta": null,
+   "note": "kappa0 below the passive constant (C not positive definite)"
+  },
+  {
+   "log": "p5/scan_rect_r5_8_n256_ff01_nref1.log",
+   "data_file": "rect_r5_8_n256_ff01.npz",
+   "nref": 1,
+   "kappa0": "398/625",
+   "predicted_Lambda_plus_eps_float": null,
+   "eta": null,
+   "note": "kappa0 below the passive constant (C not positive definite)"
+  },
+  {
+   "log": "p5/scan_rect_r5_8_n256_ff01_nref1.log",
+   "data_file": "rect_r5_8_n256_ff01.npz",
+   "nref": 1,
+   "kappa0": "6369/10000",
+   "predicted_Lambda_plus_eps_float": null,
+   "eta": null,
+   "note": "kappa0 below the passive constant (C not positive definite)"
+  },
+  {
+   "log": "p5/scan_rect_r5_8_n256_ff01_nref1.log",
+   "data_file": "rect_r5_8_n256_ff01.npz",
+   "nref": 1,
+   "kappa0": "637/1000",
+   "predicted_Lambda_plus_eps_float": null,
+   "eta": null,
+   "note": "kappa0 below the passive constant (C not positive definite)"
+  },
+  {
+   "log": "p5/scan_rect_r5_8_n256_ff02_nref1.log",
+   "data_file": "rect_r5_8_n256_ff02.npz",
+   "nref": 1,
+   "kappa0": "2547/4000",
+   "predicted_Lambda_plus_eps_float": 1.075424382,
+   "eta": "2^-9",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r5_8_n256_ff02_nref1.log",
+   "data_file": "rect_r5_8_n256_ff02.npz",
+   "nref": 1,
+   "kappa0": "398/625",
+   "predicted_Lambda_plus_eps_float": 1.046843212,
+   "eta": "2^-9",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r5_8_n256_ff02_nref1.log",
+   "data_file": "rect_r5_8_n256_ff02.npz",
+   "nref": 1,
+   "kappa0": "6369/10000",
+   "predicted_Lambda_plus_eps_float": 1.028248974,
+   "eta": "2^-9",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r5_8_n256_ff02_nref1.log",
+   "data_file": "rect_r5_8_n256_ff02.npz",
+   "nref": 1,
+   "kappa0": "637/1000",
+   "predicted_Lambda_plus_eps_float": 1.020934634,
+   "eta": "2^-10",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r5_8_n256_nref1.log",
+   "data_file": "rect_r5_8_n256.npz",
+   "nref": 1,
+   "kappa0": "2547/4000",
+   "predicted_Lambda_plus_eps_float": 1.09735505,
+   "eta": "2^-8",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r5_8_n256_nref1.log",
+   "data_file": "rect_r5_8_n256.npz",
+   "nref": 1,
+   "kappa0": "398/625",
+   "predicted_Lambda_plus_eps_float": 1.064820712,
+   "eta": "2^-9",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r5_8_n256_nref1.log",
+   "data_file": "rect_r5_8_n256.npz",
+   "nref": 1,
+   "kappa0": "6369/10000",
+   "predicted_Lambda_plus_eps_float": 1.040309606,
+   "eta": "2^-9",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r5_8_n256_nref1.log",
+   "data_file": "rect_r5_8_n256.npz",
+   "nref": 1,
+   "kappa0": "637/1000",
+   "predicted_Lambda_plus_eps_float": 1.029925684,
+   "eta": "2^-9",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r9_16_t64_nref1.log",
+   "data_file": "rect_r9_16_t64.npz",
+   "nref": 1,
+   "kappa0": "2056/3125",
+   "predicted_Lambda_plus_eps_float": 1.001089812,
+   "eta": "2^-13",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r9_16_t64_nref1.log",
+   "data_file": "rect_r9_16_t64.npz",
+   "nref": 1,
+   "kappa0": "329/500",
+   "predicted_Lambda_plus_eps_float": 1.000963193,
+   "eta": "2^-13",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p5/scan_rect_r9_16_t64_nref1.log",
+   "data_file": "rect_r9_16_t64.npz",
+   "nref": 1,
+   "kappa0": "6583/10000",
+   "predicted_Lambda_plus_eps_float": 1.000488829,
+   "eta": "2^-13",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p6/scan_rect_r1_2_t16_nref2.log",
+   "data_file": "rect_r1_2_t16.npz",
+   "nref": 2,
+   "kappa0": "7001/10000",
+   "predicted_Lambda_plus_eps_float": 1.000043823,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p6/scan_rect_r1_2_t16_nref2.log",
+   "data_file": "rect_r1_2_t16.npz",
+   "nref": 2,
+   "kappa0": "3501/5000",
+   "predicted_Lambda_plus_eps_float": 0.999900676,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p6/scan_rect_r1_2_t16_nref2.log",
+   "data_file": "rect_r1_2_t16.npz",
+   "nref": 2,
+   "kappa0": "7003/10000",
+   "predicted_Lambda_plus_eps_float": null,
+   "eta": null,
+   "note": "kappa0 below the passive constant (C not positive definite)"
+  },
+  {
+   "log": "p6/scan_rect_r1_2_t64_nref2.log",
+   "data_file": "rect_r1_2_t64.npz",
+   "nref": 2,
+   "kappa0": "7001/10000",
+   "predicted_Lambda_plus_eps_float": null,
+   "eta": null,
+   "note": "kappa0 below the passive constant (C not positive definite)"
+  },
+  {
+   "log": "p6/scan_rect_r1_4_t16_nref2.log",
+   "data_file": "rect_r1_4_t16.npz",
+   "nref": 2,
+   "kappa0": "9047/10000",
+   "predicted_Lambda_plus_eps_float": 0.99988966,
+   "eta": "2^-16",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p6/scan_rect_r1_4_t16_nref2.log",
+   "data_file": "rect_r1_4_t16.npz",
+   "nref": 2,
+   "kappa0": "1131/1250",
+   "predicted_Lambda_plus_eps_float": 0.999779148,
+   "eta": "2^-16",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p6/scan_rect_r1_4_t16_nref2.log",
+   "data_file": "rect_r1_4_t16.npz",
+   "nref": 2,
+   "kappa0": "181/200",
+   "predicted_Lambda_plus_eps_float": null,
+   "eta": null,
+   "note": "kappa0 below the passive constant (C not positive definite)"
+  },
+  {
+   "log": "p6/scan_rect_r1_4_t64_nref2.log",
+   "data_file": "rect_r1_4_t64.npz",
+   "nref": 2,
+   "kappa0": "9047/10000",
+   "predicted_Lambda_plus_eps_float": null,
+   "eta": null,
+   "note": "kappa0 below the passive constant (C not positive definite)"
+  },
+  {
+   "log": "p6/scan_rect_r3_8_t16_nref2.log",
+   "data_file": "rect_r3_8_t16.npz",
+   "nref": 2,
+   "kappa0": "161/200",
+   "predicted_Lambda_plus_eps_float": 0.999891484,
+   "eta": "2^-16",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p6/scan_rect_r3_8_t16_nref2.log",
+   "data_file": "rect_r3_8_t16.npz",
+   "nref": 2,
+   "kappa0": "8051/10000",
+   "predicted_Lambda_plus_eps_float": 0.999767276,
+   "eta": "2^-16",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p6/scan_rect_r3_8_t16_nref2.log",
+   "data_file": "rect_r3_8_t16.npz",
+   "nref": 2,
+   "kappa0": "8053/10000",
+   "predicted_Lambda_plus_eps_float": null,
+   "eta": null,
+   "note": "kappa0 below the passive constant (C not positive definite)"
+  },
+  {
+   "log": "p6/scan_rect_r3_8_t64_nref2.log",
+   "data_file": "rect_r3_8_t64.npz",
+   "nref": 2,
+   "kappa0": "161/200",
+   "predicted_Lambda_plus_eps_float": null,
+   "eta": null,
+   "note": "kappa0 below the passive constant (C not positive definite)"
+  },
+  {
+   "log": "p6/scan_rect_r9_16_t16_nref2.log",
+   "data_file": "rect_r9_16_t16.npz",
+   "nref": 2,
+   "kappa0": "329/500",
+   "predicted_Lambda_plus_eps_float": 1.000237051,
+   "eta": "2^-14",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p6/scan_rect_r9_16_t16_nref2.log",
+   "data_file": "rect_r9_16_t16.npz",
+   "nref": 2,
+   "kappa0": "6581/10000",
+   "predicted_Lambda_plus_eps_float": 1.000079567,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p6/scan_rect_r9_16_t16_nref2.log",
+   "data_file": "rect_r9_16_t16.npz",
+   "nref": 2,
+   "kappa0": "6583/10000",
+   "predicted_Lambda_plus_eps_float": 0.999764701,
+   "eta": "2^-15",
+   "note": "floating-point prediction only; certifies nothing"
+  },
+  {
+   "log": "p6/scan_rect_r9_16_t16_nref2.log",
+   "data_file": "rect_r9_16_t16.npz",
+   "nref": 2,
+   "kappa0": "3293/5000",
+   "predicted_Lambda_plus_eps_float": null,
+   "eta": null,
+   "note": "kappa0 below the passive constant (C not positive definite)"
+  },
+  {
+   "log": "p6/scan_rect_r9_16_t64_nref2.log",
+   "data_file": "rect_r9_16_t64.npz",
+   "nref": 2,
+   "kappa0": "329/500",
+   "predicted_Lambda_plus_eps_float": null,
+   "eta": null,
+   "note": "kappa0 below the passive constant (C not positive definite)"
+  }
+ ],
+ "software": {
+  "certifier_sha256": "f8846e0ed8f6f09525aa41eb40c83600b4b86d452fab79dd7cebcd0fa459d96b (unchanged rev4)",
+  "builder_versions": {
+   "4bb25b86ee3af465054b9b46e43d8aca44056d6618f2e31370e7df1de6bf0684": "v2 + rectangle domains rect_r<p>_<q>",
+   "4e42ba3275fb3771617a332c3657974c4f867c94426052731b84cef6b1b772fc": "+ CLI --fan_frac/--q90 (defaults = previous behaviour)",
+   "e69c5c3188f183d0c8f7fe3ed15cf3b397a4247303843cc3ad846ca1d082b0b5": "+ centred copies rectc_r<p>_<q> (final)"
+  },
+  "builder_regression": "each builder version rebuilt sqf_n256.npz on server-B bit-identically (sha256 991f6b15c46bffae15fe49facdbbd4de6c144cae0d95583ab7f80d9db938f3e9)",
+  "trial_script_sha256": "4fdb93bf09b0ad1248d706c3989f5c26c227767b384228a0b3ec9862acadad02 (lbb2d_certify_lower.py + rectangle domains)",
+  "pipeline_sha256": "5223623aca55631dd7f17e96e49eda5edf02dc05ded38d07d3b1e29fd398b88f (lbb2d_polygon_pipeline.py, r4 copy from ssh:server-A)",
+  "environment": "ssh:server-B ~/App/lbbrect/env (micromamba, conda-forge): python 3.11.18, python-flint 0.9.0, numpy 2.4.6, scipy 1.17.1, cvxpy 1.9.3 + CLARABEL"
+ }
+}

@@ -1,0 +1,15 @@
+CERTIFY rect_r5_8 (rectangle [0,2]x[0,5/4] (R_r with r = 5/8, scaled by 2)); precision 256 bits; polynomial degree 24; Laurent terms 0; corner exponents -1 + n/640, n in [1, 2, 4, 8, 16, 32, 64, 128, 256, 384, 512, 576]; 72 coefficients
+  branch cuts: certified outside the closed domain (except for the corner itself) for all corners
+  corner 0: two half edges integrated, 3987 integrand evaluations, 2.0 s; radii 7.93e-28
+  corner 1: two half edges integrated, 3987 integrand evaluations, 2.0 s; radii 7.93e-28
+  corner 2: two half edges integrated, 3987 integrand evaluations, 2.2 s; radii 7.80e-28
+  corner 3: two half edges integrated, 3987 integrand evaluations, 2.1 s; radii 7.80e-28
+  area                  2.500000000000000000000000000000000000000000000000000000000000000000000000000
+  I1 = int g dA         [3.220313279495267854909919752804117582425142660024207618182555964e-8 +/- 3.36e-72] + [2.590151532769065600521441732983532596246290706626268078003685190e-8 +/- 2.03e-72]j
+     (integrated)       [3.2203132794952678549e-8 +/- 5.95e-28] + [2.5901515327690656005e-8 +/- 7.10e-28]j
+  I2 = int g^2 dA       [0.68372312712422474863458882 +/- 2.99e-27] + [-1.04680612302440e-12 +/- 2.37e-27]j
+  N  = int |g|^2 dA     [1.0738434845950194590479034239 +/- 6.50e-29]   (imaginary part encloses 0, radius 2.1e-29)
+  floating-point values of the same integrals (quadrature, not part of the proof): I1 [3.22031327799812e-08, 2.5901515322653197e-08], I2 [0.6367129863022988, 4.718447854656915e-16], N 0.999999999999992
+  quotient enclosure    [0.63670650046554855258041320 +/- 4.00e-27]
+  CERTIFIED  kappa >= 0.636706500462   (exact rational 318353250231/500000000000);   beta^2 <= 0.181646749769;   beta <= 0.426200363408
+  total time 8.3 s, 15948 integrand evaluations

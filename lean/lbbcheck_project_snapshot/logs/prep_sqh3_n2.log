@@ -1,0 +1,7 @@
+read n=2600  12 s
+F' = round(F V): scale 59, max bits 60  65 s
+delta' = 5.449315e-13  92 s
+lambda' (Gershgorin, G = I) = 0.999941602250  442 s
+qQ 0.407101 qE 2.332e-115 f2 2743.506 eps 3.007129e-05 ; best k=0: A=0.999941602859 B=0.407101 ; max(A,B)+eps = 0.999971674153 ; verifier total 0.999985489538 ; OK=True
+proposal written: ../data/prop_sqh3_n2_k4761_5000.txt sha256 217195b05806daceaf65f4e46e67cdc841d34e980dbd5ab722f71930a86c8f92 ; total 446 s
+WALL 446.22 s MAXRSS 6565880 KB

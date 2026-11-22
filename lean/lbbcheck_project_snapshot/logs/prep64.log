@@ -1,0 +1,7 @@
+read n=572  1 s
+F' = round(F V): scale 59, max bits 60  2 s
+delta' = 2.881228e-13  2 s
+lambda' (Gershgorin, G = I) = 0.955104156577  6 s
+qQ 2.134964 qE 2.423e-111 f2 549.044 eps 1.975301e-03 ; best k=2: A=0.955104157927 B=0.533741 ; max(A,B)+eps = 0.957079458433 ; verifier total 0.957095592299 ; OK=True
+proposal written: prop_sqf64.txt sha256 9f1af4667bb5409b044f20b4f70d4b7d3a4210b8a7334e7c8873e008ff936567 ; total 6 s
+WALL 6.06 s MAXRSS 271088 KB

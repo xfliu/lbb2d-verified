@@ -1,0 +1,3 @@
+  multiplier: 3080 triangles, 769 free nodes, kb=0.636684, per-corner [0.636684 0.636684 0.636684 0.636684], active 96, max|w| active 27.468, PZ(w!=0) area 7.334e-01
+written ../validation/out/rebuild/rebuild_orig_sqf_n64.npz {'domain': 'square', 'n_tri': 3080, 'n_active': 96, 'n_cells': 96, 'n_centres': 22, 'N': 286, 'theta_max': 0.3946003659164358, 'kb_float': 0.6366837604089338, 'nsplit': 0, 'max_w_active': 27.467886489718328}
+exit 0

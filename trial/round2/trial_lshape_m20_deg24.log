@@ -1,0 +1,1 @@
+TRIAL lshape: deg 24, corner exponents -1 + n/20, n in [1, 2, 3, 4, 6, 8, 10, 12, 14, 16, 18]; dimension 90 (numerical rank 90); kappa (float, orthonormal basis) 0.8150743304; from the stored raw coefficients 0.8150743304; max |coefficient| 9.840e+02
